@@ -3,7 +3,7 @@
   "study_id": "google-cloud-orchestration-patterns",
   "title": "When does a second AI agent help? A check on Google Cloud’s five patterns",
   "kind": "source-review-reanalysis-and-local-and-hosted-experiments",
-  "status": "approved-for-publication",
+  "status": "published",
   "topics": [
     "ai",
     "agent-orchestration",
@@ -20,7 +20,7 @@
     "evidence_checked_on": "2026-11-28",
     "latest_evidence_check_scope": "Hosted comparison captures, fixed analysis, exports, and preservation. Earlier source-check dates remain in their records.",
     "manuscript_revised_on": "2026-12-01",
-    "published_at": null
+    "published_at": "2026-12-01"
   },
   "scope": {
     "applies_to": [
@@ -200,5 +200,11 @@
     "third_party_materials": "Upstream papers and source tables are linked. Appendices include our synthetic tasks, labeled model outputs, and local results. Sources and third-party notices are identified with each record."
   },
   "publication_authorized": true,
-  "publisher": "Tyrell Nexus Corporation"
+  "publisher": "Tyrell Nexus Corporation",
+  "publication": {
+    "repository": "https://github.com/Tyrell-Nexus-Corporation/research",
+    "default_branch": "publication",
+    "first_public_commit": "fefe1f809c4bdc40e151ac6047fb7f82051065a3",
+    "public_access_verified_utc": "2026-12-01T03:39:02.931873+00:00"
+  }
 }

@@ -5,7 +5,7 @@
   "study_id": "fresh-verifier",
   "title": "Does a fresh AI code reviewer catch more bugs?",
   "kind": "original-paired-model-experiment",
-  "status": "approved-for-publication",
+  "status": "published",
   "topics": [
     "agent orchestration",
     "software testing",
@@ -18,7 +18,7 @@
     "research_started_on": "2026-11-22",
     "research_ended_on": "2026-11-22",
     "source_cutoff_on": "2026-11-22",
-    "published_at": null,
+    "published_at": "2026-12-01",
     "evidence_checked_on": "2026-11-22"
   },
   "scope": {
@@ -143,5 +143,11 @@
     "original_code": "MIT",
     "third_party_materials": "Model weights and upstream publications are not redistributed. Raw responses are labeled as model-generated. See sources.md."
   },
-  "publication_authorized": true
+  "publication_authorized": true,
+  "publication": {
+    "repository": "https://github.com/Tyrell-Nexus-Corporation/research",
+    "default_branch": "publication",
+    "first_public_commit": "fefe1f809c4bdc40e151ac6047fb7f82051065a3",
+    "public_access_verified_utc": "2026-12-01T03:39:02.931873+00:00"
+  }
 }

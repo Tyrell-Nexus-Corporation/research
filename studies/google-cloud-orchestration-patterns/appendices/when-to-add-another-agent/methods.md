@@ -32,9 +32,9 @@ The research brief was to compare when additional agents help, use primary evide
 
 ## Review, interests, and rights
 
-Human editorial approval, external subject-matter review, and formal peer review are pending or not obtained. The project maintainer is not represented as having reviewed this draft.
+These earlier source notes were not separately reviewed as an article. They are published as supporting material for the [consolidated article](../../README.md) under its recorded editorial approval. No external subject-matter or formal peer review is claimed.
 
-Google Cloud and Anthropic have commercial interests in agent systems. Model-provider assistance is also disclosed above. A complete human funding and conflict-of-interest declaration has not been collected; the draft must not be represented as conflict-cleared.
+Google Cloud and Anthropic have commercial interests in agent systems. Model-provider assistance is also disclosed above. For this release, the responsible editor declared no funding or conflicts. That is a disclosure, not independent certification that no conflict exists; see the [parent metadata](../../metadata.json).
 
 This study uses public sources and short attributed excerpts. Full source documents and raw private session logs are not redistributed. No participants, customer data, or third-party security tests were involved.
 

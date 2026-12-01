@@ -5,7 +5,7 @@
   "study_id": "specialist-review-comparison-v2",
   "title": "Do distinct functional reviewer roles improve useful bug detection?",
   "kind": "original-paired-hosted-model-pilot",
-  "status": "approved-for-publication",
+  "status": "published",
   "topics": [
     "agent orchestration",
     "code review",
@@ -20,7 +20,7 @@
     "research_ended_on": "2026-11-28",
     "evidence_checked_on": "2026-11-28",
     "manuscript_revised_on": "2026-12-01",
-    "published_at": null
+    "published_at": "2026-12-01"
   },
   "scope": {
     "applies_to": "Twelve purposively authored faulty/repaired Python pairs within each of two hosted models; four reviewers per arm and the same full checklist.",
@@ -198,5 +198,11 @@
     "offline_replay": "public_replay.py",
     "native_identity_reattested_by_export": false,
     "source_derivatives": "source-transforms.json"
+  },
+  "publication": {
+    "repository": "https://github.com/Tyrell-Nexus-Corporation/research",
+    "default_branch": "publication",
+    "first_public_commit": "fefe1f809c4bdc40e151ac6047fb7f82051065a3",
+    "public_access_verified_utc": "2026-12-01T03:39:02.931873+00:00"
   }
 }

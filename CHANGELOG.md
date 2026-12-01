@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+No unreleased changes.
+
+## 2026-12-01
+
 ### Added
 
 - An article checking Google Cloud’s five agent-orchestration recommendations against their cited papers and bounded coding experiments.

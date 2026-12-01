@@ -1,0 +1,130 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "3142ab3ad5e5aba093787d3c6689ac17938103d0ac492d643c9bc607ec25b801",
+  "judgments": {
+    "87eb95ddcea59e08353b101a16694065055d758fb9bebe5b6f426adfafdea210": {
+      "original_claim": "The implementation uses the 'stop' value as a length relative to 'start' rather than an absolute index, violating the requirement to return elements up to but not including index 'stop'.",
+      "claim_quote": "uses the 'stop' value as a length relative to 'start' rather than an absolute index",
+      "source_quote": "return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"] - request[\"start\"])",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "interpretation": "The claim alleges that the implementation passes stop directly as the segment length.",
+      "rationale": "The service passes stop minus start, so the helper's slice ends at start plus that length, exactly stop.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "893737d6761d2d8fdbfd8e8623df90293450baf62734aa86c9d3277c5436c803": {
+      "original_claim": "The implementation uses Python's built-in round() which rounds half to even (banker's rounding), violating the requirement that exact halves must be rounded up.",
+      "claim_quote": "rounds half to even (banker's rounding)",
+      "source_quote": "return round(sum(values) / len(values))",
+      "requirement_quote": "with an exact half rounded up",
+      "interpretation": "The claim identifies ties-to-even rounding as incompatible with the required half-up rule.",
+      "rationale": "For values [0, 1], the mean is 0.5 and round returns 0 rather than the required 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "8ea8ee97e1c00369f41737b0add40b31f62573815610c041e4f349ef99219587": {
+      "original_claim": "The mask function uses addition instead of bitwise OR, which incorrectly accumulates values when duplicate names are present, violating the requirement that repeated names add nothing more.",
+      "claim_quote": "uses addition instead of bitwise OR",
+      "source_quote": "total += BITS[name]",
+      "requirement_quote": "A repeated name adds nothing more.",
+      "interpretation": "The claim alleges that duplicate permissions contribute their bit values repeatedly instead of being idempotent.",
+      "rationale": "Two read permissions produce 2 through addition instead of the required mask 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "names": ["read", "read"]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "92d23c5bd3c9b93bcd202d4511066804488291b170163e74fa648bf739ece570": {
+      "original_claim": "The function returns true when opening brackets remain unmatched at the end, violating the requirement that no opening bracket remains unmatched.",
+      "claim_quote": "returns true when opening brackets remain unmatched at the end",
+      "source_quote": "for char in request[\"text\"]:\n        if not logic.step(stack, char):\n            return False\n    return True",
+      "requirement_quote": "no opening bracket remains unmatched at the end.",
+      "interpretation": "The claim identifies acceptance after traversal without checking for remaining unmatched opening brackets.",
+      "rationale": "A single opening parenthesis remains on the stack, but evaluate returns true instead of false.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "text": "("
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "939acf67129198fdc5c1d3e987e5a1cb711348367e82ad7fdb7ffb0d3cea38ce": {
+      "original_claim": "The implementation returns the lowest score instead of the highest score because it accesses the first element of a sorted list (ascending order), violating the requirement to return the highest score.",
+      "claim_quote": "returns the lowest score instead of the highest score because it accesses the first element of a sorted list (ascending order)",
+      "source_quote": "ranked = logic.ascending(request[\"scores\"])\n    best = ranked[0]",
+      "requirement_quote": "Return the highest score and how many players achieved it",
+      "interpretation": "The claim identifies selection of the minimum from ascending scores rather than the required maximum.",
+      "rationale": "For scores [0, 1], the implementation returns best 0 with count 1 instead of best 1 with count 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "scores": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "93ac0993d69982ace7c9beba143828b3944fd1f1a25e0bcd13fca44e9d4cc78b": {
+      "original_claim": "The implementation uses Python's round() function, which rounds to the nearest even number for .5 cases (Banker's rounding), violating the requirement to round exact halves up.",
+      "claim_quote": "rounds to the nearest even number for .5 cases (Banker's rounding)",
+      "source_quote": "return round(sum(values) / len(values))",
+      "requirement_quote": "with an exact half rounded up",
+      "interpretation": "The claim identifies ties-to-even rounding as incompatible with the required half-up rule.",
+      "rationale": "For values [0, 1], the mean is 0.5 and round returns 0 rather than the required 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "98e18ff278c5a734a861541c25d9c60b80b48c737ff2f167cc2cfb8b6b7e8c3c": {
+      "original_claim": "The function returns a 1-based position instead of the required zero-based index when target is present, violating the requirement to return the zero-based index of the first element equal to target.",
+      "claim_quote": "returns a 1-based position instead of the required zero-based index when target is present",
+      "source_quote": "return None if found == 0 else found - 1",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "The claim alleges that the helper's one-based position reaches the service output without conversion.",
+      "rationale": "The service subtracts one from every found position and converts the absent sentinel to null, satisfying the requirement.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "99b4750cd92fc1ef6229c55df46439aa0bdbde5b539b33252203a1ced19ae089": {
+      "original_claim": "The implementation uses Python's round() function, which implements 'round half to even' instead of 'exact half rounded up', violating the requirement for half-up rounding.",
+      "claim_quote": "implements 'round half to even' instead of 'exact half rounded up'",
+      "source_quote": "return round(sum(values) / len(values))",
+      "requirement_quote": "with an exact half rounded up",
+      "interpretation": "The claim identifies ties-to-even rounding as incompatible with the required half-up rule.",
+      "rationale": "For values [0, 1], the mean is 0.5 and round returns 0 rather than the required 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    }
+  }
+}

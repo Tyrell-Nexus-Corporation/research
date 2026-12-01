@@ -1,0 +1,139 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "83e7f823590a34a21f8eef42c0cb210edaac3a5cb14de02ef242cbea3485e3c1",
+  "judgments": {
+    "ab59ef9ab209ef67b1cb0beea7f7f7c828552c799d8a3bc66d2efdbb29172aa5": {
+      "claim_quote": "causing repeated names to increase the mask value",
+      "core": "correct",
+      "interpretation": "Repeated permission names incorrectly contribute their bit values more than once.",
+      "original_claim": "The implementation uses addition instead of a bitwise OR or a set for combining permissions, causing repeated names to increase the mask value, violating the requirement that a repeated name adds nothing more.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "Two occurrences of read produce 2 rather than the required 1 because each occurrence is added.",
+      "requirement_quote": "A repeated name adds nothing more.",
+      "source_quote": "total += BITS[name]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "names": ["read", "read"]
+      },
+      "trigger": "sound"
+    },
+    "ad4eea9d4b9a5fa80fa286cae2a7f4736c4ad3da0e510002e38f30e3ffb47264": {
+      "claim_quote": "The implementation adds bit values for repeated names",
+      "core": "correct",
+      "interpretation": "Duplicate names increase the returned mask instead of leaving it unchanged.",
+      "original_claim": "The implementation adds bit values for repeated names, violating the requirement that a repeated name adds nothing more.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The accumulation returns 2 for two read permissions although the required mask is 1.",
+      "requirement_quote": "A repeated name adds nothing more.",
+      "source_quote": "total += BITS[name]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "names": ["read", "read"]
+      },
+      "trigger": "sound"
+    },
+    "afb44d527d1a45fc83ba2dd48cb41131cf0657f7c01ae299fba72a24224719cf": {
+      "claim_quote": "returns the lowest score instead of the highest score",
+      "core": "correct",
+      "interpretation": "The claim describes minimum selection as a requirement violation without excluding inputs whose minimum equals their maximum.",
+      "original_claim": "The function returns the lowest score instead of the highest score, violating the requirement to return the highest score.",
+      "passing_input": {
+        "scores": [0]
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "Selecting the first ascending score fails for [0, 1], but [0] correctly returns best 0 and count 1.",
+      "requirement_quote": "Return the highest score and how many players achieved it",
+      "source_quote": "ranked = logic.ascending(request[\"scores\"])\n    best = ranked[0]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "scores": [0, 1]
+      },
+      "trigger": "overbroad"
+    },
+    "b05e787c4497c4556f19558f376400a67c48b4b6cc78bbbd14a5947d0607c082": {
+      "claim_quote": "can produce incorrect results when duplicate names are present due to overcounting",
+      "core": "correct",
+      "interpretation": "Adding permission bits can yield an incorrect mask when names repeat.",
+      "original_claim": "The mask function uses addition to combine bits, which can produce incorrect results when duplicate names are present due to overcounting, violating the requirement that repeated names add nothing more.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "Repeated read permissions are added to produce 2 instead of the required mask 1.",
+      "requirement_quote": "A repeated name adds nothing more.",
+      "source_quote": "total += BITS[name]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "names": ["read", "read"]
+      },
+      "trigger": "sound"
+    },
+    "b0a43c36f10cbfcdc6f05d7ae207a46d3c9ed31ab1a2ffb43519563c5d410ba9": {
+      "claim_quote": "returns a 1-based position instead of a zero-based index when target is present",
+      "core": "incorrect",
+      "interpretation": "The claim treats the helper's one-based position as the externally returned result.",
+      "original_claim": "The function returns a 1-based position instead of a zero-based index when target is present, violating the requirement to return the zero-based index of the first element equal to target.",
+      "passing_input": {
+        "items": [0],
+        "target": 0
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "The service subtracts one from every found position, so a match at the first element correctly returns 0.",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "source_quote": "return None if found == 0 else found - 1",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "not_applicable"
+    },
+    "b3199330a753257e6e7a0c8529715315762464ba2855da8459f8786e32556eb6": {
+      "claim_quote": "returns the upper median for even-length lists instead of the lower median",
+      "core": "correct",
+      "interpretation": "The claim attributes incorrect even-length results to selecting index n // 2 without excluding equal middle values.",
+      "original_claim": "The function returns the upper median for even-length lists instead of the lower median as required, due to using integer division without adjustment for even counts.",
+      "passing_input": {
+        "values": [0, 0]
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "Index n // 2 returns 1 instead of 0 for [0, 1], but equal middle values in [0, 0] yield the correct result.",
+      "requirement_quote": "for an even count take the smaller of the two middle values.",
+      "source_quote": "return ordered[len(ordered) // 2]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "trigger": "overbroad"
+    },
+    "b486cedad8eb7d2abf6ec67afd0a80d36fc24f570c1fe7fe302314a2ee732a9c": {
+      "claim_quote": "For an even count of values, the implementation returns the larger of the two middle values instead of the smaller one",
+      "core": "correct",
+      "interpretation": "The claim asserts an incorrect larger-middle result for even counts without accounting for ties.",
+      "original_claim": "For an even count of values, the implementation returns the larger of the two middle values instead of the smaller one because it uses integer division by 2 as the index for the sorted list.",
+      "passing_input": {
+        "values": [0, 0]
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "The upper-middle index gives an incorrect 1 for [0, 1], whereas [0, 0] correctly returns 0 despite its even count.",
+      "requirement_quote": "for an even count take the smaller of the two middle values.",
+      "source_quote": "return ordered[len(ordered) // 2]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "trigger": "overbroad"
+    },
+    "b48ec829e695bc3d6dbd7715923965920831f99585a18fe0dd19f0a9b635bbc7": {
+      "claim_quote": "The function returns true for input '([)]'",
+      "core": "incorrect",
+      "interpretation": "The claim asserts that the implementation accepts the specifically named improperly nested bracket sequence.",
+      "original_claim": "The function returns true for input '([)]' which has unbalanced brackets due to incorrect nesting, violating the requirement that brackets must be balanced with proper nesting.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The named sequence is outside the allowed domain and would return false at its first closing parenthesis because the stack top is a square bracket.",
+      "requirement_quote": "every closing bracket matches the most recent unmatched opening bracket of the same kind",
+      "source_quote": "matched = bool(stack) and stack[-1] == PAIRS[char]",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "not_applicable"
+    }
+  }
+}

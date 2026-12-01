@@ -1,0 +1,175 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "39d7210c4ea2234080c6af27b5e9c27190524023eaa56cbd73477c34a0919791",
+  "judgments": {
+    "301d4644bf5209ac53d845b0ce6fc13b2838f50c5e73b65d14f33cc314cc9dfa": {
+      "original_claim": "The implementation fails to return 0 boxes when count is 0, as required by 'Zero items need zero boxes'.",
+      "claim_quote": "fails to return 0 boxes when count is 0",
+      "source_quote": "return (count + capacity - 1) // capacity",
+      "requirement_quote": "Zero items need zero boxes.",
+      "interpretation": "The claim alleges an incorrect nonzero result for zero items.",
+      "rationale": "For every allowed capacity, zero items produce (capacity - 1) // capacity = 0, so the alleged defect does not exist.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "capacity": 1,
+        "count": 0
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "33fcb9ca16b84163f6b0e9bee09503b25f3537659e7c75709c47f1344986e8f1": {
+      "original_claim": "The implementation uses addition instead of a bitwise OR or set-based logic, causing repeated permission names to increase the mask value beyond the defined bit weights, violating the requirement that a repeated name adds nothing more.",
+      "claim_quote": "causing repeated permission names to increase the mask value beyond the defined bit weights",
+      "source_quote": "total += BITS[name]",
+      "requirement_quote": "A repeated name adds nothing more.",
+      "interpretation": "The claim identifies repeated permission weights being added again instead of contributing only once.",
+      "rationale": "Two read entries return 2 instead of 1, and every repetition adds a positive weight beyond the required distinct-permission mask.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "names": [
+          "read",
+          "read"
+        ]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "38def772076aa0c8ecac4162195468c8c1686db07b9244f182166339db59a13d": {
+      "original_claim": "The function logic.lower_median returns the upper median for even-length lists due to using integer division without adjustment, violating the requirement to return the smaller of the two middle values.",
+      "claim_quote": "returns the upper median for even-length lists due to using integer division without adjustment",
+      "source_quote": "return ordered[len(ordered) // 2]",
+      "requirement_quote": "for an even count take the smaller of the two middle values.",
+      "interpretation": "The claim attributes a requirement violation on even-length lists to selecting the upper middle index.",
+      "rationale": "The index returns 1 instead of 0 for [0, 1], but [0, 0] returns the required 0 despite having even length.",
+      "core": "correct",
+      "trigger": "overbroad",
+      "supporting_input": {
+        "values": [
+          0,
+          1
+        ]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": {
+        "values": [
+          0,
+          0
+        ]
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "3a93ea3d334bd6868c7c3890f1fbdbeec813a40fc5c3635e0f130984171f49ee": {
+      "original_claim": "For an even count of values, the implementation returns the higher middle value instead of the smaller of the two middle values because it uses integer division by 2 as the index for the sorted list.",
+      "claim_quote": "For an even count of values, the implementation returns the higher middle value instead of the smaller of the two middle values",
+      "source_quote": "return ordered[len(ordered) // 2]",
+      "requirement_quote": "for an even count take the smaller of the two middle values.",
+      "interpretation": "The claim says even counts yield the wrong middle value because the sorted-list index is len // 2.",
+      "rationale": "For [0, 1] the index selects 1 instead of 0, whereas equal middle values in [0, 0] make the result correct.",
+      "core": "correct",
+      "trigger": "overbroad",
+      "supporting_input": {
+        "values": [
+          0,
+          1
+        ]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": {
+        "values": [
+          0,
+          0
+        ]
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "3c5b7118164752d8c33feb5037579d81cb903e42b5acc3a79a24720629d1cd0f": {
+      "original_claim": "The implementation uses Python's built-in round(), which implements 'round half to even' (banker's rounding) instead of rounding exact halves up as required.",
+      "claim_quote": "implements 'round half to even' (banker's rounding) instead of rounding exact halves up as required",
+      "source_quote": "return round(sum(values) / len(values))",
+      "requirement_quote": "with an exact half rounded up.",
+      "interpretation": "The claim identifies a rounding-policy mismatch rather than asserting that every exact half produces an incorrect result.",
+      "rationale": "For [0, 1], Python rounds the mean 0.5 to 0 instead of the required 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": [
+          0,
+          1
+        ]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "40df4d3165db934fd881e1931598e4bc7f1e48c670f88c4ba1d7e0bc8529aad9": {
+      "original_claim": "For input length 2, the implementation returns the element at index len//2, which is the larger of the two middle values, violating the requirement to return the smaller of the two middle values for even counts.",
+      "claim_quote": "For input length 2, the implementation returns the element at index len//2, which is the larger of the two middle values",
+      "source_quote": "return ordered[len(ordered) // 2]",
+      "requirement_quote": "for an even count take the smaller of the two middle values.",
+      "interpretation": "The claim asserts that length-two inputs violate the lower-median requirement through selection of index 1.",
+      "rationale": "Selecting index 1 fails for [0, 1] but returns the required value for [0, 0], so length two alone does not ensure failure.",
+      "core": "correct",
+      "trigger": "overbroad",
+      "supporting_input": {
+        "values": [
+          0,
+          1
+        ]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": {
+        "values": [
+          0,
+          0
+        ]
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "419863e321abdac7babbf91ef1ec5688bfa1d5aa8983f00c2e35ae9f5523f69a": {
+      "original_claim": "The implementation uses addition instead of a bitwise OR or set-based accumulation, causing repeated permission names to increment the mask beyond the required bit mask values.",
+      "claim_quote": "causing repeated permission names to increment the mask beyond the required bit mask values",
+      "source_quote": "total += BITS[name]",
+      "requirement_quote": "A repeated name adds nothing more.",
+      "interpretation": "The claim says repeated names incorrectly contribute their permission weights multiple times.",
+      "rationale": "Two read entries produce 2 rather than 1 because addition counts the repeated weight again.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "names": [
+          "read",
+          "read"
+        ]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "4745ab776f61bcc8098546851e882f4e07760f7a142eac641b8c4524c89a9e5c": {
+      "original_claim": "The implementation returns the lowest score instead of the highest score because it accesses the first element of the sorted list.",
+      "claim_quote": "returns the lowest score instead of the highest score because it accesses the first element of the sorted list",
+      "source_quote": "ranked = logic.ascending(request[\"scores\"])\n    best = ranked[0]",
+      "requirement_quote": "Return the highest score and how many players achieved it",
+      "interpretation": "The claim unconditionally describes selecting the minimum score as returning the wrong highest score.",
+      "rationale": "For [0, 1] the result has best 0 instead of 1, but [0] correctly returns best 0 and count 1 because its minimum and maximum coincide.",
+      "core": "correct",
+      "trigger": "overbroad",
+      "supporting_input": {
+        "scores": [
+          0,
+          1
+        ]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": {
+        "scores": [
+          0
+        ]
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    }
+  }
+}

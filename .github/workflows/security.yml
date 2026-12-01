@@ -1,0 +1,42 @@
+name: Security checks
+
+on:
+  push:
+    branches: [publication]
+  pull_request:
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  semgrep:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      SEMGREP_SEND_METRICS: 'off'
+      SEMGREP_ENABLE_VERSION_CHECK: '0'
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Install pinned Semgrep Community Edition
+        run: python -m pip install --disable-pip-version-check 'semgrep==1.187.0'
+      - name: Check new findings on pull requests; otherwise scan the full tree
+        # PR metadata is passed as data and validated before it reaches the CLI.
+        env:
+          BASELINE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          args=(scan --config .semgrep.yml --metrics off --disable-version-check --no-trace --error)
+          if [[ -n "$BASELINE" ]]; then
+            [[ "$BASELINE" =~ ^[0-9a-f]{40}$ ]]
+            args+=(--baseline-commit "$BASELINE")
+          fi
+          semgrep "${args[@]}" .

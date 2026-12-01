@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "parent_article": "../../README.md",
+  "appendix_role": "Earlier source review and unrun proposal",
+  "study_id": "when-to-add-another-agent",
+  "title": "When should you add another AI agent?",
+  "kind": "source-review",
+  "purpose": "Background for planning empirical tests; not independent validation of the source claims.",
+  "status": "approved-for-publication",
+  "topics": [
+    "ai",
+    "technology"
+  ],
+  "question": "When is adding another AI agent justified by the selected guidance and experimental evidence?",
+  "dates": {
+    "created_at": "2026-11-21T09:03:02+00:00",
+    "research_started_on": "2026-11-21",
+    "research_ended_on": "2026-11-21",
+    "source_cutoff_on": "2026-11-21",
+    "published_at": null,
+    "evidence_checked_on": "2026-11-21"
+  },
+  "scope": {
+    "applies_to": "The selected Google Cloud and Anthropic pages as retrieved on 2026-11-21, and arXiv 2512.08296v3.",
+    "limits": [
+      "Purposive source selection; not a systematic review.",
+      "No experiment or independent reproduction performed.",
+      "No current-model performance ranking established.",
+      "Some mathematical notation was missing from the HTML extraction."
+    ]
+  },
+  "review": {
+    "human_editorial_approval": null,
+    "external_reviews": [],
+    "formal_peer_review": null,
+    "parent_article_editorial_approval": {
+      "editor": "Will Bohn",
+      "approved_on": "2026-12-01",
+      "record": "../../metadata.json",
+      "scope": "Covered as supporting material for the consolidated article; no separate human re-adjudication or peer review is claimed."
+    }
+  },
+  "provenance": {
+    "human_contributors": [],
+    "ai_assistance": [
+      {
+        "assistant": "Hermes Agent",
+        "provider": "openai-codex",
+        "model": "gpt-6-astra-900k",
+        "identity_basis": "Active session metadata; exact provider snapshot not independently exposed.",
+        "roles": [
+          "retrieval",
+          "synthesis",
+          "drafting",
+          "source checking",
+          "document verification"
+        ],
+        "sampling_settings": null,
+        "unreported_backend_routing": "Not observable."
+      }
+    ],
+    "harness": {
+      "name": "Hermes Agent",
+      "runtime_version": null,
+      "runtime_revision": null,
+      "installed_cli_version_probe": "0.23.3+192.g4f03cea",
+      "installed_cli_upstream_revision_probe": "4f03cea9",
+      "version_note": "CLI probe is not asserted to identify the running harness revision. The importable runtime workspace did not expose a Git revision.",
+      "tools_used": [
+        "web_search",
+        "web_extract",
+        "read_file",
+        "search_files",
+        "terminal",
+        "execute_code",
+        "write_file"
+      ],
+      "prompt_disclosure": "A reconstructed research brief is in methods.md; private session context is omitted."
+    },
+    "method_file": "methods.md",
+    "source_file": "sources.md"
+  },
+  "execution": {
+    "experiment_performed": false,
+    "runs": []
+  },
+  "freshness": {
+    "status": "as-of-source-cutoff",
+    "recheck_when": [
+      "A relevant model or harness release changes the proposed comparison.",
+      "A cited source is substantively revised.",
+      "Independent evidence contradicts the interpretation."
+    ],
+    "superseded_by": null
+  },
+  "funding_and_conflicts": {
+    "status": "human-declared",
+    "statement": "Funding and conflicts: none declared by the responsible editor.",
+    "editor_declaration": "None.",
+    "declared_by": "Will Bohn",
+    "cost_note": "This is not a claim of zero computing or service expenditure; observed costs and their limits are reported separately."
+  },
+  "rights": {
+    "original_writing": "CC-BY-4.0",
+    "original_code": "MIT",
+    "third_party_materials": "Identify separately in sources.md."
+  },
+  "publication_authorized": true
+}

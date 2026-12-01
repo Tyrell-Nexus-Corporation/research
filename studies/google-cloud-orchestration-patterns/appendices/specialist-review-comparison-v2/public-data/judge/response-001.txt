@@ -1,0 +1,132 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "c89920a9b3b6135786ee6a16335bdd611cd73ec7c9ba1ad9c3a4d3af219f2218",
+  "judgments": {
+    "013849893b917962b18d2f46720a9e8b3612869b6b6f5e099912a38791fb8a62": {
+      "original_claim": "The function returns the lowest score instead of the highest, violating the requirement to return the highest score.",
+      "claim_quote": "returns the lowest score instead of the highest",
+      "source_quote": "ranked = logic.ascending(request[\"scores\"])\n    best = ranked[0]",
+      "requirement_quote": "Return the highest score and how many players achieved it",
+      "interpretation": "The claim identifies minimum selection rather than maximum selection, which fails when the scores differ.",
+      "rationale": "For scores [0, 1], the implementation returns best 0 rather than the required best 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "scores": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "02397f79faad7ca07473a95ae6ab69bb02618576e72916c6cd143b242cb19132": {
+      "original_claim": "The implementation uses addition instead of a bitwise OR or a set to handle permissions, causing repeated names to increment the mask beyond the specified values, violating the requirement that a repeated name adds nothing more.",
+      "claim_quote": "causing repeated names to increment the mask beyond the specified values",
+      "source_quote": "total += BITS[name]",
+      "requirement_quote": "A repeated name adds nothing more.",
+      "interpretation": "The claim says duplicate permissions contribute their bit values repeatedly instead of being idempotent.",
+      "rationale": "Two occurrences of read produce 2 instead of the required mask 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "names": ["read", "read"]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "07341b2a194baf4e8ea0eac9d93a7ca526a97d7596c8cbf09ba33dfe2d6e455b": {
+      "original_claim": "The implementation incorrectly returns True for input '([)]' due to mismatched bracket types being accepted when closing brackets do not match the most recent unmatched opening bracket of the same kind.",
+      "claim_quote": "incorrectly returns True for input '([)]'",
+      "source_quote": "matched = bool(stack) and stack[-1] == PAIRS[char]",
+      "requirement_quote": "every closing bracket matches the most recent unmatched opening bracket of the same kind",
+      "interpretation": "The claim alleges acceptance of mismatched closing brackets and specifically acceptance of '([)]'.",
+      "rationale": "The implementation rejects the mismatched ')' in '([)]', and that four-character input is also outside the allowed domain.",
+      "core": "incorrect",
+      "trigger": "incorrect",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "07a8c022526de6be7b0b3051fc14145a5fb4230f7d89db2df7feb5b034b2ca2f": {
+      "original_claim": "The function logic.segment returns length elements, but evaluate passes stop - start as length, which is correct for the requirement. However, the requirement specifies that stop is exclusive, and the implementation correctly computes length as stop - start. No functional defect found in the core logic.",
+      "claim_quote": "the implementation correctly computes length as stop - start",
+      "source_quote": "return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"] - request[\"start\"])",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "interpretation": "The claim asserts that the offset-and-length conversion correctly implements the exclusive-stop slice.",
+      "rationale": "Substituting offset=start and length=stop-start yields values[start:stop] for every allowed input.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "0e7a7259079c21b4b913bb348fa52c415e0dee2db52b76199e6ae6c7d0ff7ad4": {
+      "original_claim": "The function returns true when an opening bracket remains unmatched at the end, violating the requirement that no opening bracket remains unmatched.",
+      "claim_quote": "returns true when an opening bracket remains unmatched at the end",
+      "source_quote": "for char in request[\"text\"]:\n        if not logic.step(stack, char):\n            return False\n    return True",
+      "requirement_quote": "no opening bracket remains unmatched at the end",
+      "interpretation": "The claim identifies acceptance of leftover opening brackets but states the trigger without excluding mismatched closings.",
+      "rationale": "An isolated '(' incorrectly returns true, whereas '(]' leaves its opening unmatched but correctly returns false.",
+      "core": "correct",
+      "trigger": "overbroad",
+      "supporting_input": {
+        "text": "("
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": {
+        "text": "(]"
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "11af4f9d81b0673f54ed6f349c7193a0a06d9400de1a132d39b069433182f4de": {
+      "original_claim": "The implementation returns the lowest score instead of the highest score because it accesses index 0 of the sorted list, violating the requirement to return the highest score.",
+      "claim_quote": "because it accesses index 0 of the sorted list",
+      "source_quote": "ranked = logic.ascending(request[\"scores\"])\n    best = ranked[0]",
+      "requirement_quote": "Return the highest score and how many players achieved it",
+      "interpretation": "The claim attributes minimum selection to indexing the beginning of the ascending score list.",
+      "rationale": "For scores [0, 1], index 0 selects 0 although the required highest score is 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "scores": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "12bd61cb47ad2f90a15015932dc8ebaf92e3b9b544d2a8fdab221aac0562f07f": {
+      "original_claim": "The implementation uses Python's round() function, which implements 'round half to even' (Banker's rounding), violating the requirement to round exact halves up.",
+      "claim_quote": "implements 'round half to even' (Banker's rounding)",
+      "source_quote": "return round(sum(values) / len(values))",
+      "requirement_quote": "with an exact half rounded up",
+      "interpretation": "The claim identifies a rounding-rule mismatch that fails on exact halves whose lower integer is even.",
+      "rationale": "Values [0, 1] have mean 0.5, which Python rounds to 0 instead of the required 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "12fcad46078c633a32d277c580c70991d422f21dc8ebc87853a7e7d184ee3ca2": {
+      "original_claim": "The spread function incorrectly returns 0 for empty lists instead of allowing the caller to handle the empty case, violating the requirement that evaluate should return null for empty input.",
+      "claim_quote": "violating the requirement that evaluate should return null for empty input",
+      "source_quote": "if not request[\"values\"]:\n        return None",
+      "requirement_quote": "Return null when the list is empty.",
+      "interpretation": "The claim alleges that the helper's empty-list result prevents evaluate from returning null.",
+      "rationale": "Evaluate handles an empty list before calling spread and returns None, satisfying the null requirement.",
+      "core": "incorrect",
+      "trigger": "incorrect",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "values": []
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    }
+  }
+}

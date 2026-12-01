@@ -1,0 +1,4 @@
+# Captured stdout is byte-bound evidence, including its original spacing.
+studies/google-cloud-orchestration-patterns/appendices/agent-scaling-analysis-reproduction/evidence/v2.1.3-default.stdout.txt -text -whitespace
+studies/google-cloud-orchestration-patterns/appendices/agent-scaling-analysis-reproduction/evidence/v2.2.3-default.stdout.txt -text -whitespace
+studies/google-cloud-orchestration-patterns/appendices/agent-scaling-analysis-reproduction/evidence/v2.2.3-reproduction.stdout.txt -text -whitespace

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "parent_article": "../../README.md",
+  "appendix_role": "Earlier computational reproduction",
+  "study_id": "agent-scaling-analysis-reproduction",
+  "title": "Does the corrected agent-scaling analysis reproduce its reported numbers?",
+  "kind": "computational-reproduction",
+  "status": "approved-for-publication",
+  "topics": [
+    "ai",
+    "technology",
+    "reproducibility"
+  ],
+  "question": "Do fixed released analysis scripts reconstruct the documented 260-configuration regression target, and does the earlier release fail that check?",
+  "dates": {
+    "research_started_on": "2026-11-21",
+    "research_ended_on": "2026-11-21",
+    "source_cutoff_on": "2026-11-21",
+    "published_at": null,
+    "evidence_checked_on": "2026-11-21",
+    "execution_started_at": "2026-11-21T11:24:34+00:00",
+    "execution_finished_at": "2026-11-21T11:24:41+00:00"
+  },
+  "scope": {
+    "applies_to": [
+      "358d67e24c616073127ce1a8b78d4b632162848c",
+      "8673d6a8d5a764a07b08e4283492380d80257223"
+    ],
+    "limits": [
+      "Reuses upstream data and analysis code.",
+      "No new model inference or independent outcome collection.",
+      "Known correction selected before execution; not a blind discovery.",
+      "No audit of all printed statistics or broad architecture-selection claims."
+    ]
+  },
+  "review": {
+    "human_editorial_approval": null,
+    "external_reviews": [],
+    "formal_peer_review": null,
+    "parent_article_editorial_approval": {
+      "editor": "Will Bohn",
+      "approved_on": "2026-12-01",
+      "record": "../../metadata.json",
+      "scope": "Covered as supporting material for the consolidated article; no separate human re-adjudication or peer review is claimed."
+    }
+  },
+  "provenance": {
+    "human_contributors": [],
+    "ai_assistance": [
+      {
+        "assistant": "Hermes Agent",
+        "provider": "openai-codex",
+        "model": "gpt-6-astra-900k",
+        "identity_basis": "Active session metadata; exact provider snapshot not exposed.",
+        "roles": [
+          "source inspection",
+          "execution setup",
+          "analysis checking",
+          "writing"
+        ],
+        "sampling_settings": null
+      }
+    ],
+    "harness": {
+      "name": "Hermes Agent",
+      "runtime_version": null,
+      "runtime_revision": null,
+      "note": "No serving-runtime revision independently captured for this session."
+    },
+    "analysis_environment": {
+      "python": "3.12.16 (main, Nov 11 2026, 00:15:59) [Clang 23.1.3 ]",
+      "packages": {
+        "threadpoolctl": "3.8.0",
+        "cloudpickle": "3.1.3",
+        "python-dateutil": "4.0.0",
+        "packaging": "26.3",
+        "patsy": "1.0.3",
+        "pytz": "2026.6",
+        "joblib": "1.6.0",
+        "tzdata": "2026.6",
+        "numpy": "2.3.2",
+        "scikit-learn": "1.7.1",
+        "statsmodels": "0.14.6",
+        "scipy": "1.16.1",
+        "pandas": "2.3.1"
+      }
+    },
+    "method_file": "methods.md",
+    "source_file": "sources.md"
+  },
+  "execution": {
+    "analysis_invocations": 3,
+    "new_model_inference_runs": 0,
+    "evidence_manifest": "evidence/manifest.json",
+    "summary": "evidence/summary.json"
+  },
+  "freshness": {
+    "status": "fixed-version-result",
+    "recheck_when": [
+      "Different upstream code or data.",
+      "Different analysis implementation or dependency environment."
+    ],
+    "superseded_by": null
+  },
+  "funding_and_conflicts": {
+    "status": "human-declared",
+    "statement": "Funding and conflicts: none declared by the responsible editor.",
+    "editor_declaration": "None.",
+    "declared_by": "Will Bohn",
+    "cost_note": "This is not a claim of zero computing or service expenditure; observed costs and their limits are reported separately."
+  },
+  "rights": {
+    "original_writing": "CC-BY-4.0",
+    "original_code": "MIT",
+    "upstream_notice": "evidence/upstream-LICENSE.txt"
+  },
+  "publication_authorized": true
+}

@@ -1,0 +1,434 @@
+
+==========================================================================================
+EXTENDED MIXED-EFFECTS REGRESSION: 4 → 6 BENCHMARKS
+==========================================================================================
+  Statistical robustness analysis
+  Methodology: identical to mixed_effect_model.ipynb Cell 6
+  New data source: scripts/per_instance_results_swe_tb.csv
+
+  CSV path: /work/scripts/per_instance_results_swe_tb.csv
+
+  Loaded 90 new rows from CSV (swebench-verified + terminalbench, 5 architectures × 9 models each; the ten gemini-3-flash-preview rows are excluded below)
+
+==========================================================================================
+DATASET SUMMARY
+==========================================================================================
+
+  4-benchmark (original)  (N=180)
+    browsecomp_plus_sampled_100               n= 45  tools= 3  perf=0.305±0.095
+    finance-agent                             n= 45  tools= 5  perf=0.548±0.232
+    plancraft-test                            n= 45  tools= 4  perf=0.340±0.160
+    workbench                                 n= 45  tools=16  perf=0.618±0.081
+
+  6-benchmark (extended)  (N=260)
+    browsecomp_plus_sampled_100               n= 45  tools= 3  perf=0.305±0.095
+    finance-agent                             n= 45  tools= 5  perf=0.548±0.232
+    plancraft-test                            n= 45  tools= 4  perf=0.340±0.160
+    swebench-verified                         n= 40  tools= 7  perf=0.465±0.169
+    terminalbench                             n= 40  tools= 2  perf=0.292±0.128
+    workbench                                 n= 45  tools=16  perf=0.618±0.081
+
+==========================================================================================
+VIF CHECK (centered intelligence reduces multicollinearity)
+==========================================================================================
+
+  4-benchmark  (intelligence centering offset = 56.8889)
+  Variable                                  VIF
+  intelligence_centered                    1.11
+  intelligence_sq_centered                 1.03
+  single_agent_baseline                    1.66
+  efficiency                               1.00
+  log_tools                                1.53
+
+  6-benchmark  (intelligence centering offset = 57.4615)
+  Variable                                  VIF
+  intelligence_centered                    1.08
+  intelligence_sq_centered                 1.02
+  single_agent_baseline                    1.51
+  efficiency                               1.00
+  log_tools                                1.45
+
+==========================================================================================
+MODEL RESULTS — ORIGINAL 4-BENCHMARK (N=180, benchmarks=4)
+==========================================================================================
+
+  Training R²      = 0.6132
+  Adjusted R²      = 0.5753
+  R²_CV (5-fold)   = 0.5241 (±0.0334)
+  AIC              = -201.23
+  N observations   = 180
+  Parameters       = 20 (incl. intercept)
+  Intelligence mean (centering offset) = 56.8889
+
+------------------------------------------------------------------------------------------
+ALL COEFFICIENTS (standardized)
+------------------------------------------------------------------------------------------
+Variable                              Beta          SE    CI_lower    CI_upper   p-value     Sig
+  --------------------------------------------------------------------------------------
+  Intercept                         0.4528      0.0099      0.4334      0.4721    0.0000     ***
+  intelligence_centered             0.1706      0.0515      0.0696      0.2715    0.0011      **
+  intelligence_sq_centered          0.0066      0.0100     -0.0130      0.0263    0.5093        
+  log_tools                         0.4108      0.0611      0.2911      0.5305    0.0000     ***
+  log_agents                        0.0417      0.0626     -0.0809      0.1643    0.5063        
+  log_overhead                      0.0566      0.0254      0.0068      0.1065    0.0274       *
+  message_density                  -0.0597      0.0286     -0.1157     -0.0038    0.0380       *
+  redundancy                        0.0117      0.0250     -0.0374      0.0607    0.6413        
+  efficiency                       -0.0707      0.0353     -0.1398     -0.0015    0.0470       *
+  log_error_amp                    -0.0437      0.0355     -0.1133      0.0260    0.2212        
+  single_agent_baseline             0.3153      0.0663      0.1853      0.4453    0.0000     ***
+  intel_x_efficiency               -0.0224      0.0267     -0.0748      0.0300    0.4035        
+  error_x_baseline                 -0.0653      0.0411     -0.1460      0.0153    0.1142        
+  overhead_x_tools                 -0.1622      0.0403     -0.2412     -0.0831    0.0001     ***
+  redundancy_x_agents               0.0586      0.0125      0.0341      0.0831    0.0000     ***
+  msg_density_x_intel              -0.0114      0.0233     -0.0572      0.0343    0.6256        
+  efficiency_x_tools               -0.2666      0.0453     -0.3555     -0.1778    0.0000     ***
+  baseline_x_agents                -0.4043      0.0778     -0.5567     -0.2519    0.0000     ***
+  intel_x_tools                    -0.0688      0.0353     -0.1379      0.0004    0.0530       †
+  error_x_tools                    -0.0190      0.0284     -0.0746      0.0367    0.5058        
+
+------------------------------------------------------------------------------------------
+SIGNIFICANT PREDICTORS (p < 0.05), sorted by |beta|
+------------------------------------------------------------------------------------------
+  log_tools                     beta= 0.4108  95%CI [ 0.2911,  0.5305]  p=0.0000 ***
+  baseline_x_agents             beta=-0.4043  95%CI [-0.5567, -0.2519]  p=0.0000 ***
+  single_agent_baseline         beta= 0.3153  95%CI [ 0.1853,  0.4453]  p=0.0000 ***
+  efficiency_x_tools            beta=-0.2666  95%CI [-0.3555, -0.1778]  p=0.0000 ***
+  intelligence_centered         beta= 0.1706  95%CI [ 0.0696,  0.2715]  p=0.0011 **
+  overhead_x_tools              beta=-0.1622  95%CI [-0.2412, -0.0831]  p=0.0001 ***
+  efficiency                    beta=-0.0707  95%CI [-0.1398, -0.0015]  p=0.0470 *
+  message_density               beta=-0.0597  95%CI [-0.1157, -0.0038]  p=0.0380 *
+  redundancy_x_agents           beta= 0.0586  95%CI [ 0.0341,  0.0831]  p=0.0000 ***
+  log_overhead                  beta= 0.0566  95%CI [ 0.0068,  0.1065]  p=0.0274 *
+
+------------------------------------------------------------------------------------------
+MARGINALLY SIGNIFICANT (0.05 <= p < 0.10)
+------------------------------------------------------------------------------------------
+  intel_x_tools                 beta=-0.0688  p=0.0530 †
+
+------------------------------------------------------------------------------------------
+LEAVE-ONE-DATASET-OUT CV
+------------------------------------------------------------------------------------------
+  Held-out browsecomp_plus_sampled_100          R² = -1.0256
+  Held-out finance-agent                        R² = -0.2853
+  Held-out plancraft-test                       R² = -0.1097
+  Held-out workbench                            R² = -162.6612
+
+  LODO mean R² = -41.0205 (±81.0948)
+
+==========================================================================================
+MODEL RESULTS — EXTENDED 6-BENCHMARK (N=260, benchmarks=6)
+==========================================================================================
+
+  Training R²      = 0.4633
+  Adjusted R²      = 0.4280
+  R²_CV (5-fold)   = 0.3728 (±0.1702)
+  AIC              = -236.33
+  N observations   = 260
+  Parameters       = 20 (incl. intercept)
+  Intelligence mean (centering offset) = 57.4615
+
+------------------------------------------------------------------------------------------
+ALL COEFFICIENTS (standardized)
+------------------------------------------------------------------------------------------
+Variable                              Beta          SE    CI_lower    CI_upper   p-value     Sig
+  --------------------------------------------------------------------------------------
+  Intercept                         0.4300      0.0092      0.4119      0.4481    0.0000     ***
+  intelligence_centered             0.1255      0.0470      0.0333      0.2176    0.0081      **
+  intelligence_sq_centered         -0.0003      0.0093     -0.0186      0.0180    0.9767        
+  log_tools                         0.1655      0.0359      0.0952      0.2358    0.0000     ***
+  log_agents                        0.0404      0.0581     -0.0735      0.1543    0.4873        
+  log_overhead                      0.0114      0.0224     -0.0325      0.0553    0.6113        
+  message_density                  -0.0128      0.0235     -0.0588      0.0332    0.5853        
+  redundancy                        0.0063      0.0224     -0.0376      0.0502    0.7799        
+  efficiency                       -0.0106      0.0311     -0.0715      0.0503    0.7334        
+  log_error_amp                     0.0135      0.0305     -0.0463      0.0734    0.6578        
+  single_agent_baseline             0.2498      0.0749      0.1030      0.3966    0.0010     ***
+  intel_x_efficiency               -0.0112      0.0249     -0.0601      0.0376    0.6529        
+  error_x_baseline                 -0.0797      0.0346     -0.1476     -0.0118    0.0222       *
+  overhead_x_tools                 -0.0327      0.0261     -0.0839      0.0185    0.2114        
+  redundancy_x_agents               0.0244      0.0115      0.0020      0.0469    0.0341       *
+  msg_density_x_intel              -0.0162      0.0217     -0.0587      0.0263    0.4565        
+  efficiency_x_tools               -0.0955      0.0298     -0.1540     -0.0370    0.0016      **
+  baseline_x_agents                -0.2359      0.0813     -0.3954     -0.0765    0.0041      **
+  intel_x_tools                    -0.0507      0.0318     -0.1130      0.0115    0.1115        
+  error_x_tools                     0.0220      0.0226     -0.0223      0.0664    0.3316        
+
+------------------------------------------------------------------------------------------
+SIGNIFICANT PREDICTORS (p < 0.05), sorted by |beta|
+------------------------------------------------------------------------------------------
+  single_agent_baseline         beta= 0.2498  95%CI [ 0.1030,  0.3966]  p=0.0010 ***
+  baseline_x_agents             beta=-0.2359  95%CI [-0.3954, -0.0765]  p=0.0041 **
+  log_tools                     beta= 0.1655  95%CI [ 0.0952,  0.2358]  p=0.0000 ***
+  intelligence_centered         beta= 0.1255  95%CI [ 0.0333,  0.2176]  p=0.0081 **
+  efficiency_x_tools            beta=-0.0955  95%CI [-0.1540, -0.0370]  p=0.0016 **
+  error_x_baseline              beta=-0.0797  95%CI [-0.1476, -0.0118]  p=0.0222 *
+  redundancy_x_agents           beta= 0.0244  95%CI [ 0.0020,  0.0469]  p=0.0341 *
+
+------------------------------------------------------------------------------------------
+MARGINALLY SIGNIFICANT (0.05 <= p < 0.10)
+------------------------------------------------------------------------------------------
+  None
+
+------------------------------------------------------------------------------------------
+LEAVE-ONE-DATASET-OUT CV
+------------------------------------------------------------------------------------------
+  Held-out browsecomp_plus_sampled_100          R² = -0.1077
+  Held-out finance-agent                        R² = -0.5733
+  Held-out plancraft-test                       R² = -0.5376
+  Held-out workbench                            R² = -10.1430
+  Held-out swebench-verified                    R² = -0.6898
+  Held-out terminalbench                        R² = -0.4759
+
+  LODO mean R² = -2.0879 (±3.9511)
+
+==========================================================================================
+COMPARISON: ORIGINAL (4 benchmarks) vs EXTENDED (6 benchmarks)
+==========================================================================================
+
+  Metric                              4-benchmark      6-benchmark       Delta
+  ---------------------------------------------------------------------------
+  N observations                           180.00           260.00      +80.00
+  R²_train                                 0.6132           0.4633     -0.1499
+  Adjusted R²                              0.5753           0.4280     -0.1473
+  R²_CV (5-fold mean)                      0.5241           0.3728     -0.1513
+  R²_CV (5-fold std)                       0.0334           0.1702     +0.1367
+  AIC                                     -201.23          -236.33      -35.10
+  LODO R² (mean)                         -41.0205          -2.0879    +38.9326
+
+==========================================================================================
+KEY FINDINGS: REPLICATION CHECK (4-bm vs 6-bm)
+==========================================================================================
+Predictor                       4bm_beta     4bm_p  6bm_beta     6bm_p   sign_ok  p<0.05_ok        status
+  ---------------------------------------------------------------------------------------------------------
+  efficiency_x_tools               -0.2666    0.0000   -0.0955    0.0016       YES       YES         HOLDS
+  baseline_x_agents                -0.4043    0.0000   -0.2359    0.0041       YES       YES         HOLDS
+  overhead_x_tools                 -0.1622    0.0001   -0.0327    0.2114       YES        NO      WEAKENED
+  redundancy_x_agents               0.0586    0.0000    0.0244    0.0341       YES       YES         HOLDS
+  intelligence_centered             0.1706    0.0011    0.1255    0.0081       YES       YES         HOLDS
+  error_x_tools                    -0.0190    0.5058    0.0220    0.3316        NO        NO      REVERSED
+
+  Expected sign: efficiency_x_tools (-), baseline_x_agents (-),
+    overhead_x_tools (-), intelligence_centered (+), redundancy_x_agents (+)
+
+==========================================================================================
+NEW BENCHMARK DATA SUMMARY (for verification)
+==========================================================================================
+
+  swebench-verified (tool_count=7):
+architecture                multi-agent-centralized  multi-agent-decentralized  multi-agent-hybrid  multi-agent-independent  single-agent
+model                                                                                                                                    
+claude-sonnet-4-20250514                       0.50                       0.55                0.45                     0.30          0.70
+claude-sonnet-4-5-20250929                     0.70                       0.70                0.70                     0.55          0.75
+gemini-2.0-flash                               0.25                       0.25                0.30                     0.40          0.15
+gemini-2.5-flash                               0.35                       0.35                0.45                     0.40          0.50
+gemini-2.5-pro                                 0.55                       0.45                0.60                     0.50          0.70
+gemini-3-flash-preview                         0.75                       0.80                0.75                     0.60          0.80
+gpt-5                                          0.60                       0.70                0.55                     0.55          0.65
+gpt-5-mini                                     0.50                       0.30                0.50                     0.45          0.40
+gpt-5-nano                                     0.35                       0.35                0.30                     0.25          0.05
+
+  terminalbench (tool_count=2):
+architecture                multi-agent-centralized  multi-agent-decentralized  multi-agent-hybrid  multi-agent-independent  single-agent
+model                                                                                                                                    
+claude-sonnet-4-20250514                       0.25                       0.35                0.25                     0.35          0.25
+claude-sonnet-4-5-20250929                     0.45                       0.40                0.50                     0.40          0.60
+gemini-2.0-flash                               0.15                       0.05                0.05                     0.20          0.15
+gemini-2.5-flash                               0.25                       0.25                0.25                     0.20          0.20
+gemini-2.5-pro                                 0.10                       0.30                0.25                     0.30          0.45
+gemini-3-flash-preview                         0.50                       0.55                0.45                     0.50          0.60
+gpt-5                                          0.45                       0.45                0.50                     0.45          0.30
+gpt-5-mini                                     0.15                       0.30                0.20                     0.45          0.30
+gpt-5-nano                                     0.20                       0.25                0.20                     0.30          0.25
+
+==========================================================================================
+REPRODUCIBILITY NOTES
+==========================================================================================
+
+  1. Original data: embedded from colab_analysis/mixed_effect_model.ipynb Cell 6 (180 rows)
+  2. New data: aggregated from scripts/per_instance_results_swe_tb.csv (80 rows; the 10 gemini-3-flash-preview rows are excluded)
+     - Each (dataset, architecture, model) cell = mean of 20 instances
+  3. Intelligence scores: Table 6 of paper; gemini-3-flash-preview=75 (Supplementary Table S1), not used by the N=260 analysis
+  4. Coordination metrics: Table 5 of paper (unchanged, per-architecture)
+  5. Tool counts: original benchmarks unchanged; swebench-verified=7, terminalbench=2
+  6. Model formula: identical 19-predictor formula from Cell 6
+  7. Standardization: StandardScaler fit on full dataset (5-fold CV re-fits within each fold)
+  8. 5-fold CV: KFold(n_splits=5, shuffle=True, random_state=42) — matches original
+  9. LODO CV: leave-one-dataset-out; scaler re-fit on training datasets within each fold
+  10. Intelligence centering: I_centered = I - mean(I); centering offset differs between
+      4-bm and 6-bm models because the new models shift the mean
+      → 4-bm offset reported above; use that value when citing paper results
+    
+
+==========================================================================================
+MULTIPLE COMPARISON CORRECTION (robustness check)
+==========================================================================================
+  Total hypotheses tested: 19 predictors (intercept excluded)
+  Methods: Holm-Bonferroni (step-down) and standard Bonferroni
+  Significance threshold: p < 0.05 after correction
+
+  Predictor                              Raw p        Holm p  Bonferroni p  Sig(raw)  Sig(Holm)  Sig(Bonf)
+  -------------------------------------------------------------------------------------------------
+  log_tools                             0.0000        0.0001        0.0001         *         *         *
+  single_agent_baseline                 0.0010        0.0177        0.0187         *         *         *
+  efficiency_x_tools                    0.0016        0.0264        0.0296         *         *         *
+  baseline_x_agents                     0.0041        0.0651        0.0773         *                    
+  intelligence_centered                 0.0081        0.1222        0.1548         *                    
+  error_x_baseline                      0.0222        0.3104        0.4213         *                    
+  redundancy_x_agents                   0.0341        0.4436        0.6483         *                    
+  intel_x_tools                         0.1115        1.0000        1.0000                              
+  overhead_x_tools                      0.2114        1.0000        1.0000                              
+  error_x_tools                         0.3316        1.0000        1.0000                              
+  msg_density_x_intel                   0.4565        1.0000        1.0000                              
+  log_agents                            0.4873        1.0000        1.0000                              
+  message_density                       0.5853        1.0000        1.0000                              
+  log_overhead                          0.6113        1.0000        1.0000                              
+  intel_x_efficiency                    0.6529        1.0000        1.0000                              
+  log_error_amp                         0.6578        1.0000        1.0000                              
+  efficiency                            0.7334        1.0000        1.0000                              
+  redundancy                            0.7799        1.0000        1.0000                              
+  intelligence_sq_centered              0.9767        1.0000        1.0000                              
+
+  Total hypotheses tested          : 19
+  Significant at p<0.05 (raw)      : 7 / 19
+  Significant after Holm-Bonferroni: 3 / 19
+  Significant after Bonferroni     : 3 / 19
+
+  Predictors surviving Holm-Bonferroni correction (p_holm < 0.05):
+    log_tools                         raw p=0.0000  holm p=0.0001
+    single_agent_baseline             raw p=0.0010  holm p=0.0177
+    efficiency_x_tools                raw p=0.0016  holm p=0.0264
+
+  NOTE: Holm-Bonferroni is the recommended step-down procedure
+  (more powerful than Bonferroni while controlling family-wise error rate).
+  All 19 predictor coefficients constitute a single family of hypotheses.
+
+==========================================================================================
+CLUSTER-ROBUST STANDARD ERRORS — PSEUDOREPLICATION CHECK
+  Clustering on 'dataset'  (G = 6 clusters)
+==========================================================================================
+
+  MOTIVATION (the prior critique):
+    Tool count is constant within each dataset. Treating the 260 per-configuration
+    observations as i.i.d. may overstate effective sample size and yield spuriously
+    small p-values for predictors that vary only at the dataset level (e.g.,
+    log_tools and all tool-interaction terms).
+
+  METHOD:
+    OLS point estimates (beta coefficients) are UNCHANGED.
+    Standard errors are re-estimated using the cluster-robust sandwich estimator
+    via statsmodels get_robustcov_results(cov_type='cluster', groups=dataset).
+    This is the standard CR1 estimator with small-sample correction:
+        V_CR1 = G/(G-1) * (N-1)/(N-K) * sum_g(X_g' e_g e_g' X_g)
+    where g indexes clusters, e_g are within-cluster OLS residuals.
+
+  *** IMPORTANT CAVEAT — SMALL NUMBER OF CLUSTERS (G = 6) ***
+    Cluster-robust SEs are asymptotically valid as G -> infinity.  With G = 6:
+      - The variance estimator itself has high sampling variability.
+      - p-values use t_{G-1} = t_5 distribution; critical value at alpha=0.05
+        (two-tailed) is t_{5, 0.025} ~= 2.571 vs naive z ~= 1.960.
+      - This critical-value shift alone widens p-values substantially.
+      - Wild cluster bootstrap (not implemented) would be more reliable for G<10.
+    These results are presented as a sensitivity analysis for the prior critique.
+    The primary analysis uses homoskedastic OLS SEs consistent with the original
+    4-benchmark methodology.
+    
+
+------------------------------------------------------------------------------------------
+SIDE-BY-SIDE: NAIVE OLS p-values vs CLUSTER-ROBUST p-values  (G=6)
+------------------------------------------------------------------------------------------
+  Naive SEs use z-distribution; Robust SEs use t_{G-1} = t_{5} (critical value at alpha=0.05: 2.5706)
+
+  Variable                            Coef   Naive SE    Naive p   N.sig  Robust SE   Robust p    R.sig        Status
+  -------------------------------------------------------------------------------------------------------------------
+  Intercept                         0.4300     0.0092     0.0000     ***     0.0303     0.0000      ***              
+  intelligence_centered             0.1255     0.0470     0.0081      **     0.0529     0.0639        †      LOST SIG
+  intelligence_sq_centered         -0.0003     0.0093     0.9767             0.0046     0.9551              unchanged
+  log_tools                         0.1655     0.0359     0.0000     ***     0.1076     0.1848               LOST SIG
+  log_agents                        0.0404     0.0581     0.4873             0.0293     0.2256              unchanged
+  log_overhead                      0.0114     0.0224     0.6113             0.0182     0.5591              unchanged
+  message_density                  -0.0128     0.0235     0.5853             0.0147     0.4221              unchanged
+  redundancy                        0.0063     0.0224     0.7799             0.0063     0.3632              unchanged
+  efficiency                       -0.0106     0.0311     0.7334             0.0239     0.6761              unchanged
+  log_error_amp                     0.0135     0.0305     0.6578             0.0292     0.6623              unchanged
+  single_agent_baseline             0.2498     0.0749     0.0010     ***     0.0508     0.0044       **     unchanged
+  intel_x_efficiency               -0.0112     0.0249     0.6529             0.0237     0.6555              unchanged
+  error_x_baseline                 -0.0797     0.0346     0.0222       *     0.0266     0.0302        *     unchanged
+  overhead_x_tools                 -0.0327     0.0261     0.2114             0.0557     0.5821              unchanged
+  redundancy_x_agents               0.0244     0.0115     0.0341       *     0.0180     0.2330               LOST SIG
+  msg_density_x_intel              -0.0162     0.0217     0.4565             0.0137     0.2926              unchanged
+  efficiency_x_tools               -0.0955     0.0298     0.0016      **     0.0668     0.2123               LOST SIG
+  baseline_x_agents                -0.2359     0.0813     0.0041      **     0.1046     0.0737        †      LOST SIG
+  intel_x_tools                    -0.0507     0.0318     0.1115             0.0387     0.2470              unchanged
+  error_x_tools                     0.0220     0.0226     0.3316             0.0381     0.5879              unchanged
+
+------------------------------------------------------------------------------------------
+SIGNIFICANCE CHANGES SUMMARY (alpha = 0.05)
+------------------------------------------------------------------------------------------
+
+  Predictors that LOST significance  (naive p<0.05 -> robust p>=0.05):
+    intelligence_centered             naive p=0.0081**   ->  robust p=0.0639†  
+    log_tools                         naive p=0.0000***  ->  robust p=0.1848   
+    redundancy_x_agents               naive p=0.0341*    ->  robust p=0.2330   
+    efficiency_x_tools                naive p=0.0016**   ->  robust p=0.2123   
+    baseline_x_agents                 naive p=0.0041**   ->  robust p=0.0737†  
+
+  INTERPRETATION: These predictors vary primarily at the dataset level
+  (e.g., log_tools is identical for all 45 rows within a dataset).
+  The effective sample size for dataset-level predictors is G=6,
+  making naive inference unreliable.  Treat these p-values cautiously.
+
+------------------------------------------------------------------------------------------
+SE INFLATION RATIOS: robust_SE / naive_SE  (ratio>1 = naive over-confident)
+------------------------------------------------------------------------------------------
+
+  Variable                            SE ratio    naive SE   robust SE               Direction
+  ------------------------------------------------------------------------------------------
+  log_tools                              3.001      0.0359      0.1076    naive over-confident
+  efficiency_x_tools                     2.239      0.0298      0.0668    naive over-confident
+  overhead_x_tools                       2.131      0.0261      0.0557    naive over-confident
+  error_x_tools                          1.681      0.0226      0.0381    naive over-confident
+  redundancy_x_agents                    1.571      0.0115      0.0180    naive over-confident
+  baseline_x_agents                      1.286      0.0813      0.1046    naive over-confident
+  intel_x_tools                          1.219      0.0318      0.0387    naive over-confident
+  intelligence_centered                  1.125      0.0470      0.0529    naive over-confident
+  log_error_amp                          0.956      0.0305      0.0292     naive conservative 
+  intel_x_efficiency                     0.950      0.0249      0.0237     naive conservative 
+  log_overhead                           0.814      0.0224      0.0182     naive conservative 
+  efficiency                             0.769      0.0311      0.0239     naive conservative 
+  error_x_baseline                       0.768      0.0346      0.0266     naive conservative 
+  single_agent_baseline                  0.678      0.0749      0.0508     naive conservative 
+  msg_density_x_intel                    0.634      0.0217      0.0137     naive conservative 
+  message_density                        0.625      0.0235      0.0147     naive conservative 
+  log_agents                             0.503      0.0581      0.0293     naive conservative 
+  intelligence_sq_centered               0.494      0.0093      0.0046     naive conservative 
+  redundancy                             0.280      0.0224      0.0063     naive conservative 
+
+------------------------------------------------------------------------------------------
+REPRODUCIBILITY NOTES FOR PAPER (Cluster-Robust Analysis)
+------------------------------------------------------------------------------------------
+
+  Cluster-robust SE estimation details:
+    Estimator        : CR1 sandwich (statsmodels get_robustcov_results)
+    Cluster variable : dataset  (G = 6)
+    N observations   : 260
+    K parameters     : 20  (including intercept)
+    Small-sample correction applied:
+        scale = G/(G-1) * (N-1)/(N-K)
+               = 6/5 * 259/240
+               = 1.2950
+    Degrees of freedom for t-tests : G-1 = 5
+    Critical value alpha=0.05 (two-tailed) :
+        t_{5, 0.025} = 2.5706  (vs naive z = 1.9600)
+    OLS coefficients : identical to naive OLS (betas unchanged)
+
+  Caveat for paper:
+    With only G=6 clusters, the CR1 estimator has high finite-sample
+    variability.  Wild cluster bootstrap (Cameron, Gelbach & Miller 2008)
+    would be preferable but is not standard in statsmodels.  Results above
+    are reported as a robustness check addressing the prior critique's concern about
+    pseudoreplication.  The primary analysis uses homoskedastic OLS SEs,
+    consistent with the original 4-benchmark methodology and with the fact
+    that the regression already conditions on dataset-level predictors
+    (log_tools, coordination metrics) rather than treating datasets as
+    a random sample from a larger population.
+    

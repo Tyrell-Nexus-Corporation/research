@@ -1,0 +1,70 @@
+{
+  "pdf_sha256": "70e02f3c03e3ec9c53e0a6655c7a339ada460b76448b0078a4856ba278c4fb6c",
+  "counts_solo_then_coop": {
+    "gpt-5": [
+      315,
+      183
+    ],
+    "claude": [
+      307,
+      168
+    ],
+    "minimax": [
+      236,
+      91
+    ],
+    "qwen coder": [
+      141,
+      87
+    ],
+    "qwen": [
+      41,
+      30
+    ],
+    "pooled": [
+      1039,
+      558
+    ]
+  },
+  "sum_of_model_rows_solo_then_coop": [
+    1040,
+    559
+  ],
+  "relative_drop_percent_by_model_from_counts": {
+    "gpt-5": 41.9047619047619,
+    "claude": 45.27687296416938,
+    "minimax": 61.44067796610169,
+    "qwen coder": 38.297872340425535,
+    "qwen": 26.82926829268293
+  },
+  "equal_model_mean_relative_drop_percent": 42.74989069362829,
+  "relative_drop_percent_from_summed_counts": 46.25,
+  "relative_drop_percent_from_printed_pooled_counts": 46.29451395572666,
+  "printed_pooled_auc_retention": 0.59,
+  "leaderboard_sha256": "51e9c871a41d0f5c539ad9edf9c926db2d1d784d849a4f408915c52b1e609d4e",
+  "leaderboard_percent_solo_then_coop": {
+    "GPT-5": [
+      48.31,
+      27.95
+    ],
+    "Claude Sonnet 4.5": [
+      47.1,
+      25.9
+    ],
+    "MiniMax M2": [
+      36.2,
+      14.0
+    ],
+    "Qwen3-Coder-30B": [
+      21.6,
+      13.3
+    ],
+    "Qwen3-30B": [
+      6.3,
+      4.6
+    ]
+  },
+  "leaderboard_mean_drop_percentage_points": 14.752000000000002,
+  "leaderboard_mean_relative_drop_percent": 42.77822380318282,
+  "leaderboard_relative_drop_percent_from_means": 46.24161494577144
+}

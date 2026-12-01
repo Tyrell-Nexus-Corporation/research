@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="390" viewBox="0 0 480 390" role="img" aria-labelledby="title desc" font-family="Arial, DejaVu Sans, sans-serif" fill="#172f36">
+  <title id="title">Correct code still drew blocks</title>
+  <desc id="desc">Each row covers twelve repaired-case panels. B means at least one raw block; N means no raw block; a question mark means unknown, not clear. Each segment is labeled by its meaning and count, not by color alone.</desc>
+  <rect x="0" y="0" width="480" height="390" rx="0" fill="#ffffff" stroke="none" stroke-width="1" />
+  <text x="16" y="32" font-size="24" font-weight="bold" text-anchor="start" fill="#172f36">Correct code still drew blocks</text>
+  <text x="16" y="58" font-size="17" font-weight="normal" text-anchor="start" fill="#172f36">Four reviewers per panel; 12 correct twins per row</text>
+  <text x="16" y="92" font-size="21" font-weight="bold" text-anchor="start" fill="#172f36">Gemma 4 31B</text>
+  <text x="16" y="135" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">Generalists</text>
+  <rect x="146" y="112" width="100.0" height="32" rx="0" fill="#924115" stroke="#b9c9c6" stroke-width="1" />
+  <text x="196.0" y="134" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">B4</text>
+  <rect x="246.0" y="112" width="175.0" height="32" rx="0" fill="#e6eeeb" stroke="#b9c9c6" stroke-width="1" />
+  <text x="333.5" y="134" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">N7</text>
+  <rect x="421.0" y="112" width="25.0" height="32" rx="0" fill="#ffffff" stroke="#b9c9c6" stroke-width="1" />
+  <text x="433.5" y="134" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">?1</text>
+  <text x="16" y="177" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">Specialists</text>
+  <rect x="146" y="154" width="75.0" height="32" rx="0" fill="#924115" stroke="#b9c9c6" stroke-width="1" />
+  <text x="183.5" y="176" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">B3</text>
+  <rect x="221.0" y="154" width="175.0" height="32" rx="0" fill="#e6eeeb" stroke="#b9c9c6" stroke-width="1" />
+  <text x="308.5" y="176" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">N7</text>
+  <rect x="396.0" y="154" width="50.0" height="32" rx="0" fill="#ffffff" stroke="#b9c9c6" stroke-width="1" />
+  <text x="421.0" y="176" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">?2</text>
+  <text x="16" y="220" font-size="21" font-weight="bold" text-anchor="start" fill="#172f36">Nemotron 3 Super</text>
+  <text x="16" y="263" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">Generalists</text>
+  <rect x="146" y="240" width="275.0" height="32" rx="0" fill="#924115" stroke="#b9c9c6" stroke-width="1" />
+  <text x="283.5" y="262" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">B11</text>
+  <rect x="421.0" y="240" width="25.0" height="32" rx="0" fill="#ffffff" stroke="#b9c9c6" stroke-width="1" />
+  <text x="433.5" y="262" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">?1</text>
+  <text x="16" y="305" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">Specialists</text>
+  <rect x="146" y="282" width="275.0" height="32" rx="0" fill="#924115" stroke="#b9c9c6" stroke-width="1" />
+  <text x="283.5" y="304" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">B11</text>
+  <rect x="421.0" y="282" width="25.0" height="32" rx="0" fill="#ffffff" stroke="#b9c9c6" stroke-width="1" />
+  <text x="433.5" y="304" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">?1</text>
+  <line x1="16" y1="320" x2="464" y2="320" stroke="#b9c9c6" stroke-width="1" />
+  <text x="16" y="346" font-size="18" font-weight="normal" text-anchor="start" fill="#172f36">B = blocked   N = no raw block   ? = unknown</text>
+  <text x="16" y="373" font-size="17" font-weight="normal" text-anchor="start" fill="#172f36">No raw block does not mean four valid approvals.</text>
+</svg>

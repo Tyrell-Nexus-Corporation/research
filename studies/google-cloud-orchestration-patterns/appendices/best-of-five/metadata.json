@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "parent_article": "../../README.md",
+  "appendix_role": "SQLite selection experiment",
+  "study_id": "best-of-five",
+  "title": "Can visible tests pick a good patch from five?",
+  "kind": "original-paired-model-experiment",
+  "status": "approved-for-publication",
+  "topics": [
+    "agent orchestration",
+    "patch selection",
+    "query optimization",
+    "held-out evaluation"
+  ],
+  "question": "On how many tasks does the patch selected from five independent attempts qualify on unseen workloads, compared with the first attempt or that attempt plus four rounds of revision?",
+  "dates": {
+    "created_at": "2026-11-22",
+    "research_started_on": "2026-11-22",
+    "research_ended_on": "2026-11-22",
+    "source_cutoff_on": "2026-11-22",
+    "published_at": null,
+    "evidence_checked_on": "2026-11-22"
+  },
+  "scope": {
+    "applies_to": "Six synthetic one-statement SQLite optimizations on one schema and one local Gemma model. Correct on all observed cases and median speedup of at least 1.50 on each of two held-out timing profiles.",
+    "limits": [
+      "One purposive task set and one run, not a population estimate.",
+      "Shared first attempt; rounds and patches are not additional independent tasks.",
+      "Equal per-turn token ceilings and public evaluation opportunities, not equal realized tokens or time.",
+      "Serialized local generation without tools: not five concurrent full coding agents or a rerun of SWE-bench."
+    ]
+  },
+  "review": {
+    "ai_copyediting": {
+      "model": "claude-opus-5-5",
+      "date": "2026-11-22",
+      "scope": "Earlier standalone draft, before consolidation; original paths and hashes are historical",
+      "record_access": "Historical private copyediting record; not approval of the consolidated article."
+    },
+    "human_editorial_approval": null,
+    "external_reviews": [],
+    "formal_peer_review": null,
+    "parent_article_editorial_approval": {
+      "editor": "Will Bohn",
+      "approved_on": "2026-12-01",
+      "record": "../../metadata.json",
+      "scope": "Covered as supporting material for the consolidated article; no separate human re-adjudication or peer review is claimed."
+    }
+  },
+  "provenance": {
+    "human_contributors": [],
+    "ai_assistance": [
+      {
+        "model": "gpt-6.2-astra",
+        "provider": "openai-codex",
+        "roles": [
+          "research design",
+          "fixture and harness authoring",
+          "execution",
+          "analysis",
+          "drafting and evidence checks"
+        ],
+        "identity_basis": "Active Hermes Agent Desktop session metadata; exact serving snapshot unknown. Not the patch builder.",
+        "fallback": "No route change observed; provider-internal routing unknown."
+      },
+      {
+        "model": "gemma-4-E4B-it-Q4_K_M",
+        "provider": "local llama.cpp",
+        "roles": [
+          "independent query generation",
+          "query revision"
+        ],
+        "identity_basis": "Pinned loaded GGUF digest, server fingerprint and per-completion model field in evidence/visible.jsonl.",
+        "fallback": "None; one fixed local model."
+      },
+      {
+        "model": "claude-opus-5-5",
+        "provider": "Anthropic firstParty",
+        "roles": [
+          "text-only readability copy-editing"
+        ],
+        "identity_basis": "Claude Code 2.1.329 assistant message and final modelUsage agreed; one turn, no tools.",
+        "fallback": "No other model reported."
+      }
+    ],
+    "harness": {
+      "orchestrator": "Hermes Agent Desktop",
+      "installed_hermes_cli": "0.23.3+560.g25a1302",
+      "desktop_runtime_revision": null,
+      "runner": "evidence/trial.py",
+      "engine": "llama.cpp b12110-cd959bae99",
+      "weights_sha256": "0ffb122c8b6921f13cbc34186e052524d0b5803b17f4867b7197a561400b3770",
+      "inference_device": "Vulkan0 AMD Radeon 890M Graphics (RADV STRIX1)",
+      "sql_cpu": "AMD Ryzen AI 9 HX 370, logical CPU 2",
+      "sqlite": "3.53.1",
+      "python": "3.14.9",
+      "os": "Linux 7.3.4-arch1-2 x86_64"
+    },
+    "method_file": "methods.md",
+    "source_file": "sources.md"
+  },
+  "execution": {
+    "experiment_performed": true,
+    "runs": [
+      {
+        "protocol": "evidence/protocol.md",
+        "registration": null,
+        "started_utc": "2026-11-22T06:36:46.317+00:00",
+        "locked_utc": "2026-11-22T06:39:40.731+00:00",
+        "hidden_started_utc": "2026-11-22T06:39:40.862+00:00",
+        "ended_utc": "2026-11-22T06:39:46.788+00:00",
+        "unit": "task",
+        "tasks": 6,
+        "physical_model_calls": 54,
+        "protocol_departures": [],
+        "public_observations": "evidence/visible.jsonl",
+        "locked_choices": "evidence/lock.json",
+        "hidden_observations": "evidence/hidden.jsonl",
+        "results": "evidence/results.json",
+        "scoring_replay": "evidence/report.py",
+        "second_calculation": "evidence/crosscheck.py"
+      }
+    ]
+  },
+  "freshness": {
+    "status": "fixed-version-pilot",
+    "recheck_when": [
+      "A different task set, visibility rule, model, timing environment, or actual-cost-matched design is tested."
+    ],
+    "superseded_by": null
+  },
+  "funding_and_conflicts": {
+    "status": "human-declared",
+    "statement": "Funding and conflicts: none declared by the responsible editor.",
+    "editor_declaration": "None.",
+    "declared_by": "Will Bohn",
+    "cost_note": "This is not a claim of zero computing or service expenditure; observed costs and their limits are reported separately."
+  },
+  "rights": {
+    "original_writing": "CC-BY-4.0",
+    "original_code": "MIT",
+    "third_party_materials": "Model-generated SQL labeled as such. No weights or upstream manuscripts redistributed. See sources.md."
+  },
+  "publication_authorized": true
+}

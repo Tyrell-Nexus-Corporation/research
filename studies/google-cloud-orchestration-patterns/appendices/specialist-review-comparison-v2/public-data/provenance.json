@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-28T09:28:45.578388+00:00",
+  "native_batches_verified": 25,
+  "native_response_ids_unique": true,
+  "completion_posts": 25,
+  "observed_models": {
+    "gpt-6-astra": 25
+  },
+  "native_tiers": {
+    "default": 25
+  },
+  "requested_reasoning_efforts": {
+    "high": 25
+  },
+  "all_native_final_texts_match": true,
+  "captured_response_inline_cost_usd": "0.042917425",
+  "verified_billing_usd": null,
+  "completion_elapsed_seconds": 2129.656358213979,
+  "judge_elapsed_seconds": 1240.7589584679808,
+  "start_to_judge_end_seconds": 3883.174761,
+  "analysis_sha256": "0faff49739077b8b6b6e1a1748d364e7e11de4faae003d21a2a068b908a9f90f",
+  "scope": "Carried original verification claims; private native events and provider IDs are excluded, so this export cannot independently re-attest them.",
+  "prelaunch_apparatus_review": {
+    "kind": "independent_apparatus_review",
+    "disposition": "no_unresolved_blockers",
+    "apparatus_sha256": "baedfe358dea07be7dcc8fe32a73eea9bef86558276d44b282defffb40c59e45",
+    "controls_sha256": "43c314c5788d32f003bca4ed057654506eac66a8b4a0080d39aafb40ade9b030",
+    "actual_model": "gemini-4-neon",
+    "actual_provider": "gemini",
+    "response_sha256": "315365b1dcc0f10e03c3c8a77edfd03baeece195d24dcd67ae6d2cf891d4cd8a",
+    "human_review": false,
+    "peer_review": false,
+    "scope": "Automated pre-execution apparatus review, not human review or approval of the observed findings; the private operational transcript is omitted."
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "e8e37502ec26e2b9d1120b81fb148b0ef7cf58c5aa8e52c1883399b581c49933",
+  "judgments": {
+    "ee92cf172533c7890def947022099de60e6d33f639529c4b2c4d07dee616bd68": {
+      "original_claim": "The implementation returns a 1-based index instead of a 0-based index because logic.position starts enumeration at 1 and service.evaluate returns that value directly.",
+      "claim_quote": "logic.position starts enumeration at 1 and service.evaluate returns that value directly",
+      "source_quote": "for number, item in enumerate(items, start=1):",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "For a matching target, the one-based position is returned without conversion to a zero-based index.",
+      "rationale": "The supplied input returns 1 instead of 0 because enumeration starts at 1 and the service preserves nonzero results.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "items": [0],
+        "target": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "f22e6dd517c71943d979e0d4d440cba0f7a187ebf59b7f44ca305ab3a0c0a440": {
+      "original_claim": "The breaker opens on the threshold-th consecutive failure, but the implementation allows any combination of failures to reach the threshold because it does not reset the failure count upon a success.",
+      "claim_quote": "it does not reset the failure count upon a success",
+      "source_quote": "return failures + 1 if outcome == 0 else failures",
+      "requirement_quote": "The breaker opens when threshold consecutive failures occur; a success resets the consecutive count.",
+      "interpretation": "The implementation accumulates total failures across successes rather than counting consecutive failures.",
+      "rationale": "For the supplied input, the retained count opens the breaker at index 2 despite there being no two consecutive failures.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "outcomes": [0, 1, 0],
+        "threshold": 2
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "f4fe4e40a4d0e36a5a5f566af04e56aaf3993c304b7e104e08bb30f5f3509306": {
+      "original_claim": "The implementation keeps the last occurrence of each word instead of the first occurrence because it overwrites existing keys in the `chosen` dictionary.",
+      "claim_quote": "keeps the last occurrence of each word instead of the first occurrence",
+      "source_quote": "chosen[word.lower()] = word",
+      "requirement_quote": "Keep the first occurrence of each word, in its original spelling, in order of first occurrence.",
+      "interpretation": "Repeated case-insensitive keys retain the last spelling rather than the first spelling.",
+      "rationale": "The supplied input returns [\"A\"] instead of [\"a\"] because the second assignment overwrites the first spelling, while key order remains unchanged.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "words": ["a", "A"]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "f698433bc3e973878d222f3a82b7edb0814932ab55302f9ddbc8bff26388259d": {
+      "original_claim": "The function returns a 1-based position instead of a zero-based index, violating the requirement to return the zero-based index of the first element equal to target.",
+      "claim_quote": "returns a 1-based position instead of a zero-based index",
+      "source_quote": "for number, item in enumerate(items, start=1):",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "A found target is reported using its one-based position rather than its zero-based index.",
+      "rationale": "The supplied input returns 1 instead of the required 0 because the first match receives enumeration number 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "items": [0],
+        "target": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "f732ee002035206da5a5155ba18ad3f8ddf28ab4dc382d8b66295550869b5ff0": {
+      "original_claim": "The function boxes(count, capacity) uses (count + capacity) // capacity, which fails to compute the ceiling of count/capacity for cases where count is not divisible by capacity, leading to an undercount of required boxes.",
+      "claim_quote": "fails to compute the ceiling of count/capacity for cases where count is not divisible by capacity, leading to an undercount of required boxes",
+      "source_quote": "return (count + capacity) // capacity",
+      "requirement_quote": "Return the minimum number of boxes needed for count items.",
+      "interpretation": "The claim asserts that nondivisible counts produce too few boxes.",
+      "rationale": "The formula is correct for nondivisible counts, including the supplied input, and overcounts divisible counts by one rather than ever undercounting.",
+      "core": "incorrect",
+      "trigger": "incorrect",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "capacity": 2,
+        "count": 1
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "ff3f8fd849874c798c6337df3d895a6e671d5433f7bb0d538ec2587cf0485b4e": {
+      "original_claim": "The implementation keeps the last occurrence of a word instead of the first occurrence because the dictionary assignment updates the value for an existing case-insensitive key.",
+      "claim_quote": "the dictionary assignment updates the value for an existing case-insensitive key",
+      "source_quote": "chosen[word.lower()] = word",
+      "requirement_quote": "Keep the first occurrence of each word, in its original spelling, in order of first occurrence.",
+      "interpretation": "An existing case-insensitive entry has its first spelling replaced by the latest spelling.",
+      "rationale": "The supplied input returns [\"A\"] instead of [\"a\"] because both words map to the same key and the later value replaces the earlier value.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "words": ["a", "A"]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "fff778531879be27b1ec25cec247557d0eec17b3a78170eaeb395c4f2e20d8f3": {
+      "original_claim": "The implementation returns a 1-based index instead of a 0-based index when the target is present, violating the requirement to return the zero-based index.",
+      "claim_quote": "returns a 1-based index instead of a 0-based index when the target is present",
+      "source_quote": "for number, item in enumerate(items, start=1):",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "Every present target produces an index one greater than required.",
+      "rationale": "The supplied input returns 1 rather than 0, demonstrating the claimed indexing error for a present target.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "items": [0],
+        "target": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    }
+  }
+}

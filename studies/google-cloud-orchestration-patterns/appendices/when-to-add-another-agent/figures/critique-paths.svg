@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 323" width="480" height="323" role="img" aria-labelledby="title desc" font-family="Arial, DejaVu Sans, sans-serif" fill="#172f36">
+  <title id="title">Where would the critique happen?</title>
+  <desc id="desc">Proposed experiment, not run. A one-pass answer stops after the draft. The other two strategies both revise: one gets critique in the builder’s context, the other in a separate context.</desc>
+  <rect width="480" height="323" fill="#ffffff"/>
+  <text x="16" y="32" font-size="25" font-weight="bold">Where would critique happen?</text>
+  <text x="16" y="62" font-size="19" fill="#41585f">Proposed comparison · not run</text>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" viewBox="0 0 6 6">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#41585f"/>
+    </marker>
+  </defs>
+  <g font-size="19" font-weight="bold">
+    <text x="16" y="98">One pass</text>
+    <text x="16" y="180">Self-critique</text>
+    <text x="16" y="262">Separate critique</text>
+  </g>
+  <g stroke="#41585f" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="93" y1="123" x2="142" y2="123"/>
+    <line x1="93" y1="205" x2="142" y2="205"/>
+    <line x1="330" y1="205" x2="370" y2="205"/>
+    <line x1="93" y1="287" x2="142" y2="287"/>
+    <line x1="330" y1="287" x2="370" y2="287"/>
+  </g>
+  <g fill="#e6eeeb">
+    <rect x="16" y="105" width="77" height="36" rx="4"/>
+    <rect x="16" y="187" width="77" height="36" rx="4"/>
+    <rect x="16" y="269" width="77" height="36" rx="4"/>
+    <rect x="373" y="187" width="91" height="36" rx="4"/>
+    <rect x="373" y="269" width="91" height="36" rx="4"/>
+  </g>
+  <rect x="146" y="187" width="184" height="36" rx="4" fill="#ffffff" stroke="#00685c" stroke-width="2"/>
+  <rect x="146" y="269" width="184" height="36" rx="4" fill="#00685c"/>
+  <g font-size="19" text-anchor="middle">
+    <text x="54" y="130">Draft</text>
+    <text x="54" y="212">Draft</text>
+    <text x="54" y="294">Draft</text>
+    <text x="238" y="212">Same context</text>
+    <text x="238" y="294" fill="#ffffff">Separate context</text>
+    <text x="418" y="212">Revise</text>
+    <text x="418" y="294">Revise</text>
+  </g>
+  <text x="153" y="130" font-size="19">Keep the first answer</text>
+</svg>

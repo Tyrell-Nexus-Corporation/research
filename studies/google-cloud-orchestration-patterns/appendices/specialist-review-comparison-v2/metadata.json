@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "parent_article": "../../README.md",
+  "appendix_role": "Hosted functional review-role pilot",
+  "study_id": "specialist-review-comparison-v2",
+  "title": "Do distinct functional reviewer roles improve useful bug detection?",
+  "kind": "original-paired-hosted-model-pilot",
+  "status": "approved-for-publication",
+  "topics": [
+    "agent orchestration",
+    "code review",
+    "role assignment",
+    "false blocks",
+    "missing data"
+  ],
+  "question": "Within each pinned hosted model, do four distinct functional focus assignments improve credited recognition and original demonstrations compared with four generalists, without unacceptable false blocking?",
+  "dates": {
+    "created_at": null,
+    "research_started_on": null,
+    "research_ended_on": "2026-11-28",
+    "evidence_checked_on": "2026-11-28",
+    "manuscript_revised_on": "2026-12-01",
+    "published_at": null
+  },
+  "scope": {
+    "applies_to": "Twelve purposively authored faulty/repaired Python pairs within each of two hosted models; four reviewers per arm and the same full checklist.",
+    "limits": [
+      "Not a replication of the human inspection estimate or ChatEval, and not the complete repair-until-approval workflow.",
+      "No tools or reviewer communication; requests were serialized, not a parallel-throughput test.",
+      "Cases and separately expressed references share authorship. Exact authoring runtime was not re-established in this execution record.",
+      "The incomplete fixed schedule withholds the primary contrasts; determined-only counts are descriptive. Small n cannot establish equivalence or rule out modest gains.",
+      "Judge accuracy is not estimated beyond the earlier six-claim interface calibration.",
+      "Model behavior is not separated from serving/decoding behavior; served weights, precision, templates, and effective seed handling are not independently attested."
+    ]
+  },
+  "review": {
+    "ai_apparatus_review": {
+      "model": "gemini-4-neon",
+      "provider": "gemini",
+      "disposition": "no_unresolved_blockers",
+      "scope": "Pre-execution source/apparatus and environmental-impact review, not review of observed results or this manuscript.",
+      "record": "public-data/provenance.json"
+    },
+    "results_independent_review": null,
+    "ai_copyediting": null,
+    "human_editorial_approval": null,
+    "external_reviews": [],
+    "formal_peer_review": null,
+    "automated_release_review": {
+      "model": "claude-opus-5-5[1m]",
+      "provider": "claude-subscription-directsdk-experimental",
+      "scope": "Hosted-section claim consistency, public evidence projection, and release privacy; not a full review of sections 1–4, external source literature, private captures, billing, or human approval.",
+      "record": "publication-review.json",
+      "human_approval": false
+    },
+    "parent_article_editorial_approval": {
+      "editor": "Will Bohn",
+      "approved_on": "2026-12-01",
+      "record": "../../metadata.json",
+      "scope": "Covered as supporting material for the consolidated article; no separate human re-adjudication or peer review is claimed."
+    }
+  },
+  "provenance": {
+    "human_contributors": [],
+    "ai_assistance": [
+      {
+        "model": "gpt-6-astra-900k",
+        "provider": "openai-codex",
+        "roles": [
+          "apparatus correction",
+          "execution coordination",
+          "saved-evidence verification",
+          "analysis",
+          "writing"
+        ],
+        "identity_basis": "Active coordinator session metadata; exact serving snapshot not independently attested."
+      }
+    ],
+    "experimental_routes": [
+      {
+        "catalog_precision_claim": "fp8",
+        "catalog_version": "google/gemma-4-31b-it-20260402",
+        "endpoint": "deepinfra/fp8",
+        "model": "google/gemma-4-31b-it"
+      },
+      {
+        "catalog_precision_claim": "bf16",
+        "catalog_version": "nvidia/nemotron-3-super-120b-a12b-20230311",
+        "endpoint": "deepinfra/bf16",
+        "model": "nvidia/nemotron-3-super-120b-a12b"
+      }
+    ],
+    "observed_completion_provider": "DeepInfra",
+    "judge": {
+      "requested_model": "gpt-6-astra-900k",
+      "observed_model": "gpt-6-astra",
+      "provider": "openai-codex",
+      "requested_reasoning_effort": "high",
+      "observed_service_tier": "default",
+      "native_batches_verified": 25,
+      "paid_fallback": false,
+      "record": "public-data/provenance.json"
+    },
+    "harness": {
+      "runner": "study_launcher.py",
+      "judge_transport": "study_judge_wire.py",
+      "analysis": "study_analysis.py",
+      "python": "3.14.9",
+      "openai_sdk": "2.54.0",
+      "httpx": "0.28.1",
+      "transport_hash_record": null,
+      "transport_hash_record_access": "Withheld private record; the public copy does not re-attest transport identity."
+    },
+    "method_file": "protocol.md",
+    "source_file": "../../sources.md",
+    "completion_gateway": "OpenRouter",
+    "completion_api_base": "https://openrouter.ai/api/v1"
+  },
+  "execution": {
+    "experiment_performed": true,
+    "collection_status": "stopped_at_declared_failure_breaker",
+    "adjudication_status": "completed",
+    "analysis_status": "exact_replay_passed",
+    "started_utc": "2026-11-28T07:55:51.625262+00:00",
+    "collection_stopped_utc": "2026-11-28T08:31:21.283515+00:00",
+    "judging_ended_utc": "2026-11-28T09:00:34.800023+00:00",
+    "planned_positions": 384,
+    "completion_dispatch_intents": 358,
+    "captured_responses": 350,
+    "valid_reports": 240,
+    "invalid_reports": 110,
+    "failed_attempts": 8,
+    "never_dispatched": 26,
+    "missing_positions": 34,
+    "unique_claims": 192,
+    "accepted_judge_batches": 25,
+    "failed_judge_batches": 0,
+    "judgment_counts": {
+      "full": 102,
+      "invalid": 50,
+      "invalid_judgment": 0,
+      "missing_judgment": 0,
+      "partial": 31,
+      "unresolved": 9
+    },
+    "unit_of_analysis": "change pair within model; n=12 per model; reviewers and twins are nested",
+    "model_interpretations": {
+      "gemma": "inconclusive_incomplete",
+      "nemotron": "inconclusive_incomplete"
+    },
+    "protocol_departures": [],
+    "stop_is_predeclared_not_relabelled": true,
+    "replacements": 0,
+    "results": "results.json",
+    "panel_export": "panels.csv",
+    "report_export": "reports.csv",
+    "native_verification": "public-data/provenance.json",
+    "apparatus_sha256": "baedfe358dea07be7dcc8fe32a73eea9bef86558276d44b282defffb40c59e45",
+    "controls_sha256": "43c314c5788d32f003bca4ed057654506eac66a8b4a0080d39aafb40ade9b030"
+  },
+  "accounting": {
+    "inline_cost_for_captured_completions_usd": "0.042917425",
+    "verified_billing_usd": null,
+    "retained_exposure": {
+      "additional_retained_usd": "5.00",
+      "carried_total_usd": "5.522418935",
+      "cumulative_charged_or_reserved_usd": "9.362418935",
+      "historical_carried_usd": "0.522418935",
+      "new_batch_hold_retained_usd": "3.84",
+      "settlement_authorized": false,
+      "verified_billing_usd": null
+    },
+    "settlement_performed": false,
+    "scope": "Cumulative bookkeeping includes earlier preparation charges or reserves and the new batch hold; it is not a verified price or invoice for this trial."
+  },
+  "freshness": {
+    "status": "fixed-version-incomplete-pilot",
+    "recheck_when": [
+      "A larger held-out case set, different output contract, tool-enabled reviewers, another serving route, or the complete iterative workflow is tested prospectively."
+    ],
+    "superseded_by": null
+  },
+  "funding_and_conflicts": {
+    "status": "human-declared",
+    "statement": "Funding and conflicts: none declared by the responsible editor.",
+    "editor_declaration": "None.",
+    "declared_by": "Will Bohn",
+    "cost_note": "This is not a claim of zero computing or service expenditure; observed costs and their limits are reported separately."
+  },
+  "rights": {
+    "original_writing": "CC-BY-4.0",
+    "original_code": "MIT",
+    "third_party_materials": "Synthetic tasks and labeled model observations; no upstream papers or weights redistributed. The public projection excludes raw account identifiers and private transport records, which remain preserved privately."
+  },
+  "publication_authorized": true,
+  "publication_evidence": {
+    "projection": "public-data/manifest.json",
+    "offline_replay": "public_replay.py",
+    "native_identity_reattested_by_export": false,
+    "source_derivatives": "source-transforms.json"
+  }
+}

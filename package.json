@@ -1,0 +1,22 @@
+{
+  "name": "tyrell-nexus-research",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Research on technology, business, and governance from Tyrell Nexus Corporation.",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "npm run check:markdown && npm run check:metadata && npm run check:links",
+    "check:markdown": "markdownlint-cli2",
+    "check:metadata": "python3 -c \"import json,pathlib; paths=sorted(pathlib.Path('studies').rglob('metadata.json'))+sorted(pathlib.Path('templates').glob('*/metadata.json')); [json.loads(p.read_text(encoding='utf-8')) for p in paths]; print(str(len(paths))+' metadata files parsed')\"",
+    "check:links": "lychee --offline --include-fragments=anchor-only --exclude-path '(^|/)node_modules/' '**/*.md'"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.24.2"
+  },
+  "overrides": {
+    "katex": "0.18.2"
+  }
+}

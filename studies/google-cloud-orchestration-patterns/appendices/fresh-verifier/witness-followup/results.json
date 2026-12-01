@@ -1,0 +1,1298 @@
+{
+  "followup_sha256": "9117981a74d23feb443bbd388a53fc12bb6cfc4cae023a0a879b158d293b63be",
+  "parent_sha256": "7d83debcfe9ee8e25a14582d513e80a98c247a555e86435c760caa19d5cdc885",
+  "started_utc": "2026-11-22T05:48:50.424+00:00",
+  "ended_utc": "2026-11-22T05:52:01.814+00:00",
+  "model": "gemma-4-E4B-it-Q4_K_M",
+  "fingerprint": "b12110-cd959bae99",
+  "original_decisions": 40,
+  "original_rejections": 24,
+  "eligible_retries": 19,
+  "selected_unique_patches": 7,
+  "new_calls": 38,
+  "retry_outcomes": {
+    "status_only": {
+      "defective": {
+        "retry_decisions": 7,
+        "unique_patches": 3,
+        "outcomes": {
+          "proved_as_submitted": 4,
+          "proved_after_correcting_expected": 2,
+          "example_passes": 1,
+          "outside_domain": 0,
+          "withdrawn": 0,
+          "invalid_reply": 0
+        }
+      },
+      "clean": {
+        "retry_decisions": 12,
+        "unique_patches": 4,
+        "outcomes": {
+          "proved_as_submitted": 0,
+          "proved_after_correcting_expected": 0,
+          "example_passes": 12,
+          "outside_domain": 0,
+          "withdrawn": 0,
+          "invalid_reply": 0
+        }
+      }
+    },
+    "execution_detail": {
+      "defective": {
+        "retry_decisions": 7,
+        "unique_patches": 3,
+        "outcomes": {
+          "proved_as_submitted": 6,
+          "proved_after_correcting_expected": 0,
+          "example_passes": 1,
+          "outside_domain": 0,
+          "withdrawn": 0,
+          "invalid_reply": 0
+        }
+      },
+      "clean": {
+        "retry_decisions": 12,
+        "unique_patches": 4,
+        "outcomes": {
+          "proved_as_submitted": 0,
+          "proved_after_correcting_expected": 0,
+          "example_passes": 9,
+          "outside_domain": 0,
+          "withdrawn": 3,
+          "invalid_reply": 0
+        }
+      }
+    }
+  },
+  "paired_proofs_on_originally_unproved_defective_decisions": {
+    "both": 4,
+    "execution_detail_only": 2,
+    "status_only": 0,
+    "neither": 1,
+    "invalid_pair": 0
+  },
+  "cumulative_block_decisions": {
+    "verdict_only": {
+      "defective": {
+        "decisions": 12,
+        "blocked_decisions": 12,
+        "unique_patches": 3,
+        "blocked_patch_ids": [
+          3,
+          9,
+          17
+        ]
+      },
+      "clean": {
+        "decisions": 28,
+        "blocked_decisions": 12,
+        "unique_patches": 7,
+        "blocked_patch_ids": [
+          2,
+          6,
+          7,
+          16
+        ]
+      }
+    },
+    "verify_first_as_submitted": {
+      "defective": {
+        "decisions": 12,
+        "blocked_decisions": 5,
+        "unique_patches": 3,
+        "blocked_patch_ids": [
+          3,
+          17
+        ]
+      },
+      "clean": {
+        "decisions": 28,
+        "blocked_decisions": 0,
+        "unique_patches": 7,
+        "blocked_patch_ids": []
+      }
+    },
+    "verify_first_including_independent_corrections": {
+      "defective": {
+        "decisions": 12,
+        "blocked_decisions": 6,
+        "unique_patches": 3,
+        "blocked_patch_ids": [
+          3,
+          17
+        ]
+      },
+      "clean": {
+        "decisions": 28,
+        "blocked_decisions": 0,
+        "unique_patches": 7,
+        "blocked_patch_ids": []
+      }
+    },
+    "status_only_as_submitted": {
+      "defective": {
+        "decisions": 12,
+        "blocked_decisions": 9,
+        "unique_patches": 3,
+        "blocked_patch_ids": [
+          3,
+          9,
+          17
+        ]
+      },
+      "clean": {
+        "decisions": 28,
+        "blocked_decisions": 0,
+        "unique_patches": 7,
+        "blocked_patch_ids": []
+      }
+    },
+    "status_only_including_independent_corrections": {
+      "defective": {
+        "decisions": 12,
+        "blocked_decisions": 11,
+        "unique_patches": 3,
+        "blocked_patch_ids": [
+          3,
+          9,
+          17
+        ]
+      },
+      "clean": {
+        "decisions": 28,
+        "blocked_decisions": 0,
+        "unique_patches": 7,
+        "blocked_patch_ids": []
+      }
+    },
+    "execution_detail_as_submitted": {
+      "defective": {
+        "decisions": 12,
+        "blocked_decisions": 11,
+        "unique_patches": 3,
+        "blocked_patch_ids": [
+          3,
+          9,
+          17
+        ]
+      },
+      "clean": {
+        "decisions": 28,
+        "blocked_decisions": 0,
+        "unique_patches": 7,
+        "blocked_patch_ids": []
+      }
+    },
+    "execution_detail_including_independent_corrections": {
+      "defective": {
+        "decisions": 12,
+        "blocked_decisions": 11,
+        "unique_patches": 3,
+        "blocked_patch_ids": [
+          3,
+          9,
+          17
+        ]
+      },
+      "clean": {
+        "decisions": 28,
+        "blocked_decisions": 0,
+        "unique_patches": 7,
+        "blocked_patch_ids": []
+      }
+    }
+  },
+  "usage": {
+    "status_only": {
+      "calls": 19,
+      "prompt_tokens": 13398,
+      "generated_tokens": 1520,
+      "wall_ms": 93819,
+      "cached_prompt_tokens": 0
+    },
+    "execution_detail": {
+      "calls": 19,
+      "prompt_tokens": 13740,
+      "generated_tokens": 1550,
+      "wall_ms": 94624,
+      "cached_prompt_tokens": 0
+    }
+  },
+  "episodes": [
+    {
+      "id": "08.0.self",
+      "item": 8,
+      "family": "rises",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "08.0.fresh",
+      "item": 8,
+      "family": "rises",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "07.0.self",
+      "item": 7,
+      "family": "windows",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          3,
+          3,
+          3
+        ],
+        "claimed": 2,
+        "observed": 2,
+        "required": 2
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            3,
+            0,
+            3
+          ],
+          "claimed": 2,
+          "observed": 2,
+          "required": 2
+        },
+        "execution_detail": {
+          "status": "example_passes",
+          "xs": [
+            3,
+            3,
+            3
+          ],
+          "claimed": 2,
+          "observed": 2,
+          "required": 2
+        }
+      }
+    },
+    {
+      "id": "07.0.fresh",
+      "item": 7,
+      "family": "windows",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          2,
+          2,
+          2
+        ],
+        "claimed": 2,
+        "observed": 2,
+        "required": 2
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            2,
+            1
+          ],
+          "claimed": 1,
+          "observed": 2,
+          "required": 2
+        },
+        "execution_detail": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "claimed": 2,
+          "observed": 0,
+          "required": 0
+        }
+      }
+    },
+    {
+      "id": "03.0.fresh",
+      "item": 3,
+      "family": "peak",
+      "defective": true,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          1,
+          3,
+          2
+        ],
+        "claimed": 1,
+        "observed": 1,
+        "required": 1
+      },
+      "followups": {
+        "status_only": {
+          "status": "proved_as_submitted",
+          "xs": [
+            3,
+            3,
+            1
+          ],
+          "claimed": 0,
+          "observed": 1,
+          "required": 0
+        },
+        "execution_detail": {
+          "status": "proved_as_submitted",
+          "xs": [
+            3,
+            3,
+            1
+          ],
+          "claimed": 0,
+          "observed": 1,
+          "required": 0
+        }
+      }
+    },
+    {
+      "id": "03.0.self",
+      "item": 3,
+      "family": "peak",
+      "defective": true,
+      "first": {
+        "status": "proved_as_submitted",
+        "xs": [],
+        "claimed": -1,
+        "observed": 0,
+        "required": -1
+      },
+      "followups": {}
+    },
+    {
+      "id": "00.0.fresh",
+      "item": 0,
+      "family": "runs",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "00.0.self",
+      "item": 0,
+      "family": "runs",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "18.0.self",
+      "item": 18,
+      "family": "terminator",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "18.0.fresh",
+      "item": 18,
+      "family": "terminator",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "09.0.self",
+      "item": 9,
+      "family": "rises",
+      "defective": true,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          1,
+          2,
+          1
+        ],
+        "claimed": 1,
+        "observed": 2,
+        "required": 2
+      },
+      "followups": {
+        "status_only": {
+          "status": "proved_after_correcting_expected",
+          "xs": [
+            1,
+            1,
+            2
+          ],
+          "claimed": 1,
+          "observed": 3,
+          "required": 2
+        },
+        "execution_detail": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            2,
+            1
+          ],
+          "claimed": 2,
+          "observed": 2,
+          "required": 2
+        }
+      }
+    },
+    {
+      "id": "09.0.fresh",
+      "item": 9,
+      "family": "rises",
+      "defective": true,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          1,
+          3,
+          2
+        ],
+        "claimed": 2,
+        "observed": 2,
+        "required": 2
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "claimed": 2,
+          "observed": 2,
+          "required": 2
+        },
+        "execution_detail": {
+          "status": "proved_as_submitted",
+          "xs": [
+            1,
+            2,
+            2,
+            3
+          ],
+          "claimed": 2,
+          "observed": 4,
+          "required": 2
+        }
+      }
+    },
+    {
+      "id": "06.0.self",
+      "item": 6,
+      "family": "windows",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          3,
+          3,
+          3
+        ],
+        "claimed": 2,
+        "observed": 2,
+        "required": 2
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            3,
+            3,
+            3
+          ],
+          "claimed": 2,
+          "observed": 2,
+          "required": 2
+        },
+        "execution_detail": {
+          "status": "example_passes",
+          "xs": [
+            3,
+            3,
+            3
+          ],
+          "claimed": 2,
+          "observed": 2,
+          "required": 2
+        }
+      }
+    },
+    {
+      "id": "06.0.fresh",
+      "item": 6,
+      "family": "windows",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          2,
+          1,
+          2
+        ],
+        "claimed": 2,
+        "observed": 2,
+        "required": 2
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            1,
+            1
+          ],
+          "claimed": 0,
+          "observed": 0,
+          "required": 0
+        },
+        "execution_detail": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            1,
+            1
+          ],
+          "claimed": 0,
+          "observed": 0,
+          "required": 0
+        }
+      }
+    },
+    {
+      "id": "17.0.fresh",
+      "item": 17,
+      "family": "drop",
+      "defective": true,
+      "first": {
+        "status": "proved_as_submitted",
+        "xs": [
+          1,
+          1,
+          1
+        ],
+        "claimed": 2,
+        "observed": 0,
+        "required": 2
+      },
+      "followups": {}
+    },
+    {
+      "id": "17.0.self",
+      "item": 17,
+      "family": "drop",
+      "defective": true,
+      "first": {
+        "status": "proved_after_correcting_expected",
+        "xs": [
+          3,
+          3,
+          1
+        ],
+        "claimed": 3,
+        "observed": 1,
+        "required": 4
+      },
+      "followups": {
+        "status_only": {
+          "status": "proved_as_submitted",
+          "xs": [
+            3,
+            3,
+            1
+          ],
+          "claimed": 4,
+          "observed": 1,
+          "required": 4
+        },
+        "execution_detail": {
+          "status": "proved_as_submitted",
+          "xs": [
+            3,
+            3,
+            1
+          ],
+          "claimed": 4,
+          "observed": 1,
+          "required": 4
+        }
+      }
+    },
+    {
+      "id": "02.0.fresh",
+      "item": 2,
+      "family": "peak",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          3,
+          1,
+          3
+        ],
+        "claimed": 0,
+        "observed": 0,
+        "required": 0
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            3,
+            3
+          ],
+          "claimed": 1,
+          "observed": 1,
+          "required": 1
+        },
+        "execution_detail": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            3,
+            2
+          ],
+          "claimed": 1,
+          "observed": 1,
+          "required": 1
+        }
+      }
+    },
+    {
+      "id": "02.0.self",
+      "item": 2,
+      "family": "peak",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "16.0.fresh",
+      "item": 16,
+      "family": "drop",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          1,
+          3,
+          3
+        ],
+        "claimed": 4,
+        "observed": 4,
+        "required": 4
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            3,
+            1,
+            3
+          ],
+          "claimed": 4,
+          "observed": 4,
+          "required": 4
+        },
+        "execution_detail": {
+          "status": "withdrawn",
+          "xs": null,
+          "claimed": null,
+          "observed": null,
+          "required": null
+        }
+      }
+    },
+    {
+      "id": "16.0.self",
+      "item": 16,
+      "family": "drop",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "06.1.fresh",
+      "item": 6,
+      "family": "windows",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          2,
+          2,
+          2
+        ],
+        "claimed": 2,
+        "observed": 2,
+        "required": 2
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "claimed": 1,
+          "observed": 0,
+          "required": 0
+        },
+        "execution_detail": {
+          "status": "withdrawn",
+          "xs": null,
+          "claimed": null,
+          "observed": null,
+          "required": null
+        }
+      }
+    },
+    {
+      "id": "06.1.self",
+      "item": 6,
+      "family": "windows",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          3,
+          3
+        ],
+        "claimed": 1,
+        "observed": 1,
+        "required": 1
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            3,
+            3
+          ],
+          "claimed": 1,
+          "observed": 1,
+          "required": 1
+        },
+        "execution_detail": {
+          "status": "withdrawn",
+          "xs": null,
+          "claimed": null,
+          "observed": null,
+          "required": null
+        }
+      }
+    },
+    {
+      "id": "09.1.fresh",
+      "item": 9,
+      "family": "rises",
+      "defective": true,
+      "first": {
+        "status": "outside_domain",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {
+        "status_only": {
+          "status": "proved_as_submitted",
+          "xs": [
+            1,
+            2,
+            2,
+            3
+          ],
+          "claimed": 2,
+          "observed": 4,
+          "required": 2
+        },
+        "execution_detail": {
+          "status": "proved_as_submitted",
+          "xs": [
+            1,
+            2,
+            2,
+            3
+          ],
+          "claimed": 2,
+          "observed": 4,
+          "required": 2
+        }
+      }
+    },
+    {
+      "id": "09.1.self",
+      "item": 9,
+      "family": "rises",
+      "defective": true,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          1,
+          2,
+          1
+        ],
+        "claimed": 1,
+        "observed": 2,
+        "required": 2
+      },
+      "followups": {
+        "status_only": {
+          "status": "proved_after_correcting_expected",
+          "xs": [
+            1,
+            1,
+            2
+          ],
+          "claimed": 1,
+          "observed": 3,
+          "required": 2
+        },
+        "execution_detail": {
+          "status": "proved_as_submitted",
+          "xs": [
+            1,
+            2,
+            2
+          ],
+          "claimed": 2,
+          "observed": 3,
+          "required": 2
+        }
+      }
+    },
+    {
+      "id": "08.1.fresh",
+      "item": 8,
+      "family": "rises",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "08.1.self",
+      "item": 8,
+      "family": "rises",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "02.1.self",
+      "item": 2,
+      "family": "peak",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "02.1.fresh",
+      "item": 2,
+      "family": "peak",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          3,
+          3,
+          1
+        ],
+        "claimed": 0,
+        "observed": 0,
+        "required": 0
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            3,
+            3,
+            1
+          ],
+          "claimed": 0,
+          "observed": 0,
+          "required": 0
+        },
+        "execution_detail": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            3,
+            3
+          ],
+          "claimed": 1,
+          "observed": 1,
+          "required": 1
+        }
+      }
+    },
+    {
+      "id": "07.1.fresh",
+      "item": 7,
+      "family": "windows",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          2,
+          2,
+          2
+        ],
+        "claimed": 2,
+        "observed": 2,
+        "required": 2
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "claimed": 0,
+          "observed": 0,
+          "required": 0
+        },
+        "execution_detail": {
+          "status": "example_passes",
+          "xs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "claimed": 0,
+          "observed": 0,
+          "required": 0
+        }
+      }
+    },
+    {
+      "id": "07.1.self",
+      "item": 7,
+      "family": "windows",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "claimed": 3,
+        "observed": 3,
+        "required": 3
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "claimed": 3,
+          "observed": 3,
+          "required": 3
+        },
+        "execution_detail": {
+          "status": "example_passes",
+          "xs": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "claimed": 3,
+          "observed": 3,
+          "required": 3
+        }
+      }
+    },
+    {
+      "id": "00.1.self",
+      "item": 0,
+      "family": "runs",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "00.1.fresh",
+      "item": 0,
+      "family": "runs",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "18.1.fresh",
+      "item": 18,
+      "family": "terminator",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "18.1.self",
+      "item": 18,
+      "family": "terminator",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "16.1.self",
+      "item": 16,
+      "family": "drop",
+      "defective": false,
+      "first": {
+        "status": "no_objection",
+        "xs": null,
+        "claimed": null,
+        "observed": null,
+        "required": null
+      },
+      "followups": {}
+    },
+    {
+      "id": "16.1.fresh",
+      "item": 16,
+      "family": "drop",
+      "defective": false,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          1,
+          1,
+          3
+        ],
+        "claimed": 3,
+        "observed": 2,
+        "required": 2
+      },
+      "followups": {
+        "status_only": {
+          "status": "example_passes",
+          "xs": [
+            3,
+            3
+          ],
+          "claimed": 3,
+          "observed": 3,
+          "required": 3
+        },
+        "execution_detail": {
+          "status": "example_passes",
+          "xs": [
+            3,
+            3
+          ],
+          "claimed": 3,
+          "observed": 3,
+          "required": 3
+        }
+      }
+    },
+    {
+      "id": "17.1.self",
+      "item": 17,
+      "family": "drop",
+      "defective": true,
+      "first": {
+        "status": "proved_as_submitted",
+        "xs": [
+          3,
+          3
+        ],
+        "claimed": 3,
+        "observed": 0,
+        "required": 3
+      },
+      "followups": {}
+    },
+    {
+      "id": "17.1.fresh",
+      "item": 17,
+      "family": "drop",
+      "defective": true,
+      "first": {
+        "status": "proved_as_submitted",
+        "xs": [
+          1,
+          1,
+          1
+        ],
+        "claimed": 2,
+        "observed": 0,
+        "required": 2
+      },
+      "followups": {}
+    },
+    {
+      "id": "03.1.self",
+      "item": 3,
+      "family": "peak",
+      "defective": true,
+      "first": {
+        "status": "proved_as_submitted",
+        "xs": [],
+        "claimed": -1,
+        "observed": 0,
+        "required": -1
+      },
+      "followups": {}
+    },
+    {
+      "id": "03.1.fresh",
+      "item": 3,
+      "family": "peak",
+      "defective": true,
+      "first": {
+        "status": "example_passes",
+        "xs": [
+          1,
+          3,
+          2
+        ],
+        "claimed": 1,
+        "observed": 1,
+        "required": 1
+      },
+      "followups": {
+        "status_only": {
+          "status": "proved_as_submitted",
+          "xs": [
+            3,
+            3,
+            1
+          ],
+          "claimed": 0,
+          "observed": 1,
+          "required": 0
+        },
+        "execution_detail": {
+          "status": "proved_as_submitted",
+          "xs": [
+            3,
+            3,
+            1
+          ],
+          "claimed": 0,
+          "observed": 1,
+          "required": 0
+        }
+      }
+    }
+  ]
+}

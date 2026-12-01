@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "study_id": null,
+  "title": null,
+  "kind": null,
+  "status": "draft",
+  "topics": [],
+  "question": null,
+  "dates": {
+    "created_at": null,
+    "research_started_on": null,
+    "research_ended_on": null,
+    "source_cutoff_on": null,
+    "published_at": null,
+    "evidence_checked_on": null
+  },
+  "scope": {
+    "applies_to": null,
+    "limits": []
+  },
+  "review": {
+    "human_editorial_approval": null,
+    "external_reviews": [],
+    "formal_peer_review": null
+  },
+  "provenance": {
+    "human_contributors": [],
+    "ai_assistance": [],
+    "harness": null,
+    "method_file": "methods.md",
+    "source_file": "sources.md"
+  },
+  "execution": {
+    "experiment_performed": false,
+    "runs": []
+  },
+  "freshness": {
+    "status": "not-assessed",
+    "recheck_when": [],
+    "superseded_by": null
+  },
+  "funding_and_conflicts": {
+    "status": "not-assessed",
+    "statement": null
+  },
+  "rights": {
+    "original_writing": "CC-BY-4.0",
+    "original_code": "MIT",
+    "third_party_materials": "Identify separately in sources.md."
+  }
+}

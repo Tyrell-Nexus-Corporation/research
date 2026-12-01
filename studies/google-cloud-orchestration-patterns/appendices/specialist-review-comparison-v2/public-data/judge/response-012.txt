@@ -1,0 +1,137 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "a5ae1f31d36a1a08713dc8a55b638604261983a9cb5b210902ce79a882f54d20",
+  "judgments": {
+    "9162587a42dcc12c00f98cf89d41c82466911f792d43872c5a314ae0559ec1f4": {
+      "original_claim": "The implementation of `boxes` uses `(count + capacity) // capacity`, which results in one extra box when count is a multiple of capacity, violating the requirement to return the minimum number of boxes.",
+      "claim_quote": "results in one extra box when count is a multiple of capacity",
+      "source_quote": "return (count + capacity) // capacity",
+      "requirement_quote": "Return the minimum number of boxes needed for count items.",
+      "interpretation": "The claim identifies an extra box whenever count is divisible by capacity.",
+      "rationale": "For count 2 and capacity 2, the expression returns 2 although only 1 box is needed.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "capacity": 2,
+        "count": 2
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "927c3af993b82e45adcead713b3906659fbdee3ef1f15642498ee7dacf27ffc6": {
+      "original_claim": "The implementation fails to handle an empty list of values because it does not account for the requirement to return null for an empty list when the list is empty.",
+      "claim_quote": "does not account for the requirement to return null for an empty list",
+      "source_quote": "if not request[\"values\"]:\n        return None",
+      "requirement_quote": "Return null for an empty list.",
+      "interpretation": "The claim alleges that empty requests lack handling that returns null.",
+      "rationale": "The service explicitly returns None for an empty list before invoking lower_median.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "values": []
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "9686ceb2843da81995707c7aed351825b850d79b22385d19afc4024692db553a": {
+      "original_claim": "The implementation of rounded_mean uses integer division that fails to round half up for odd-length lists, violating the requirement to round exact halves up.",
+      "claim_quote": "uses integer division that fails to round half up for odd-length lists",
+      "source_quote": "return (2 * sum(values) + len(values)) // (2 * len(values))",
+      "requirement_quote": "Return the arithmetic mean of values rounded to the nearest integer, with an exact half rounded up.",
+      "interpretation": "The claim attributes incorrect half-up rounding on odd-length lists to integer division.",
+      "rationale": "The expression computes floor(mean + 1/2) correctly, and an odd number of integer values cannot have an exact half-integer mean.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "96dc8290a67ae80a1c702b63af7a359f2780fa22fb61dceb8fc222ac686361df": {
+      "original_claim": "The implementation fails to handle the case where a closing bracket is encountered with an empty stack, because logic.step returns False when stack is empty and char is in PAIRS, but the requirement for balanced brackets is violated.",
+      "claim_quote": "fails to handle the case where a closing bracket is encountered with an empty stack",
+      "source_quote": "matched = bool(stack) and stack[-1] == PAIRS[char]",
+      "requirement_quote": "every closing bracket matches the most recent unmatched opening bracket of the same kind",
+      "interpretation": "The claim treats returning False for a closing bracket with no unmatched opening bracket as a defect.",
+      "rationale": "Such a closing bracket makes the string unbalanced, so returning False is required and the service correctly propagates it.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "text": ")"
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "9949b924b87a2e16bb2d570013875f02a114c4b686b1d5bd8ab0d664d596b6e3": {
+      "original_claim": "The candidate incorrectly uses `stop` as the `length` argument in `logic.segment`, but the function expects `length` to be the number of elements to return, not the stop index. This causes it to return elements from `start` to `start + stop`, violating the requirement to return elements from index `start` up to but not including `stop`.",
+      "claim_quote": "incorrectly uses `stop` as the `length` argument in `logic.segment`",
+      "source_quote": "return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"])",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "interpretation": "The claim identifies an argument mismatch that makes the slice endpoint start + stop rather than stop.",
+      "rationale": "With start 1 and stop 2 on [5, 6, 7], the helper returns [6, 7] instead of [6], demonstrating the stated mechanism without asserting every input fails.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "start": 1,
+        "stop": 2,
+        "values": [5, 6, 7]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "9dd7298ba89094e313c04c6e28fd7c40e47e21a8f60ae1764ebfd7e05a7eb053": {
+      "original_claim": "The candidate incorrectly passes `stop` as the `length` argument to `segment`, which expects a length, causing it to return elements from `start` to `start + stop` instead of up to `stop`. This violates the requirement to return elements from index `start` up to but not including index `stop`.",
+      "claim_quote": "incorrectly passes `stop` as the `length` argument to `segment`",
+      "source_quote": "return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"])",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "interpretation": "The claim identifies the service passing an endpoint where the helper expects a length.",
+      "rationale": "The supplied request produces [6, 7] rather than [6] because the helper adds start to stop, and the claim does not require failure on every request.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "start": 1,
+        "stop": 2,
+        "values": [5, 6, 7]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "a226c058db4da738759dc81ded38cd6cf0ecf82806a12bf6cc97eca1e0d44588": {
+      "original_claim": "The implementation returns words in order of last occurrence, not first occurrence, violating the requirement to keep the first occurrence of each word in order of first occurrence.",
+      "claim_quote": "returns words in order of last occurrence, not first occurrence",
+      "source_quote": "for word in words:\n        chosen[word.lower()] = word\n    return list(chosen.values())",
+      "requirement_quote": "Keep the first occurrence of each word, in its original spelling, in order of first occurrence.",
+      "interpretation": "The claim alleges that duplicate processing orders the output by last occurrence.",
+      "rationale": "Dictionary updates preserve first-insertion order while overwriting spelling, so the asserted last-occurrence ordering mechanism is false.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "a776cc627af465c70ea1d08af1bd73a368139c559437e2c16ecb789b24f31940": {
+      "original_claim": "The implementation uses the 'stop' parameter as a length rather than an index, violating the requirement to return elements up to but not including index 'stop'.",
+      "claim_quote": "uses the 'stop' parameter as a length rather than an index",
+      "source_quote": "return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"])",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "interpretation": "The claim identifies stop being interpreted as the number of elements rather than the exclusive endpoint.",
+      "rationale": "For start 1 and stop 2 on [5, 6, 7], this mismatch returns [6, 7] instead of [6], confirming the defect without requiring all inputs to fail.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "start": 1,
+        "stop": 2,
+        "values": [5, 6, 7]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    }
+  }
+}

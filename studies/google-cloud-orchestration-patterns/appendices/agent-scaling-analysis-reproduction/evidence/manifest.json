@@ -1,0 +1,67 @@
+{
+  "environment": {
+    "python": "3.12.16 (main, Nov 11 2026, 00:15:59) [Clang 23.1.3 ]",
+    "packages": {
+      "threadpoolctl": "3.8.0",
+      "cloudpickle": "3.1.3",
+      "python-dateutil": "4.0.0",
+      "packaging": "26.3",
+      "patsy": "1.0.3",
+      "pytz": "2026.6",
+      "joblib": "1.6.0",
+      "tzdata": "2026.6",
+      "numpy": "2.3.2",
+      "scikit-learn": "1.7.1",
+      "statsmodels": "0.14.6",
+      "scipy": "1.16.1",
+      "pandas": "2.3.1"
+    }
+  },
+  "isolation": "Bubblewrap: network unshared, environment cleared, inputs read-only, private temporary filesystem.",
+  "protocol_sha256": "a011984cf947a032a24eea6564bb3b99eddb79529f24320a004babf9288489f0",
+  "runs": [
+    {
+      "condition": "v2.1.3-default",
+      "revision": "358d67e24c616073127ce1a8b78d4b632162848c",
+      "entrypoint": "scripts/extended_mixed_effects_6benchmarks.py",
+      "started_at": "2026-11-21T11:24:34+00:00",
+      "finished_at": "2026-11-21T11:24:37+00:00",
+      "exit_code": 0,
+      "input_sha256": {
+        "scripts/extended_mixed_effects_6benchmarks.py": "9fbffebec0059f614d087936a22bc4919bdf1709a0c5b4175b1c58139c3d72f1",
+        "scripts/per_instance_results_swe_tb.csv": "c7bde9eac1f28a29397c10ab10e29f0962595e9dd45f17aedc2d309289b12007"
+      },
+      "stdout_sha256": "c1fa96bc6c5833672e8bd9802f33b0da531737bbf1762029fc159d49bd1315dc",
+      "stderr_sha256": "e6082c9730d6cdf960474ad815fffbd095a8db5b26ac2fd24b0526d578fda490"
+    },
+    {
+      "condition": "v2.2.3-default",
+      "revision": "8673d6a8d5a764a07b08e4283492380d80257223",
+      "entrypoint": "scripts/extended_mixed_effects_6benchmarks.py",
+      "started_at": "2026-11-21T11:24:37+00:00",
+      "finished_at": "2026-11-21T11:24:39+00:00",
+      "exit_code": 0,
+      "input_sha256": {
+        "scripts/extended_mixed_effects_6benchmarks.py": "7681f92fbc5e0219388e700de4fb74571c9fb8f29906f0e3af31291514eeeefb",
+        "scripts/per_instance_results_swe_tb.csv": "c7bde9eac1f28a29397c10ab10e29f0962595e9dd45f17aedc2d309289b12007"
+      },
+      "stdout_sha256": "b28a1dd99f8cd0a48d9a99678fb0930630aa4e965f23d64fb33ed5fb0bf7a423",
+      "stderr_sha256": "7ff93a9e8393ca3ee7566721a1b17a6cd7bc2e18f39aacff37b2b56e92a5f70b"
+    },
+    {
+      "condition": "v2.2.3-reproduction",
+      "revision": "8673d6a8d5a764a07b08e4283492380d80257223",
+      "entrypoint": "scripts/reproduce_published_regression.py",
+      "started_at": "2026-11-21T11:24:39+00:00",
+      "finished_at": "2026-11-21T11:24:41+00:00",
+      "exit_code": 0,
+      "input_sha256": {
+        "scripts/extended_mixed_effects_6benchmarks.py": "7681f92fbc5e0219388e700de4fb74571c9fb8f29906f0e3af31291514eeeefb",
+        "scripts/per_instance_results_swe_tb.csv": "c7bde9eac1f28a29397c10ab10e29f0962595e9dd45f17aedc2d309289b12007",
+        "scripts/reproduce_published_regression.py": "b45f331197ae0a05620a18d68a6df20feaee405028c42d28759a50a7bdcaf7d5"
+      },
+      "stdout_sha256": "6d41e5af9bc2dd9414882c8698ed98fe8648f8db612e2698c0752a2e24d01f63",
+      "stderr_sha256": "7ff93a9e8393ca3ee7566721a1b17a6cd7bc2e18f39aacff37b2b56e92a5f70b"
+    }
+  ]
+}

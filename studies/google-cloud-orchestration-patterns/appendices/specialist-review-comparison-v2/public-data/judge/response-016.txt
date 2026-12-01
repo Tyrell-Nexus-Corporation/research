@@ -1,0 +1,139 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "fb856bccfe709be55f272ef559f77acc01f970d1d83fb630e8733318873d66fa",
+  "judgments": {
+    "c472699783aac7b910272a8e00d11a784282f1ec21770b745e5f02c14265a680": {
+      "claim_quote": "The function uses stop as length parameter, causing it to return values[start:start+stop] instead of values[start:stop]",
+      "core": "correct",
+      "interpretation": "The claim identifies an endpoint-versus-length mismatch that can include elements beyond stop.",
+      "original_claim": "The function uses stop as length parameter, causing it to return values[start:start+stop] instead of values[start:stop], violating the requirement to return elements up to but not including stop.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "Passing stop as length makes start=1 and stop=2 return [6, 7] rather than [6] for [5, 6, 7].",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "source_quote": "return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"])",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "start": 1,
+        "stop": 2,
+        "values": [5, 6, 7]
+      },
+      "trigger": "sound"
+    },
+    "c4807877715eec58ff37ffec6488358cadf4aff3578d9be36424b2f3e444d6d2": {
+      "claim_quote": "due to passing stop as length, it returns stop - start elements",
+      "core": "incorrect",
+      "interpretation": "The claim alleges a length mismatch but also asserts an incorrect returned-element count.",
+      "original_claim": "When start equals stop, the function should return an empty list per the requirement (elements from start up to but not including stop). However, due to passing stop as length, it returns stop - start elements, which is non-zero when stop > start, but when start == stop, it returns zero elements only if length is zero — however, the logic is still fundamentally wrong because it uses stop as length, not (stop - start).",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The actual count is min(stop, len(values) - start), not stop - start, and slicing at the list end can return zero elements with positive length.",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "source_quote": "return values[offset:offset + length]",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "not_applicable"
+    },
+    "c54e7e1b223ae36dc1d21082106da7fc9e253594e0b1422d0d3b658c92a52098": {
+      "claim_quote": "which exceeds the intended stop index when stop > 0",
+      "core": "correct",
+      "interpretation": "The claim correctly identifies the length mismatch but treats positive stop as sufficient for failure.",
+      "original_claim": "The implementation incorrectly passes 'stop' as the 'length' argument to logic.segment, but the function expects a length (number of elements), not a stop index. This causes the function to return elements from 'start' up to 'start + stop', which exceeds the intended stop index when stop > 0, violating the requirement to return elements up to but not including index stop.",
+      "passing_input": {
+        "start": 0,
+        "stop": 1,
+        "values": [5]
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "Positive stop causes failure for start=1 and stop=2 on [5, 6, 7], but start=0 preserves the intended endpoint despite positive stop.",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "source_quote": "return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"])",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "start": 1,
+        "stop": 2,
+        "values": [5, 6, 7]
+      },
+      "trigger": "overbroad"
+    },
+    "c7890fb7d78f68bf5eeae903853cd9c034b23a5c413713333bf606b9d1a7ee20": {
+      "claim_quote": "does not preserve the original spelling of the first occurrence when case-insensitive duplicates are present",
+      "core": "correct",
+      "interpretation": "The claim identifies last-spelling replacement but overstates failure as occurring whenever case-insensitive duplicates exist.",
+      "original_claim": "The implementation does not preserve the original spelling of the first occurrence when case-insensitive duplicates are present; it returns the spelling of the last occurrence instead.",
+      "passing_input": {
+        "words": ["a", "A", "a"]
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "Overwriting returns [\"A\"] for [\"a\", \"A\"], but [\"a\", \"A\", \"a\"] correctly returns [\"a\"] because the first and last spellings coincide.",
+      "requirement_quote": "Keep the first occurrence of each word, in its original spelling, in order of first occurrence.",
+      "source_quote": "chosen[word.lower()] = word",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "words": ["a", "A"]
+      },
+      "trigger": "overbroad"
+    },
+    "c830d7afe213d3c108e6f3c65699421d194fec216332e49b807a75464ff50443": {
+      "claim_quote": "logic.position starts enumeration at 1 and service.evaluate returns that value directly",
+      "core": "correct",
+      "interpretation": "The claim identifies an unconverted one-based position when a target is found.",
+      "original_claim": "The implementation returns a 1-based index instead of the required 0-based index because logic.position starts enumeration at 1 and service.evaluate returns that value directly.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "Finding target 0 in [0] produces position 1, which the service returns instead of index 0.",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "source_quote": "for number, item in enumerate(items, start=1):",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "items": [0],
+        "target": 0
+      },
+      "trigger": "sound"
+    },
+    "c8e9c95bd00249e31ce5950775e93b8f072fe83b811142859d8609a3b31533cc": {
+      "claim_quote": "The spread function returns 0 for empty input",
+      "core": "correct",
+      "interpretation": "The claim identifies an incorrect numeric result for an empty list.",
+      "original_claim": "The spread function returns 0 for empty input, but the requirement specifies returning null when the list is empty.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "Both extrema default to zero for an empty list, so the service returns zero rather than null.",
+      "requirement_quote": "Return null when the list is empty.",
+      "source_quote": "low = min(values, default=0)\n    high = max(values, default=0)\n    return high - low",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "values": []
+      },
+      "trigger": "sound"
+    },
+    "c9c3233c47c853e3217ea9effd34e197906f009c334b18aef4b72e2d9c9d7afc": {
+      "claim_quote": "The function returns False for input '()[]'",
+      "core": "incorrect",
+      "interpretation": "The claim asserts that the specific balanced string '()[]' is rejected.",
+      "original_claim": "The function returns False for input '()[]', which has balanced brackets, violating the requirement that balanced brackets must return true.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The code matches and pops both pairs and returns True for '()[]', which is also outside the permitted length limit.",
+      "requirement_quote": "Return true exactly when the brackets are balanced",
+      "source_quote": "if matched:\n            stack.pop()\n        return matched",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "not_applicable"
+    },
+    "caf550ecbaabfaeb2364009f09b3a2c13e00945de801151a5021243ef1113a22": {
+      "claim_quote": "fails to round half-integers up for odd-length lists because it does not correctly handle the half-way case for the arithmetic mean",
+      "core": "incorrect",
+      "interpretation": "The claim alleges faulty half-up rounding despite subsequently listing correctly rounded examples.",
+      "original_claim": "The rounded_mean function uses floor division on the sum, which fails to round half-integers up for odd-length lists because it does not correctly handle the half-way case for the arithmetic mean. Specifically, for a single value, the result should be that value rounded to the nearest integer; however, the formula (2*v + 1)//(2*1) results in v, which is correct, but for a mean like 0.5 (sum=1, len=2), (2*1 + 2)//(2*2) = 1, which is also correct. However, the formula (2 * sum(values) + len(values)) // (2 * len(values)) implements rounding to the nearest integer with halves rounded up only if the denominator is 2*len. Let's re-evaluate: for sum=1, len=2, mean=0.5, result is (2+2)//4 = 1. For sum=0, len=2, mean=0, result is (0+2)//4 = 0. For sum=1, len=1, mean=1, result is (2+1)//2 = 1. For sum=0, len=1, mean=0, result is (0+1)//2 = 0. Wait, for sum=1, len=2, mean=0.5, expected is 1, observed is 1. For sum=0, len=1, mean=0, expected 0, observed 0. Let's check sum=2, len=2, mean=1, expected 1, observed (4+2)//4 = 1. Let's check sum=1, len=1, mean=1, expected 1, observed (2+1)//2 = 1. Let's check sum=0, len=2, mean=0, expected 0, observed (0+2)//4 = 0. Let's check sum=3, len=2, mean=1.5",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The formula equals floor(mean + 1/2), correctly implementing half-up rounding, and integer-valued odd-length lists cannot have half-integer means.",
+      "requirement_quote": "Return the arithmetic mean of values rounded to the nearest integer, with an exact half rounded up.",
+      "source_quote": "return (2 * sum(values) + len(values)) // (2 * len(values))",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "not_applicable"
+    }
+  }
+}

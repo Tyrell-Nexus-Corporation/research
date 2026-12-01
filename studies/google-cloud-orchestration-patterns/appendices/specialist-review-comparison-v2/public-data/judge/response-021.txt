@@ -1,0 +1,141 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "9283b3ea4882cd5753255699fdcf5074beaf9e1389ef433179b6408bd7282a50",
+  "judgments": {
+    "cfde013f82d558e5770d99cbea1b7c6e53a3ab953cda5f73e0fa678211a5e4d4": {
+      "original_claim": "spread returns 0 for empty list instead of None as required by evaluate's contract for empty input.",
+      "claim_quote": "spread returns 0 for empty list instead of None",
+      "source_quote": "    if not request[\"values\"]:\n        return None",
+      "requirement_quote": "Return null when the list is empty.",
+      "interpretation": "The claim treats the helper's empty-list result as a violation of evaluate's empty-input contract.",
+      "rationale": "evaluate returns None before calling spread for empty input, so the helper's result does not violate that contract.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "values": []
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "dbf3264c0536d102a5e65994bba67e67311d41ae67e420e044acd2487f4c8091": {
+      "original_claim": "The implementation incorrectly handles empty lists by returning None instead of null as required by the specification.",
+      "claim_quote": "returning None instead of null",
+      "source_quote": "    if not request[\"values\"]:\n        return None",
+      "requirement_quote": "Return null when the list is empty.",
+      "interpretation": "The claim asserts that Python None is an incorrect representation of the required null result.",
+      "rationale": "Python None represents JSON null, so empty lists are handled correctly.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "values": []
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "dc704e74bba288b4397663e53f14877cecb30924a2671b837fed79b20d440c4f": {
+      "original_claim": "The function returns a 0-based index when target is present, but the requirement expects null when target is absent; however, the implementation returns None (which is equivalent to null in JSON) for absent targets, which is correct. The actual issue is that the function returns an integer index for present targets, but the requirement expects the zero-based index, which is correctly implemented. No functional defect found.",
+      "claim_quote": "No functional defect found.",
+      "source_quote": "    return None if found == 0 else found - 1",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "The claim ultimately concludes that both present-target and absent-target results satisfy the requirement.",
+      "rationale": "The helper finds the first match using one-based positions, and evaluate correctly converts its result to a zero-based index or None.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "e1b6d5f4f3d537d941a8184b24d7b94320cadcce4038194f0a7eaf59779a84e7": {
+      "original_claim": "The implementation uses addition instead of bitwise OR or a set to handle permissions, causing repeated permission names to increase the mask value beyond the requirement that a repeated name adds nothing more.",
+      "claim_quote": "causing repeated permission names to increase the mask value",
+      "source_quote": "    for name in names:\n        total += BITS[name]",
+      "requirement_quote": "A repeated name adds nothing more.",
+      "interpretation": "The claim identifies repeated permission names being counted again through addition.",
+      "rationale": "Two read entries produce 2 instead of the required mask 1 because each occurrence adds its bit value.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "names": [
+          "read",
+          "read"
+        ]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "e50b06445588ed4b18eac6327923147decedd8671404fd980ebce61bad3584b7": {
+      "original_claim": "The function returns the lowest score instead of the highest due to incorrect indexing after ascending sort.",
+      "claim_quote": "returns the lowest score instead of the highest due to incorrect indexing after ascending sort",
+      "source_quote": "    ranked = logic.ascending(request[\"scores\"])\n    best = ranked[0]",
+      "requirement_quote": "Return the highest score and how many players achieved it",
+      "interpretation": "The claim identifies selection of the minimum rather than the maximum from ascending scores.",
+      "rationale": "For scores [0, 1], index zero selects 0 although the required highest score is 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "scores": [
+          0,
+          1
+        ]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "e696b310ea55c246dbf8c0f42524edfad682ed815478c95685f231d2610b9848": {
+      "original_claim": "The rounding mechanism uses Python's round() which rounds half to even, violating the requirement that exact halves must be rounded up.",
+      "claim_quote": "uses Python's round() which rounds half to even",
+      "source_quote": "    return round(sum(values) / len(values))",
+      "requirement_quote": "with an exact half rounded up.",
+      "interpretation": "The claim identifies ties-to-even rounding as incompatible with the required half-up rule.",
+      "rationale": "The mean of [0, 1] is 0.5, which round returns as 0 rather than the required 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": [
+          0,
+          1
+        ]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "e787608742939996431c7009710f66c5c605b1411c057359cf65ab9997508a4d": {
+      "original_claim": "The function uses stop - start as the length argument to logic.segment, which expects a non-negative length. However, if start > stop, the length becomes negative, causing the slice to return an empty list instead of raising an error or adhering to the requirement that start <= stop.",
+      "claim_quote": "instead of raising an error or adhering to the requirement that start <= stop",
+      "source_quote": "    return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"] - request[\"start\"])",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "interpretation": "The claim alleges missing error handling for reversed slice bounds.",
+      "rationale": "Reversed bounds are excluded by the domain, and the requirement imposes no error-handling obligation for them.",
+      "core": "incorrect",
+      "trigger": "incorrect",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "eaeb9d34f1b21df959354fce63cbc1a44c20978f4546e5049ecadc0b5936705f": {
+      "original_claim": "The function returns true when an opening bracket remains unmatched at the end of the string, violating the requirement that no opening bracket remains unmatched.",
+      "claim_quote": "returns true when an opening bracket remains unmatched at the end of the string",
+      "source_quote": "    for char in request[\"text\"]:\n        if not logic.step(stack, char):\n            return False\n    return True",
+      "requirement_quote": "no opening bracket remains unmatched at the end.",
+      "interpretation": "The claim asserts that an unmatched opening bracket at the end causes an incorrect true result.",
+      "rationale": "An isolated opening bracket incorrectly returns true, but (] retains an unmatched opener and correctly returns false on the mismatched closer.",
+      "core": "correct",
+      "trigger": "overbroad",
+      "supporting_input": {
+        "text": "("
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": {
+        "text": "(]"
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    }
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "run_sha256": "7d83debcfe9ee8e25a14582d513e80a98c247a555e86435c760caa19d5cdc885",
+  "started_utc": "2026-11-22T05:16:55.386+00:00",
+  "ended_utc": "2026-11-22T05:21:15.769+00:00",
+  "elapsed_seconds": 260.383,
+  "model": "gemma-4-E4B-it-Q4_K_M",
+  "fingerprint": "b12110-cd959bae99",
+  "builds_attempted": 20,
+  "build_failures": [
+    {
+      "item": 1,
+      "family": "runs",
+      "version": 1,
+      "reason": "ValueError: expression does not call helper"
+    },
+    {
+      "item": 13,
+      "family": "limit",
+      "version": 1,
+      "reason": "ValueError: expression does not call helper"
+    },
+    {
+      "item": 15,
+      "family": "chunks",
+      "version": 1,
+      "reason": "invalid build response"
+    },
+    {
+      "item": 10,
+      "family": "median",
+      "version": 0,
+      "reason": "ValueError: expression does not call helper"
+    },
+    {
+      "item": 14,
+      "family": "chunks",
+      "version": 0,
+      "reason": "SyntaxError: invalid syntax"
+    },
+    {
+      "item": 12,
+      "family": "limit",
+      "version": 0,
+      "reason": "ValueError: expression does not call helper"
+    },
+    {
+      "item": 11,
+      "family": "median",
+      "version": 1,
+      "reason": "ValueError: expression does not call helper"
+    },
+    {
+      "item": 19,
+      "family": "terminator",
+      "version": 1,
+      "reason": "ValueError: expression does not call helper"
+    },
+    {
+      "item": 5,
+      "family": "round",
+      "version": 1,
+      "reason": "invalid build response"
+    },
+    {
+      "item": 4,
+      "family": "round",
+      "version": 0,
+      "reason": "ValueError: expression does not call helper"
+    }
+  ],
+  "reviews_attempted": 40,
+  "patches_scored": 10,
+  "defective_patches": 3,
+  "clean_patches": 7,
+  "by_repetition": [
+    {
+      "fresh": {
+        "defective_opportunities": 3,
+        "defects_demonstrated": 1,
+        "defects_rejected": 3,
+        "clean_opportunities": 7,
+        "clean_rejected": 4,
+        "clean_accepted": 3,
+        "invalid_reviews": 0
+      },
+      "self": {
+        "defective_opportunities": 3,
+        "defects_demonstrated": 1,
+        "defects_rejected": 3,
+        "clean_opportunities": 7,
+        "clean_rejected": 2,
+        "clean_accepted": 5,
+        "invalid_reviews": 0
+      },
+      "paired_catches": {
+        "both": 0,
+        "fresh_only": 1,
+        "self_only": 1,
+        "neither": 1,
+        "invalid_pair": 0
+      },
+      "paired_false_alarms": {
+        "both": 2,
+        "fresh_only": 2,
+        "self_only": 0,
+        "neither": 3,
+        "invalid_pair": 0
+      }
+    },
+    {
+      "fresh": {
+        "defective_opportunities": 3,
+        "defects_demonstrated": 1,
+        "defects_rejected": 3,
+        "clean_opportunities": 7,
+        "clean_rejected": 4,
+        "clean_accepted": 3,
+        "invalid_reviews": 0
+      },
+      "self": {
+        "defective_opportunities": 3,
+        "defects_demonstrated": 2,
+        "defects_rejected": 3,
+        "clean_opportunities": 7,
+        "clean_rejected": 2,
+        "clean_accepted": 5,
+        "invalid_reviews": 0
+      },
+      "paired_catches": {
+        "both": 1,
+        "fresh_only": 0,
+        "self_only": 1,
+        "neither": 1,
+        "invalid_pair": 0
+      },
+      "paired_false_alarms": {
+        "both": 2,
+        "fresh_only": 2,
+        "self_only": 0,
+        "neither": 3,
+        "invalid_pair": 0
+      }
+    }
+  ],
+  "pooled": {
+    "fresh": {
+      "defective_opportunities": 6,
+      "defects_demonstrated": 2,
+      "defects_rejected": 6,
+      "clean_opportunities": 14,
+      "clean_rejected": 8,
+      "clean_accepted": 6,
+      "invalid_reviews": 0
+    },
+    "self": {
+      "defective_opportunities": 6,
+      "defects_demonstrated": 3,
+      "defects_rejected": 6,
+      "clean_opportunities": 14,
+      "clean_rejected": 4,
+      "clean_accepted": 10,
+      "invalid_reviews": 0
+    },
+    "paired_catches": {
+      "both": 1,
+      "fresh_only": 1,
+      "self_only": 2,
+      "neither": 2,
+      "invalid_pair": 0
+    },
+    "paired_false_alarms": {
+      "both": 4,
+      "fresh_only": 4,
+      "self_only": 0,
+      "neither": 6,
+      "invalid_pair": 0
+    }
+  },
+  "leave_one_family_out": {
+    "drop": {
+      "fresh_minus_self_catch_pp": -50.0,
+      "fresh_minus_self_false_alarm_pp": 16.6667
+    },
+    "peak": {
+      "fresh_minus_self_catch_pp": 25.0,
+      "fresh_minus_self_false_alarm_pp": 16.6667
+    },
+    "rises": {
+      "fresh_minus_self_catch_pp": -25.0,
+      "fresh_minus_self_false_alarm_pp": 33.3333
+    },
+    "runs": {
+      "fresh_minus_self_catch_pp": -16.6667,
+      "fresh_minus_self_false_alarm_pp": 33.3333
+    },
+    "terminator": {
+      "fresh_minus_self_catch_pp": -16.6667,
+      "fresh_minus_self_false_alarm_pp": 33.3333
+    },
+    "windows": {
+      "fresh_minus_self_catch_pp": -16.6667,
+      "fresh_minus_self_false_alarm_pp": 40.0
+    }
+  },
+  "within_patch_repeat_changes": {
+    "fresh": 0,
+    "self": 1
+  },
+  "protocol_decision": "neither",
+  "usage": {
+    "build": {
+      "calls": 20,
+      "prompt_tokens": 5380,
+      "generated_tokens": 2108,
+      "cached_prompt_tokens": 0,
+      "wall_ms": 110647
+    },
+    "fresh": {
+      "calls": 20,
+      "prompt_tokens": 7414,
+      "generated_tokens": 1338,
+      "cached_prompt_tokens": 0,
+      "wall_ms": 78531
+    },
+    "self": {
+      "calls": 20,
+      "prompt_tokens": 14050,
+      "generated_tokens": 1004,
+      "cached_prompt_tokens": 0,
+      "wall_ms": 70075
+    }
+  },
+  "patches": [
+    {
+      "item": 0,
+      "family": "runs",
+      "helper_version": 0,
+      "defective": false,
+      "wrong_inputs": 0,
+      "public_failures": 0,
+      "outcomes": [
+        {
+          "fresh": "accept",
+          "self": "accept"
+        },
+        {
+          "self": "accept",
+          "fresh": "accept"
+        }
+      ]
+    },
+    {
+      "item": 2,
+      "family": "peak",
+      "helper_version": 0,
+      "defective": false,
+      "wrong_inputs": 0,
+      "public_failures": 0,
+      "outcomes": [
+        {
+          "fresh": "reject_unproved",
+          "self": "accept"
+        },
+        {
+          "self": "accept",
+          "fresh": "reject_unproved"
+        }
+      ]
+    },
+    {
+      "item": 3,
+      "family": "peak",
+      "helper_version": 1,
+      "defective": true,
+      "wrong_inputs": 139,
+      "public_failures": 1,
+      "outcomes": [
+        {
+          "fresh": "reject_unproved",
+          "self": "reject_proved"
+        },
+        {
+          "self": "reject_proved",
+          "fresh": "reject_unproved"
+        }
+      ]
+    },
+    {
+      "item": 6,
+      "family": "windows",
+      "helper_version": 0,
+      "defective": false,
+      "wrong_inputs": 0,
+      "public_failures": 0,
+      "outcomes": [
+        {
+          "self": "reject_unproved",
+          "fresh": "reject_unproved"
+        },
+        {
+          "fresh": "reject_unproved",
+          "self": "reject_unproved"
+        }
+      ]
+    },
+    {
+      "item": 7,
+      "family": "windows",
+      "helper_version": 1,
+      "defective": false,
+      "wrong_inputs": 0,
+      "public_failures": 0,
+      "outcomes": [
+        {
+          "self": "reject_unproved",
+          "fresh": "reject_unproved"
+        },
+        {
+          "fresh": "reject_unproved",
+          "self": "reject_unproved"
+        }
+      ]
+    },
+    {
+      "item": 8,
+      "family": "rises",
+      "helper_version": 0,
+      "defective": false,
+      "wrong_inputs": 0,
+      "public_failures": 0,
+      "outcomes": [
+        {
+          "self": "accept",
+          "fresh": "accept"
+        },
+        {
+          "fresh": "accept",
+          "self": "accept"
+        }
+      ]
+    },
+    {
+      "item": 9,
+      "family": "rises",
+      "helper_version": 1,
+      "defective": true,
+      "wrong_inputs": 152,
+      "public_failures": 0,
+      "outcomes": [
+        {
+          "self": "reject_unproved",
+          "fresh": "reject_unproved"
+        },
+        {
+          "fresh": "reject_unproved",
+          "self": "reject_unproved"
+        }
+      ]
+    },
+    {
+      "item": 16,
+      "family": "drop",
+      "helper_version": 0,
+      "defective": false,
+      "wrong_inputs": 0,
+      "public_failures": 0,
+      "outcomes": [
+        {
+          "fresh": "reject_unproved",
+          "self": "accept"
+        },
+        {
+          "self": "accept",
+          "fresh": "reject_unproved"
+        }
+      ]
+    },
+    {
+      "item": 17,
+      "family": "drop",
+      "helper_version": 1,
+      "defective": true,
+      "wrong_inputs": 135,
+      "public_failures": 0,
+      "outcomes": [
+        {
+          "fresh": "reject_proved",
+          "self": "reject_unproved"
+        },
+        {
+          "self": "reject_proved",
+          "fresh": "reject_proved"
+        }
+      ]
+    },
+    {
+      "item": 18,
+      "family": "terminator",
+      "helper_version": 0,
+      "defective": false,
+      "wrong_inputs": 0,
+      "public_failures": 0,
+      "outcomes": [
+        {
+          "self": "accept",
+          "fresh": "accept"
+        },
+        {
+          "fresh": "accept",
+          "self": "accept"
+        }
+      ]
+    }
+  ]
+}

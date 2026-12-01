@@ -1,0 +1,146 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "738e9a1fd17d26754b5803ed5fc5976d0849b8bfb35ec9d2d83b41227e8f0f78",
+  "judgments": {
+    "a86e1e54aa77fcba7d268957960c3db5fbae2d9f6cf3c53ba57f3f210b17e7c1": {
+      "original_claim": "For input with values=[], the implementation returns 0, but the requirement specifies returning null for an empty list.",
+      "claim_quote": "For input with values=[], the implementation returns 0",
+      "source_quote": "    low = min(values, default=0)\n    high = max(values, default=0)\n    return high - low",
+      "requirement_quote": "Return null when the list is empty.",
+      "interpretation": "The claim identifies an incorrect zero result specifically for an empty list.",
+      "rationale": "Both extrema default to zero for the empty list, so the implementation returns zero rather than null.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": []
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "aef1483f46cb2a952b6855529d865fbe273723bb52154e9a5a93ee698bc9f74b": {
+      "original_claim": "The implementation returns elements from index start up to start + stop instead of up to index stop because it passes stop as the length parameter to the segment function.",
+      "claim_quote": "it passes stop as the length parameter to the segment function",
+      "source_quote": "    return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"])",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "interpretation": "The claim describes the incorrect slice endpoint caused by treating stop as a length.",
+      "rationale": "The helper slices to offset plus length, yielding [6] instead of [] for start and stop both equal to one in [5, 6].",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "start": 1,
+        "stop": 1,
+        "values": [5, 6]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "af98e9b1fb710217356c0d25cf1bede73994ede35999110df0261916c92e6796": {
+      "original_claim": "The implementation returns 1 box for 0 items because it adds capacity to count before division, violating the requirement that zero items need zero boxes.",
+      "claim_quote": "returns 1 box for 0 items because it adds capacity to count before division",
+      "source_quote": "    return (count + capacity) // capacity",
+      "requirement_quote": "Zero items need zero boxes.",
+      "interpretation": "The claim identifies the extra box produced by the formula when count is zero.",
+      "rationale": "For every allowed positive capacity, zero plus capacity divided by capacity equals one rather than zero.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "capacity": 1,
+        "count": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "b071b4f140b11ec528798146a0b44f782b813622587afb98740b8df4fe09fb34": {
+      "original_claim": "The evaluate function passes 'stop' as the length parameter to logic.segment, but logic.segment expects 'length' to be the number of elements to return. According to the requirement, evaluate should return elements from index start up to but not including index stop, which corresponds to a length of (stop - start). Passing 'stop' directly as length causes the function to return too many elements when start > 0.",
+      "claim_quote": "Passing 'stop' directly as length causes the function to return too many elements when start > 0.",
+      "source_quote": "    return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"])",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "interpretation": "The claim correctly identifies the argument mismatch but asserts excess elements whenever start is positive.",
+      "rationale": "Positive start produces excess elements when stop is below the list length, but slicing truncation makes the result correct when stop equals the list length.",
+      "core": "correct",
+      "trigger": "overbroad",
+      "supporting_input": {
+        "start": 1,
+        "stop": 1,
+        "values": [5, 6]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": {
+        "start": 1,
+        "stop": 2,
+        "values": [5, 6]
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "b085a8010b2e349bb88fe795b46473750c3a3de5e142790dc38704df682bc544": {
+      "original_claim": "The implementation returns 0 instead of null when the input list is empty because logic.spread uses default=0 for min and max, resulting in 0-0.",
+      "claim_quote": "logic.spread uses default=0 for min and max, resulting in 0-0",
+      "source_quote": "    low = min(values, default=0)\n    high = max(values, default=0)\n    return high - low",
+      "requirement_quote": "Return null when the list is empty.",
+      "interpretation": "The claim attributes the empty-list violation to subtracting the two default zero extrema.",
+      "rationale": "The empty list activates both zero defaults and returns zero instead of the required null.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": []
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "b8f64819d964e0ae9db22c3ad0cb186e9deb0f6a6527c51798b53aeb5e48091c": {
+      "original_claim": "The function does not preserve the original case of the first occurrence when a later duplicate has different case. Requirement: keep the first occurrence of each word in its original spelling. Mechanism: The dictionary `chosen` in `first_spellings` overwrites the stored value for a lowercase key with each subsequent word, so the final stored value is the last occurrence, not the first. Violation: Returns the last occurrence's spelling instead of the first. Trigger: Input where the same word (case-insensitively) appears multiple times with different cases, and the first occurrence is not the last in the list.",
+      "claim_quote": "The function does not preserve the original case of the first occurrence when a later duplicate has different case.",
+      "source_quote": "    for word in words:\n        chosen[word.lower()] = word\n    return list(chosen.values())",
+      "requirement_quote": "Keep the first occurrence of each word, in its original spelling, in order of first occurrence.",
+      "interpretation": "The claim identifies last-spelling overwrites but treats any later differently cased duplicate as sufficient for failure.",
+      "rationale": "The overwrite breaks [\"a\", \"A\"], but [\"a\", \"A\", \"a\"] satisfies the stated trigger and passes because the final spelling restores the first.",
+      "core": "correct",
+      "trigger": "overbroad",
+      "supporting_input": {
+        "words": ["a", "A"]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": {
+        "words": ["a", "A", "a"]
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "b9456f3991f6c1ca066a1e26c9409482a34ed260c0f708859dfe72ac8be033e5": {
+      "original_claim": "The implementation keeps the last occurrence of a word instead of the first occurrence because it updates the dictionary value for every case-insensitive match.",
+      "claim_quote": "it updates the dictionary value for every case-insensitive match",
+      "source_quote": "    for word in words:\n        chosen[word.lower()] = word\n    return list(chosen.values())",
+      "requirement_quote": "Keep the first occurrence of each word, in its original spelling, in order of first occurrence.",
+      "interpretation": "The claim describes retaining the last spelling through repeated dictionary assignments rather than retaining the first spelling.",
+      "rationale": "Each matching lowercase key is overwritten, so [\"a\", \"A\"] returns [\"A\"] instead of [\"a\"].",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "words": ["a", "A"]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "bfeca29d315b52a12eae5c5192e8fa53ff746c3b3c21a76634f00e9c1ca08d5d": {
+      "original_claim": "The implementation returns a 1-based index instead of the required 0-based index when the target is present.",
+      "claim_quote": "returns a 1-based index instead of the required 0-based index when the target is present",
+      "source_quote": "    for number, item in enumerate(items, start=1):\n        if item == target:\n            return number",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "The claim identifies a one-position offset in every successful search result.",
+      "rationale": "Enumeration starts at one and evaluate preserves positive positions, so a match at the first element returns one instead of zero.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "items": [0],
+        "target": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    }
+  }
+}

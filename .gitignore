@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+.lycheecache
+.lychee-cache*
+.DS_Store
+dist/
+site/
+/.hermes/
+/.planning/
+/private/

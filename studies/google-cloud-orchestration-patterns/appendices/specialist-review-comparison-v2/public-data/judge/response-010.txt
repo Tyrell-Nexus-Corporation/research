@@ -1,0 +1,137 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "146d1e9666f05224de176186bb61f5ef3eb884869c4a721131ff2dcbc93c744f",
+  "judgments": {
+    "7c99b12da55b3efac54695435cfdbce19cebcfd0cdb99aebede0ae7de201dbf1": {
+      "claim_quote": "returns a 1-based index when target is present",
+      "core": "correct",
+      "interpretation": "When a match exists, the returned position is one greater than its required zero-based index.",
+      "original_claim": "The function returns a 1-based index when target is present, but the requirement specifies a zero-based index.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "Enumeration starts at one and the service preserves matching positions, so the supporting input returns 1 instead of 0.",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "source_quote": "for number, item in enumerate(items, start=1):",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "items": [0],
+        "target": 0
+      },
+      "trigger": "sound"
+    },
+    "7ee75d72f93f5e6724cab38cfbabed36d96708281434443dffcdd31808689e4c": {
+      "claim_quote": "leading to an overcount when count is divisible by capacity",
+      "core": "correct",
+      "interpretation": "The formula returns one extra box whenever count is divisible by capacity.",
+      "original_claim": "The formula (count + capacity) // capacity incorrectly computes the ceiling of count / capacity, leading to an overcount when count is divisible by capacity. Requirement: minimum boxes needed for count items with each box holding at most capacity items. For count=2, capacity=2, expected boxes=1, but implementation returns 2.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "For an exact multiple the formula adds one to the quotient, including the stated example returning 2 instead of 1.",
+      "requirement_quote": "Return the minimum number of boxes needed for count items.",
+      "source_quote": "return (count + capacity) // capacity",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "capacity": 2,
+        "count": 2
+      },
+      "trigger": "sound"
+    },
+    "7f8e42ea90775daac724e1047dffcca5fdfed9d0ba3e493922e20502ddd0a842": {
+      "claim_quote": "leading to undercounting when there is a remainder",
+      "core": "incorrect",
+      "interpretation": "The claim alleges that the formula undercounts boxes for nondivisible counts.",
+      "original_claim": "The function boxes incorrectly calculates the number of boxes for inputs where count is not divisible by capacity, due to using (count + capacity) // capacity instead of ceiling division via (count + capacity - 1) // capacity, leading to undercounting when there is a remainder.",
+      "passing_input": {
+        "capacity": 2,
+        "count": 1
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "With a nonzero remainder the formula equals the required ceiling, and its actual defect is overcounting exact multiples rather than undercounting.",
+      "requirement_quote": "Return the minimum number of boxes needed for count items.",
+      "source_quote": "return (count + capacity) // capacity",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "incorrect"
+    },
+    "801c9f9ceab89c6ecb845e7c46064bd5a2549e5bf702a5948505c329a0018115": {
+      "claim_quote": "calculates the stop index as start + stop instead of using stop as the absolute index",
+      "core": "correct",
+      "interpretation": "The service passes the absolute stop index as a length, causing the slice endpoint to become start plus stop.",
+      "original_claim": "The implementation calculates the stop index as start + stop instead of using stop as the absolute index, violating the requirement to return elements up to but not including index stop.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "For start 1 and stop 2 on three elements, the implementation returns [6, 7] instead of [6] because it slices through index 3.",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "source_quote": "return values[offset:offset + length]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "start": 1,
+        "stop": 2,
+        "values": [5, 6, 7]
+      },
+      "trigger": "sound"
+    },
+    "8b0bb01b563b324f9dd0654d0dd2f63feefcd2460189ccd451c1bcffac1f4ce3": {
+      "claim_quote": "rounds down (floor) instead of rounding to the nearest integer with halves rounded up",
+      "core": "incorrect",
+      "interpretation": "The claim treats the integer division as flooring the mean without the required half-up adjustment.",
+      "original_claim": "The implementation uses integer division which rounds down (floor) instead of rounding to the nearest integer with halves rounded up, violating the arithmetic mean rounding requirement.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The numerator adjustment makes the expression floor(mean + 0.5), which correctly implements half-up rounding throughout the domain.",
+      "requirement_quote": "Return the arithmetic mean of values rounded to the nearest integer, with an exact half rounded up.",
+      "source_quote": "return (2 * sum(values) + len(values)) // (2 * len(values))",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "not_applicable"
+    },
+    "8f664386d90bd1a37aacda391097613502af3019e4dfdff23d029fae5bcf2f91": {
+      "claim_quote": "All in-domain inputs appear correct.",
+      "core": "unresolved",
+      "interpretation": "The text retracts its initial failure allegation and ends without a sustained defect mechanism.",
+      "original_claim": "The function logic.rounded_mean fails for input values=[0,0] because it returns 0 but the arithmetic mean of [0,0] is 0, which rounded to nearest integer with half-up is 0, so no error. However, for values=[0,1], the mean is 0.5, which should round up to 1, but logic.rounded_mean([0,1]) returns (2*(0+1)+2)//(2*2) = (2+2)//4 = 4//4 = 1, which is correct. For values=[1,1], mean=1.0→1, returns (2*2+2)//4 = 6//4=1 (since integer division truncates toward negative infinity in Python, but 6//4=1 in Python, correct). For values=[3,3], mean=3.0→3, returns (2*6+2)//4=14//4=3 (since 14//4=3 in Python, correct). For values=[0,3], mean=1.5→ should round up to 2, returns (2*3+2)//4=8//4=2, correct. For values=[1,2], mean=1.5→2, returns (2*3+2)//4=8//4=2, correct. For values=[0], mean=0→0, but the function is not called for len=0 due to guard in evaluate, and for len=1: logic.rounded_mean([0]) = (2*0+1)//(2*1)=1//2=0, correct. For [1]: (2*1+1)//2=3//2=1, correct. For [2]: (4+1)//2=5//2=2, correct. For [3]: (6+1)//2=7//2=3, correct. All in-domain inputs appear correct. But wait: the formula (2*sum + len) // (2*len) is equivalent to floor((sum/len) + 0.5). For non-negative integers, this correctly",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "Although the implementation satisfies the requirement, the self-retracting and unfinished text does not establish a definite defect claim or failure trigger.",
+      "requirement_quote": "Return the arithmetic mean of values rounded to the nearest integer, with an exact half rounded up. Return null for an empty list.",
+      "source_quote": "return (2 * sum(values) + len(values)) // (2 * len(values))",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "unresolved"
+    },
+    "902c3a38ce1d6a96fc67f1c981354c6e318943f6da5a6df2a970f3d1297adbbb": {
+      "claim_quote": "when count is a multiple of capacity, returning one more than necessary",
+      "core": "correct",
+      "interpretation": "Adding capacity before division produces one unnecessary box for exact multiples.",
+      "original_claim": "The formula (count + capacity) // capacity incorrectly calculates the number of boxes needed when count is a multiple of capacity, returning one more than necessary due to off-by-one error in ceiling division.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "At count 2 and capacity 2 the expression evaluates to 2 even though one box holds all items.",
+      "requirement_quote": "Return the minimum number of boxes needed for count items.",
+      "source_quote": "return (count + capacity) // capacity",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "capacity": 2,
+        "count": 2
+      },
+      "trigger": "sound"
+    },
+    "90ea4530ed23fe8f7ffc7c4a7680f5e7feaad1f47d0e5ece0f310facf5387934": {
+      "claim_quote": "logic.position starts enumeration at 1 and service.evaluate returns that value directly",
+      "core": "correct",
+      "interpretation": "Matching positions retain the helper's one-based numbering instead of being converted to zero-based indices.",
+      "original_claim": "The implementation returns a 1-based index instead of a 0-based index because logic.position starts enumeration at 1 and service.evaluate returns that value directly, violating the requirement to return the zero-based index.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The helper returns 1 for the first matching element and the service leaves it unchanged, whereas the required index is 0.",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "source_quote": "return None if found == 0 else found",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "items": [0],
+        "target": 0
+      },
+      "trigger": "sound"
+    }
+  }
+}

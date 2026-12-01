@@ -1,0 +1,139 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "4d6435627409a577d66a946199b9b129bad197bef8be90f0bcabbfd711b5f3de",
+  "judgments": {
+    "74587939f897ff20a0664ba6dd8b1bdef916d5adffe942d170239230150f8320": {
+      "claim_quote": "uses Python's round() function, which implements 'round half to even' (Banker's rounding)",
+      "core": "correct",
+      "interpretation": "The claim identifies a rounding-policy mismatch that produces incorrect results for halves whose lower integer is even.",
+      "original_claim": "The implementation uses Python's round() function, which implements 'round half to even' (Banker's rounding) instead of rounding exact halves up, violating the requirement for an exact half to be rounded up.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "For [0, 1], round(0.5) returns 0 instead of the required 1, directly demonstrating the stated policy mismatch.",
+      "requirement_quote": "with an exact half rounded up",
+      "source_quote": "return round(sum(values) / len(values))",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "trigger": "sound"
+    },
+    "75ec66b4fadbc74973682d83ec608f48cc4ee38463090040d12520b4409a1441": {
+      "claim_quote": "returns true when opening brackets remain unmatched at the end",
+      "core": "correct",
+      "interpretation": "The claim identifies acceptance of leftover opening brackets but states the trigger without excluding mismatched closing brackets.",
+      "original_claim": "The implementation returns true when opening brackets remain unmatched at the end, violating the requirement that no opening bracket remains unmatched.",
+      "passing_input": {
+        "text": "(]"
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "A lone opening bracket incorrectly returns true, whereas '(]' leaves its opening unmatched but correctly returns false because the closing bracket mismatches.",
+      "requirement_quote": "no opening bracket remains unmatched at the end",
+      "source_quote": "    for char in request[\"text\"]:\n        if not logic.step(stack, char):\n            return False\n    return True",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "text": "("
+      },
+      "trigger": "overbroad"
+    },
+    "78996326ddd417a29a7332111b3bdd248f5b423c3914d6fdea29e7a71fc15206": {
+      "claim_quote": "selects the first element of a sorted list (ascending order)",
+      "core": "correct",
+      "interpretation": "The claim identifies selection of the minimum rather than the maximum from ascending scores.",
+      "original_claim": "The implementation returns the lowest score instead of the highest score because it selects the first element of a sorted list (ascending order), violating the requirement to return the highest score.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "For [0, 1], ascending sorting followed by ranked[0] returns best 0 instead of best 1.",
+      "requirement_quote": "Return the highest score and how many players achieved it",
+      "source_quote": "    ranked = logic.ascending(request[\"scores\"])\n    best = ranked[0]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "scores": [0, 1]
+      },
+      "trigger": "sound"
+    },
+    "78a0140e0797ea5a28ff4fb7b7ee7a3e91cc288b5829184fb9b87d5b5f01a1b9": {
+      "claim_quote": "uses Python's round() function which rounds half to even (banker's rounding)",
+      "core": "correct",
+      "interpretation": "The claim identifies the use of half-to-even rounding rather than the required half-up policy.",
+      "original_claim": "The implementation uses Python's round() function which rounds half to even (banker's rounding), violating the requirement that exact halves must be rounded up.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "For [0, 1], the mean is 0.5 and Python returns 0 rather than the required 1.",
+      "requirement_quote": "with an exact half rounded up",
+      "source_quote": "return round(sum(values) / len(values))",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "trigger": "sound"
+    },
+    "7b9a6582ebb2e74006f5bf533f153d7eeeef1a3cd3a58cd6a330af4533c5ad1f": {
+      "claim_quote": "returns the lowest score instead of the highest",
+      "core": "correct",
+      "interpretation": "The claim identifies minimum-score selection where maximum-score selection is required.",
+      "original_claim": "The function returns the lowest score instead of the highest, violating the requirement to return the highest score and its count.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "For [0, 1, 1], the service returns best 0 with count 1 instead of best 1 with count 2.",
+      "requirement_quote": "Return the highest score and how many players achieved it",
+      "source_quote": "    best = ranked[0]\n    return {\"best\": best, \"count\": ranked.count(best)}",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "scores": [0, 1, 1]
+      },
+      "trigger": "sound"
+    },
+    "7be6d088355b62c2d271ab7e0dd80e3695c1e808d11c0bfaee29f4904ed9ce0f": {
+      "claim_quote": "returns the lowest score as 'best' instead of the highest",
+      "core": "correct",
+      "interpretation": "The claim identifies the minimum score being assigned to best rather than the maximum.",
+      "original_claim": "The implementation returns the lowest score as 'best' instead of the highest, violating the requirement to return the highest score.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "For [0, 1], the service assigns 0 to best even though the required highest score is 1.",
+      "requirement_quote": "Return the highest score",
+      "source_quote": "    ranked = logic.ascending(request[\"scores\"])\n    best = ranked[0]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "scores": [0, 1]
+      },
+      "trigger": "sound"
+    },
+    "821253ef28360e8b0e0342cb9af0b8438533768b807d94fd6d1296f678005707": {
+      "claim_quote": "returns a 1-based position instead of the required zero-based index when target is present",
+      "core": "incorrect",
+      "interpretation": "The claim attributes the helper's one-based position to the externally returned result.",
+      "original_claim": "The function returns a 1-based position instead of the required zero-based index when target is present.",
+      "passing_input": {
+        "items": [0],
+        "target": 0
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "The service subtracts one from a found position, so a target at the first element correctly returns index 0.",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "source_quote": "return None if found == 0 else found - 1",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "not_applicable"
+    },
+    "82ff64285d31f814f2c4e612634066e6be515d7b5f6e0e1a673bc7b6c32769ce": {
+      "claim_quote": "For a list with an even count of values, the implementation returns the larger of the two middle values instead of the smaller one",
+      "core": "correct",
+      "interpretation": "The claim correctly identifies upper-middle indexing but overstates failure across even-length lists with equal middle values.",
+      "original_claim": "For a list with an even count of values, the implementation returns the larger of the two middle values instead of the smaller one because it uses integer division (len // 2) as the index.",
+      "passing_input": {
+        "values": [0, 0]
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "Index len // 2 returns 1 rather than 0 for [0, 1], but [0, 0] correctly returns 0 despite its even length.",
+      "requirement_quote": "for an even count take the smaller of the two middle values",
+      "source_quote": "return ordered[len(ordered) // 2]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "trigger": "overbroad"
+    }
+  }
+}

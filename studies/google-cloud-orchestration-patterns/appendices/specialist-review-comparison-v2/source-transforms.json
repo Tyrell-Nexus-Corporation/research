@@ -1,0 +1,27 @@
+{
+  "kind": "public_reference_source_derivatives",
+  "originals_retained_unchanged": true,
+  "files": [
+    {
+      "path": "study_judge_wire.py",
+      "original_sha256": "f96319d468763ae746c51576d50778eeaef6b8746f72f94a370904e964a954bb",
+      "public_sha256": "67dfda65bb814ab8023f23e950b333ae1acdab9282f1023ce2f0820e195ea891",
+      "transformation": "Replace a personal installation path with the explicit HERMES_AGENT_ROOT environment variable; fail closed when unset.",
+      "scientific_data_changed": false
+    },
+    {
+      "path": "test_study.py",
+      "original_sha256": "b809fa993c9bff5a2b3e68f783470bdd76e32bd48b1e31d3629edac6fff18bc5",
+      "public_sha256": "a5a5561f48cad9538bb0109f735515f9641d8d95196483134f2fe2d0f8fb707b",
+      "transformation": "Replace the personal Python path with HERMES_TEST_PYTHON/current interpreter and use the standard temporary-directory resolver.",
+      "scientific_data_changed": false
+    },
+    {
+      "path": "test_judge_wire.py",
+      "original_sha256": "384b0d0ea3c74a5ea1ef185a4e36947679b5eb7d237d440ee8531f85c1f47f9a",
+      "public_sha256": "97c87a18e4de467a384f7d2653fe1de4f5d037ee1c79ccc39998c4e148c8382c",
+      "transformation": "Handle the unset reference Hermes root before checking its directory.",
+      "scientific_data_changed": false
+    }
+  ]
+}

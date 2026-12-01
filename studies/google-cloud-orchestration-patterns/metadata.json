@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "study_id": "google-cloud-orchestration-patterns",
+  "title": "When does a second AI agent help? A check on Google Cloud’s five patterns",
+  "kind": "source-review-reanalysis-and-local-and-hosted-experiments",
+  "status": "approved-for-publication",
+  "topics": [
+    "ai",
+    "agent-orchestration",
+    "software-engineering",
+    "benchmark-evidence"
+  ],
+  "question": "Which of Google Cloud’s five recommendations do the cited studies support, and what happens when we test fresh review, five-way patch selection, and specialist review roles on small coding tasks?",
+  "dates": {
+    "created_at": "2026-11-22",
+    "research_started_on": "2026-11-22",
+    "research_ended_on": "2026-11-28",
+    "source_cutoff_on": "2026-11-22",
+    "source_cutoff_scope": "Original literature review; hosted inference dates are recorded separately.",
+    "evidence_checked_on": "2026-11-28",
+    "latest_evidence_check_scope": "Hosted comparison captures, fixed analysis, exports, and preservation. Earlier source-check dates remain in their records.",
+    "manuscript_revised_on": "2026-12-01",
+    "published_at": null
+  },
+  "scope": {
+    "applies_to": [
+      "Google Cloud post 2123428849262248255 and its eleven linked papers",
+      "Kim et al. Figures 1 and 2 source data: Finance Agent and PlanCraft",
+      "CooperBench v2 Table 5 and the five original OpenHands leaderboard rows",
+      "One local Gemma model reviewing ten eligible Python patches and optimizing six SQLite queries",
+      "Two hosted model routes on twelve synthetic faulty/repaired pairs, comparing four focused reviewers with four generalists"
+    ],
+    "limits": [
+      "The published benchmark comparisons use released averages, not independent grading. The local experiments are separate and use small, purpose-built tasks.",
+      "Not a trial of the five prompts, current coding agents, or equal realized cost.",
+      "The authors’ exact averaging method for the CooperBench abstract figure remains unresolved.",
+      "Hosted collection stopped at its declared failure cap. Both primary role comparisons remain inconclusive_incomplete; determined-only counts are descriptive, not equivalence evidence.",
+      "The hosted pilot isolates functional focus assignments, not the complete UX/security or repair-until-approval workflow. It uses a model-only judge with limited calibration."
+    ]
+  },
+  "review": {
+    "ai_copyediting": null,
+    "last_ai_copyediting": {
+      "covers_current_manuscript": false,
+      "model": "claude-opus-5-5",
+      "date": "2026-11-23",
+      "scope": "Readability of the full revised manuscript, including the five summary verdicts and practical advice. No methods review, factual validation, or publication approval.",
+      "harness": "2.1.329 (Claude Code)",
+      "reviewed_sha256": "826e55dfa522909a82dae42332a8f7fbecee308c0ca26e0fb7245db5d04e5bdb",
+      "copyedited_sha256": "13ec41da3444aa176836103c9a9d50bfccad73c283a3327481fd5872981336cd",
+      "completed_utc": "2026-11-23T08:29:46+00:00",
+      "turns": 1,
+      "tool_calls": 0
+    },
+    "previous_ai_copyediting": [
+      {
+        "model": "claude-opus-5-5",
+        "date": "2026-11-22",
+        "scope": "One consolidated manuscript, readability only; not a review of methods or results.",
+        "harness": "2.1.329 (Claude Code)",
+        "reviewed_sha256": "40ba88c2b54a89e36ebe4e7a56171a6f246c2a5f12c8122384ade338c139cc6f",
+        "copyedited_sha256": "b2134916b857bdb6c4d680f6358ffa502a36e902664e9c2603f77dfe6069818e",
+        "completed_utc": "2026-11-22T14:55:05+00:00",
+        "turns": 1,
+        "tool_calls": 0
+      }
+    ],
+    "ai_apparatus_review": {
+      "model": "gemini-4-neon",
+      "provider": "gemini",
+      "disposition": "no_unresolved_blockers",
+      "scope": "Pre-execution hosted apparatus and environment-impact evidence, not the observed results or this revised manuscript.",
+      "record": "appendices/specialist-review-comparison-v2/public-data/provenance.json"
+    },
+    "results_independent_review": null,
+    "human_editorial_approval": {
+      "editor": "Will Bohn",
+      "approved_on": "2026-12-01",
+      "scope": "Editorial approval and public-release authorization of the provided candidate, not human re-adjudication of model reports or formal peer review.",
+      "candidate_manuscript_sha256": "df0c3ed0f71930ff955ecbbba08db2b91cf6d595e650a095a8f731a916ae6f20"
+    },
+    "external_reviews": [],
+    "formal_peer_review": null,
+    "automated_release_review": {
+      "model": "claude-opus-5-5[1m]",
+      "provider": "claude-subscription-directsdk-experimental",
+      "scope": "Hosted-section claim consistency, public evidence projection, and release privacy; not a full review of sections 1–4, external source literature, private captures, billing, or human approval.",
+      "record": "appendices/specialist-review-comparison-v2/publication-review.json",
+      "human_approval": false
+    }
+  },
+  "provenance": {
+    "human_contributors": [
+      {
+        "name": "Will Bohn",
+        "roles": [
+          "editorial review",
+          "publication responsibility"
+        ]
+      }
+    ],
+    "ai_assistance": [
+      {
+        "model": "gpt-6.2-astra",
+        "provider": "openai-codex",
+        "identity_basis": "Active session metadata; exact serving snapshot and sampling settings not exposed.",
+        "roles": [
+          "source inspection",
+          "method and analysis code",
+          "execution",
+          "writing and checking"
+        ],
+        "fallback": "No model-route change observed; provider-internal routing unknown."
+      },
+      {
+        "model": "claude-opus-5-5",
+        "provider": "Anthropic firstParty",
+        "roles": [
+          "text-only readability copy-editing"
+        ],
+        "identity_basis": "Claude Code 2.1.329 assistant message and final modelUsage in each readability pass; one turn and no tools per pass.",
+        "fallback": "No other model reported."
+      },
+      {
+        "model": "gpt-6-astra-900k",
+        "provider": "openai-codex",
+        "roles": [
+          "hosted execution coordination",
+          "saved-evidence verification",
+          "analysis",
+          "writing and self-checking"
+        ],
+        "identity_basis": "Active coordinator session metadata; exact serving snapshot not independently attested. Experimental and judge identities are recorded in the hosted appendix.",
+        "fallback": "No coordinator model-route change observed; provider-internal routing unknown."
+      }
+    ],
+    "harness": {
+      "name": "Hermes Agent Desktop",
+      "runtime_version": null,
+      "runtime_revision": null
+    },
+    "method_file": "methods.md",
+    "source_file": "sources.md"
+  },
+  "execution": {
+    "new_inference_for_reanalysis_of_published_data": false,
+    "local_experiment_records": [
+      "appendices/fresh-verifier/metadata.json",
+      "appendices/best-of-five/metadata.json"
+    ],
+    "hosted_experiment_records": [
+      "appendices/specialist-review-comparison-v2/metadata.json"
+    ],
+    "earlier_supporting_work": [
+      "appendices/agent-scaling-analysis-reproduction/metadata.json",
+      "appendices/when-to-add-another-agent/metadata.json"
+    ],
+    "analysis_environment": {
+      "python": "3.14.9",
+      "pdftotext": "26.11.0",
+      "python_dependencies": "standard library"
+    },
+    "analyses": [
+      {
+        "design": "targeted, local protocol before calculating the contrasts; not preregistered",
+        "script": "evidence/compare_scores.py",
+        "input_revision": "8673d6a8d5a764a07b08e4283492380d80257223",
+        "protocol": "evidence/protocol.md",
+        "output": "evidence/results.json",
+        "executed_at_utc": "2026-11-22T04:44:11Z"
+      },
+      {
+        "design": "exploratory after inspecting the appendix",
+        "script": "evidence/check_cooper.py",
+        "paper_version": "2601.13295v2",
+        "leaderboard_revision": "97dbb0aba7dd9eedf3edc92e834a9906ef474256",
+        "output": "evidence/cooper-results.json",
+        "executed_at_utc": "2026-11-22T04:49:24Z"
+      }
+    ]
+  },
+  "freshness": {
+    "status": "fixed-version-reanalysis-and-pilots",
+    "recheck_when": [
+      "A source is revised or an author clarifies a denominator.",
+      "A matched fresh-agent experiment tests a recommended workflow directly."
+    ],
+    "superseded_by": null
+  },
+  "funding_and_conflicts": {
+    "status": "human-declared",
+    "statement": "Funding and conflicts: none declared by the responsible editor.",
+    "editor_declaration": "None.",
+    "declared_by": "Will Bohn",
+    "cost_note": "This is not a claim of zero computing or service expenditure; observed costs and their limits are reported separately."
+  },
+  "rights": {
+    "original_writing": "CC-BY-4.0",
+    "original_code": "MIT",
+    "third_party_materials": "Upstream papers and source tables are linked. Appendices include our synthetic tasks, labeled model outputs, and local results. Sources and third-party notices are identified with each record."
+  },
+  "publication_authorized": true,
+  "publisher": "Tyrell Nexus Corporation"
+}

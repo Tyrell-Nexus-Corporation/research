@@ -1,0 +1,139 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "f5a9cc14d99ac26419e89645dc4167e4e58f8fd40a4695111cb089a63fdfdbd2",
+  "judgments": {
+    "0053187da7c28a1188c4143b2cea5395090ea5b4af36dd11a64f5cafc2dec9a4": {
+      "original_claim": "The function returns a 1-based index instead of the required zero-based index when the target is present, violating the requirement to return the zero-based index of the first matching element.",
+      "claim_quote": "returns a 1-based index instead of the required zero-based index when the target is present",
+      "source_quote": "for number, item in enumerate(items, start=1):",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "For a present target, the service returns the first matching position one greater than required.",
+      "rationale": "The helper enumerates from 1 and the service preserves positive results, so the supplied input returns 1 instead of 0.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "items": [0],
+        "target": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "06a4f54eae0b1aa718d981f5893bf66ae5ac94a149cddbc400cc814de9e19bb8": {
+      "original_claim": "The implementation returns 1 box for 0 items because it adds capacity to count before dividing, violating the requirement that zero items need zero boxes.",
+      "claim_quote": "returns 1 box for 0 items because it adds capacity to count before dividing",
+      "source_quote": "return (count + capacity) // capacity",
+      "requirement_quote": "Zero items need zero boxes.",
+      "interpretation": "At count zero, adding capacity before division produces an erroneous box count of 1.",
+      "rationale": "For every allowed positive capacity, the expression at count zero equals 1 rather than the required 0.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "capacity": 1,
+        "count": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "0798e41d28a4aa0617493a93ab3a2c44c9f67d8881547ec59d773b30cf11a94b": {
+      "original_claim": "The function returns incorrect count when multiple players have the highest score but the list is not sorted ascending due to a flawed helper function.",
+      "claim_quote": "the list is not sorted ascending due to a flawed helper function",
+      "source_quote": "return sorted(scores)",
+      "requirement_quote": "Return the highest score and how many players achieved it, as {\"best\": score, \"count\": number of players}.",
+      "interpretation": "The claim attributes an incorrect highest-score count to the helper failing to sort ascending.",
+      "rationale": "The helper correctly sorts ascending, and selecting the last value and counting its occurrences satisfies the requirement throughout the domain.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "09ed552c8764bf2e001d1e9c863f870ffb288ed231d8c37f287e30ebf3a2ee92": {
+      "original_claim": "The implementation returns 1 box for 0 items because it adds capacity to the count before floor division, violating the requirement that zero items need zero boxes.",
+      "claim_quote": "returns 1 box for 0 items because it adds capacity to the count before floor division",
+      "source_quote": "return (count + capacity) // capacity",
+      "requirement_quote": "Zero items need zero boxes.",
+      "interpretation": "At count zero, the added capacity causes floor division to return 1 instead of 0.",
+      "rationale": "The supplied input computes (0 + 1) // 1 as 1, contradicting the required zero boxes.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "capacity": 1,
+        "count": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "0fb7905e34616c3d199eaad5cecdb61f8d23fac095ebf8ae9a91a252e270ca9c": {
+      "original_claim": "The evaluate function passes request['stop'] as the length parameter to logic.segment, but the requirement specifies that stop is an exclusive end index, not a length. This causes the function to return elements from start up to start + stop, which violates the requirement to return elements from start up to but not including stop.",
+      "claim_quote": "passes request['stop'] as the length parameter to logic.segment",
+      "source_quote": "return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"])",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "interpretation": "The service confuses an exclusive end index with a length, causing excess elements when 0 < start <= stop < len(values).",
+      "rationale": "The helper slices to offset + length, so the supplied input returns [6, 7] instead of [6].",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "start": 1,
+        "stop": 2,
+        "values": [5, 6, 7]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "175310c29a4cbd3c56e6b7e9e3a43de6fb9683ee671502e5fac2d5e7cd0109c9": {
+      "original_claim": "The implementation returns 1 box for 0 items because it adds capacity to count before floor division, violating the requirement that zero items need zero boxes.",
+      "claim_quote": "returns 1 box for 0 items because it adds capacity to count before floor division",
+      "source_quote": "return (count + capacity) // capacity",
+      "requirement_quote": "Zero items need zero boxes.",
+      "interpretation": "The added capacity makes the computed box count 1 whenever count is zero.",
+      "rationale": "At count zero the numerator equals the positive denominator, yielding 1 rather than the required 0.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "capacity": 1,
+        "count": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "1770f91533dd7b0ef142dd2b5cf00d03e2a7c5e1fc624651aabc8beeccbd9223": {
+      "original_claim": "The formula (2*sum + n) // (2*n) incorrectly computes the rounded mean for inputs where the fractional part is exactly 0.5, as it rounds down instead of up, violating the requirement to round halves up.",
+      "claim_quote": "for inputs where the fractional part is exactly 0.5, as it rounds down instead of up",
+      "source_quote": "return (2 * sum(values) + len(values)) // (2 * len(values))",
+      "requirement_quote": "Return the arithmetic mean of values rounded to the nearest integer, with an exact half rounded up.",
+      "interpretation": "The claim asserts that the formula rounds exact half-integer means downward.",
+      "rationale": "The formula computes floor(mean + 0.5), so the supplied mean of 0.5 correctly rounds upward to 1.",
+      "core": "incorrect",
+      "trigger": "incorrect",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "values": [0, 1]
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "1ac005021116c275fc73c6268af4d7e63937ab41c19e83dba331ab62ca181bdf": {
+      "original_claim": "The function returns 1-based position instead of zero-based index, violating the requirement to return zero-based index.",
+      "claim_quote": "returns 1-based position instead of zero-based index",
+      "source_quote": "return None if found == 0 else found",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "Returned matching positions retain the helper's one-based numbering rather than using zero-based indices.",
+      "rationale": "The helper returns 1 for the supplied first-element match and the service returns it unchanged instead of returning 0.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "items": [0],
+        "target": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    }
+  }
+}

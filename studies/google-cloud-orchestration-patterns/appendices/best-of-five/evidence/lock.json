@@ -1,0 +1,68 @@
+{
+  "utc": "2026-11-22T06:39:40.731+00:00",
+  "visible_sha256": "9c39da036eca847a1bd64abded7bc45cff918650e48cb275053b61ca374f3ee0",
+  "picks": {
+    "earlier": {
+      "one": null,
+      "five": null,
+      "revision": "R3"
+    },
+    "distinct": {
+      "one": null,
+      "five": "I5",
+      "revision": "R2"
+    },
+    "latest": {
+      "one": null,
+      "five": "I3",
+      "revision": "R4"
+    },
+    "max-ties": {
+      "one": "I1",
+      "five": "I1",
+      "revision": "I1"
+    },
+    "band": {
+      "one": "I1",
+      "five": "I1",
+      "revision": "I1"
+    },
+    "unflagged": {
+      "one": "I1",
+      "five": "I2",
+      "revision": "R2"
+    }
+  },
+  "decision_ns": {
+    "earlier": {
+      "one": 4007,
+      "five": 5730,
+      "revision": 6311
+    },
+    "distinct": {
+      "one": 3286,
+      "five": 4379,
+      "revision": 4048
+    },
+    "latest": {
+      "one": 3917,
+      "five": 7003,
+      "revision": 3968
+    },
+    "max-ties": {
+      "one": 4970,
+      "five": 4168,
+      "revision": 2625
+    },
+    "band": {
+      "one": 7484,
+      "five": 4308,
+      "revision": 2915
+    },
+    "unflagged": {
+      "one": 6042,
+      "five": 5431,
+      "revision": 2175
+    }
+  }
+}

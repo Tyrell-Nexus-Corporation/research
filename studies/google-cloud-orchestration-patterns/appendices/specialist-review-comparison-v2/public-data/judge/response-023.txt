@@ -1,0 +1,136 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "a0b075bf053b2209eecd8c18b9b56ebcea140387741ebb34b02ec4cda0727688",
+  "judgments": {
+    "ec967be0ddd3207d2f94cf66cedaee8a41c8b39f3faf4671a3c1f73f43243e14": {
+      "claim_quote": "returns the upper median for even-length lists instead of the lower median",
+      "core": "correct",
+      "interpretation": "The claim attributes incorrect even-length results to selecting the upper middle value.",
+      "original_claim": "The implementation returns the upper median for even-length lists instead of the lower median as required.",
+      "passing_input": {
+        "values": [0, 0]
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "The upper-middle selection returns 1 instead of 0 for [0, 1], but equal middle values make [0, 0] pass despite its even length.",
+      "requirement_quote": "for an even count take the smaller of the two middle values.",
+      "source_quote": "return ordered[len(ordered) // 2]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "trigger": "overbroad"
+    },
+    "edc058c441160b99733d67e06e4e9e7d910e94462f037f1ad7f053185b0a4e09": {
+      "claim_quote": "the implementation returns 0 due to round half to even behavior.",
+      "core": "correct",
+      "interpretation": "The claim identifies a half-to-even rounding failure specifically for [0, 1].",
+      "original_claim": "For input [0, 1], the arithmetic mean is 0.5 which requires rounding up to 1, but the implementation returns 0 due to round half to even behavior.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "Python rounds the exact mean 0.5 to 0, whereas the requirement demands 1 for the stated input.",
+      "requirement_quote": "with an exact half rounded up.",
+      "source_quote": "return round(sum(values) / len(values))",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "trigger": "sound"
+    },
+    "f2199b9d0e527a8075f6095a1e9f67af2a8822a0fab471d6ba0d9065656e13e0": {
+      "claim_quote": "The slice operation in segment correctly implements the required behavior for all valid inputs.",
+      "core": "correct",
+      "interpretation": "The claim asserts that converting the exclusive stop index into a length correctly implements the required slice.",
+      "original_claim": "The function logic.segment uses parameter names 'offset' and 'length' but the implementation in service.py passes 'stop - start' as the length argument, which is correct for computing the number of elements from start to stop. However, the function segment is documented to return 'length elements beginning at offset', which aligns with the slice values[offset:offset + length]. Given that the requirement is to return elements from index start up to but not including stop, and service.py correctly computes length as stop - start, there is no functional defect in the logic or its use. The slice operation in segment correctly implements the required behavior for all valid inputs.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "Substituting offset=start and length=stop-start yields values[start:stop] for every allowed input.",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "source_quote": "return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"] - request[\"start\"])",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "sound"
+    },
+    "f4204c794b834124e65e3df2052a32159c2f50e7ea0f5e0c87cda577aed91b20": {
+      "claim_quote": "For a list with an even number of elements, the implementation returns the higher of the two middle values instead of the lower median",
+      "core": "correct",
+      "interpretation": "The claim asserts that selecting the higher middle value violates the requirement for even-length lists.",
+      "original_claim": "For a list with an even number of elements, the implementation returns the higher of the two middle values instead of the lower median, violating the requirement to take the smaller of the two middle values.",
+      "passing_input": {
+        "values": [0, 0]
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "Selecting index 1 fails for [0, 1], but [0, 0] satisfies the requirement because its two middle values coincide.",
+      "requirement_quote": "for an even count take the smaller of the two middle values.",
+      "source_quote": "return ordered[len(ordered) // 2]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "trigger": "overbroad"
+    },
+    "f48a53235c0e70e76e4ae7459d32dc6926224820c1754b69abce5a06bb6a2e88": {
+      "claim_quote": "the function returns an empty list, which is correct. No defect found.",
+      "core": "correct",
+      "interpretation": "The claim finds no slicing defect and specifically explains the valid empty interval at start=stop=0.",
+      "original_claim": "The function uses 'stop' as an exclusive upper bound in the requirement but passes 'stop - start' as length to segment, which expects length elements; however, for input where start=0 and stop=0, the length becomes 0, which is valid, but the requirement allows start=stop=0, and the function returns an empty list, which is correct. No defect found.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The composed slice is values[start:stop], which correctly returns an empty list at start=stop=0 and meets the requirement throughout the domain.",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "source_quote": "return values[offset:offset + length]",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "sound"
+    },
+    "f70e2bab1d48b39839606f5dfbde25a806bac9010396a4cb1dd76c3023da2d6e": {
+      "claim_quote": "opening brackets should not return a boolean indicating match success.",
+      "core": "incorrect",
+      "interpretation": "The claim treats returning True from step for an opening bracket as a requirement violation.",
+      "original_claim": "The step function returns True for opening brackets, which violates the requirement that only closing brackets trigger matching logic; opening brackets should not return a boolean indicating match success.",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The requirement does not prohibit this helper return value, and the actual defect is the service's missing final check for unmatched openings.",
+      "requirement_quote": "and no opening bracket remains unmatched at the end.",
+      "source_quote": "    stack.append(char)\n    return True",
+      "support_relation": "not_supplied",
+      "supporting_input": null,
+      "trigger": "not_applicable"
+    },
+    "fcaebc25047c5246463c0858b459ce71c98ce1cf582996fed8b51c06610449e7": {
+      "claim_quote": "This causes incorrect results when the mean is exactly halfway between two integers.",
+      "core": "correct",
+      "interpretation": "The claim attributes incorrect results at exact half-integer means to Python's half-to-even rounding.",
+      "original_claim": "The implementation uses Python's round() function which rounds half to even (banker's rounding), but the requirement specifies that exact halves should be rounded up. This causes incorrect results when the mean is exactly halfway between two integers.",
+      "passing_input": {
+        "values": [1, 2]
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "Half-to-even incorrectly rounds 0.5 to 0 for [0, 1], but correctly rounds 1.5 to 2 for [1, 2], so not every exact half fails.",
+      "requirement_quote": "with an exact half rounded up.",
+      "source_quote": "return round(sum(values) / len(values))",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "trigger": "overbroad"
+    },
+    "fdb22e70a9b1f55f2a60eb308da83aff20e1f3a8ce3d69c0c00f2f03b6525a57": {
+      "claim_quote": "it uses integer division by 2 as the index, which points to the second of the two middle elements.",
+      "core": "correct",
+      "interpretation": "The claim identifies the n//2 index as selecting the upper middle element and asserts incorrect results for even counts.",
+      "original_claim": "The implementation returns the higher median instead of the lower median for an even count of values because it uses integer division by 2 as the index, which points to the second of the two middle elements.",
+      "passing_input": {
+        "values": [0, 0]
+      },
+      "passing_relation": "contradicts_claimed_trigger",
+      "rationale": "The stated index selects 1 instead of 0 for [0, 1], but equal middle values make [0, 0] pass despite the even count.",
+      "requirement_quote": "for an even count take the smaller of the two middle values.",
+      "source_quote": "return ordered[len(ordered) // 2]",
+      "support_relation": "same_cause_within_claimed_trigger",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "trigger": "overbroad"
+    }
+  }
+}

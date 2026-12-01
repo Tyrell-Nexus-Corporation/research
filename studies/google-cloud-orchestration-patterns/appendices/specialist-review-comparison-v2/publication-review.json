@@ -1,0 +1,24 @@
+{
+  "kind": "automated_release_review",
+  "model": "claude-opus-5-5[1m]",
+  "provider": "claude-subscription-directsdk-experimental",
+  "identity_basis": "Hermes session and per-model usage ledger record this route for all 33 calls; serving weights are not attested.",
+  "scope": "Hosted-section claim consistency, public evidence projection, and release privacy; not a full review of sections 1\u20134, external source literature, private captures, billing, or human approval.",
+  "context_limitations": "A separate agent performed the review, but startup planning context was injected; it was not a blind or strictly context-isolated review.",
+  "original_disposition": "one_material_privacy_finding",
+  "original_report_sha256": "079f3995d1f5b7aa9dc2e2c8d22d97d812bbc44442ee1438965c629e0cc86a2f",
+  "corrections": "Public reference paths were made configurable; wording now distinguishes demonstrations from recognition, carried metadata from recomputed outcomes, and pseudonymization from anonymity. CI documentation and stale public references were corrected.",
+  "resolution": "Findings addressed in public derivatives and verified by the implementer; not independently re-reviewed or human-approved.",
+  "independent_rereview": false,
+  "human_review": false,
+  "formal_peer_review": false,
+  "original_message_sha256": "af2ad7e39e31d17229496ab754b887d9072114bba19bd967d524a8beb554b49b",
+  "resolution_checked_utc": "2026-12-01T02:23:26.230923+00:00",
+  "resolution_checks": [
+    "All 188 prospective publication files screened for private-data patterns; one exact static diagnostic-string false positive documented.",
+    "Gitleaks: no leaks.",
+    "Reference-path guards, strict Pyright, document/local-link checks, hosted replay and all seven figure recipes passed.",
+    "Pinned Semgrep CE: five Python rules across 44 files, zero findings; metrics/tracing disabled and local scan network-isolated.",
+    "Original 3,527 repository files, Git index, and persistent configuration unchanged."
+  ]
+}

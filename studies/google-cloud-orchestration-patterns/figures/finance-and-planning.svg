@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="311" viewBox="0 0 480 311" role="img" aria-labelledby="title desc" font-family="Arial, DejaVu Sans, sans-serif" fill="#172f36">
+  <title id="title">The same team design on two benchmarks</title>
+  <desc id="desc">Left of zero is a loss on PlanCraft; right of zero is a gain on finance. Both halves use the same percentage scale. Each value compares the team and solo means.</desc>
+  <rect x="0" y="0" width="480" height="311" rx="0" fill="#ffffff" stroke="none" stroke-width="1" />
+  <text x="16" y="32" font-size="25" font-weight="bold" text-anchor="start" fill="#172f36">Finance gains, planning losses</text>
+  <text x="16" y="61" font-size="18" font-weight="normal" text-anchor="start" fill="#41585f">Relative change from the single-agent mean</text>
+  <text x="16" y="96" font-size="18" font-weight="bold" text-anchor="start" fill="#172f36">Team design</text>
+  <text x="229" y="96" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">PlanCraft</text>
+  <text x="385" y="96" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">Finance</text>
+  <line x1="16" y1="106" x2="464" y2="106" stroke="#b9c9c6" stroke-width="1" />
+  <line x1="307" y1="113" x2="307" y2="279" stroke="#172f36" stroke-width="1.5" />
+  <text x="16" y="138" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">Centralized</text>
+  <text x="229" y="130" font-size="18" font-weight="bold" text-anchor="middle" fill="#924115">−50.4%</text>
+  <rect x="232.43099999999998" y="136" width="74.569" height="8" rx="0" fill="#924115" stroke="none" stroke-width="1" />
+  <text x="385" y="130" font-size="18" font-weight="bold" text-anchor="middle" fill="#00685c">+80.9%</text>
+  <rect x="307" y="136" width="119.72" height="8" rx="0" fill="#00685c" stroke="none" stroke-width="1" />
+  <text x="16" y="180" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">Decentralized</text>
+  <text x="229" y="172" font-size="18" font-weight="bold" text-anchor="middle" fill="#924115">−41.4%</text>
+  <rect x="245.72899999999998" y="178" width="61.271" height="8" rx="0" fill="#924115" stroke="none" stroke-width="1" />
+  <text x="385" y="172" font-size="18" font-weight="bold" text-anchor="middle" fill="#00685c">+74.5%</text>
+  <rect x="307" y="178" width="110.293" height="8" rx="0" fill="#00685c" stroke="none" stroke-width="1" />
+  <text x="16" y="222" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">Hybrid</text>
+  <text x="229" y="214" font-size="18" font-weight="bold" text-anchor="middle" fill="#924115">−39.0%</text>
+  <rect x="249.221" y="220" width="57.779" height="8" rx="0" fill="#924115" stroke="none" stroke-width="1" />
+  <text x="385" y="214" font-size="18" font-weight="bold" text-anchor="middle" fill="#00685c">+73.2%</text>
+  <rect x="307" y="220" width="108.408" height="8" rx="0" fill="#00685c" stroke="none" stroke-width="1" />
+  <text x="16" y="264" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">Independent</text>
+  <text x="229" y="256" font-size="18" font-weight="bold" text-anchor="middle" fill="#924115">−70.0%</text>
+  <rect x="203.38299999999998" y="262" width="103.617" height="8" rx="0" fill="#924115" stroke="none" stroke-width="1" />
+  <text x="385" y="256" font-size="18" font-weight="bold" text-anchor="middle" fill="#00685c">+56.7%</text>
+  <rect x="307" y="262" width="83.898" height="8" rx="0" fill="#00685c" stroke="none" stroke-width="1" />
+  <line x1="159.0" y1="279" x2="455.0" y2="279" stroke="#41585f" stroke-width="1" />
+  <line x1="159.0" y1="279" x2="159.0" y2="284" stroke="#41585f" stroke-width="1" />
+  <text x="159.0" y="302" font-size="17" font-weight="normal" text-anchor="middle" fill="#41585f">−100%</text>
+  <line x1="307" y1="279" x2="307" y2="284" stroke="#41585f" stroke-width="1" />
+  <text x="307" y="302" font-size="17" font-weight="normal" text-anchor="middle" fill="#41585f">0</text>
+  <line x1="455.0" y1="279" x2="455.0" y2="284" stroke="#41585f" stroke-width="1" />
+  <text x="455.0" y="302" font-size="17" font-weight="normal" text-anchor="end" fill="#41585f">+100%</text>
+</svg>

@@ -1,0 +1,1870 @@
+{
+  "cross_model": "model_dependent_or_not_established",
+  "human_review": false,
+  "independent_preregistration": false,
+  "judge": {
+    "planned_batches": 25,
+    "captured_batches": 25,
+    "native_usage": [
+      {
+        "input_tokens": 21831,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2362,
+        "output_tokens_details": {
+          "reasoning_tokens": 143
+        },
+        "total_tokens": 24193
+      },
+      {
+        "input_tokens": 22103,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2356,
+        "output_tokens_details": {
+          "reasoning_tokens": 259
+        },
+        "total_tokens": 24459
+      },
+      {
+        "input_tokens": 25247,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2705,
+        "output_tokens_details": {
+          "reasoning_tokens": 218
+        },
+        "total_tokens": 27952
+      },
+      {
+        "input_tokens": 24043,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2356,
+        "output_tokens_details": {
+          "reasoning_tokens": 60
+        },
+        "total_tokens": 26399
+      },
+      {
+        "input_tokens": 29981,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2401,
+        "output_tokens_details": {
+          "reasoning_tokens": 97
+        },
+        "total_tokens": 32382
+      },
+      {
+        "input_tokens": 24997,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2428,
+        "output_tokens_details": {
+          "reasoning_tokens": 129
+        },
+        "total_tokens": 27425
+      },
+      {
+        "input_tokens": 22899,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2353,
+        "output_tokens_details": {
+          "reasoning_tokens": 72
+        },
+        "total_tokens": 25252
+      },
+      {
+        "input_tokens": 23928,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2572,
+        "output_tokens_details": {
+          "reasoning_tokens": 371
+        },
+        "total_tokens": 26500
+      },
+      {
+        "input_tokens": 24042,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2345,
+        "output_tokens_details": {
+          "reasoning_tokens": 88
+        },
+        "total_tokens": 26387
+      },
+      {
+        "input_tokens": 26155,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2452,
+        "output_tokens_details": {
+          "reasoning_tokens": 225
+        },
+        "total_tokens": 28607
+      },
+      {
+        "input_tokens": 21327,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2816,
+        "output_tokens_details": {
+          "reasoning_tokens": 166
+        },
+        "total_tokens": 24143
+      },
+      {
+        "input_tokens": 22763,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2348,
+        "output_tokens_details": {
+          "reasoning_tokens": 154
+        },
+        "total_tokens": 25111
+      },
+      {
+        "input_tokens": 21797,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2415,
+        "output_tokens_details": {
+          "reasoning_tokens": 110
+        },
+        "total_tokens": 24212
+      },
+      {
+        "input_tokens": 20932,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2146,
+        "output_tokens_details": {
+          "reasoning_tokens": 57
+        },
+        "total_tokens": 23078
+      },
+      {
+        "input_tokens": 25535,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2503,
+        "output_tokens_details": {
+          "reasoning_tokens": 72
+        },
+        "total_tokens": 28038
+      },
+      {
+        "input_tokens": 25854,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2510,
+        "output_tokens_details": {
+          "reasoning_tokens": 171
+        },
+        "total_tokens": 28364
+      },
+      {
+        "input_tokens": 23765,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2884,
+        "output_tokens_details": {
+          "reasoning_tokens": 153
+        },
+        "total_tokens": 26649
+      },
+      {
+        "input_tokens": 25781,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2272,
+        "output_tokens_details": {
+          "reasoning_tokens": 148
+        },
+        "total_tokens": 28053
+      },
+      {
+        "input_tokens": 23183,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2225,
+        "output_tokens_details": {
+          "reasoning_tokens": 64
+        },
+        "total_tokens": 25408
+      },
+      {
+        "input_tokens": 22933,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2528,
+        "output_tokens_details": {
+          "reasoning_tokens": 124
+        },
+        "total_tokens": 25461
+      },
+      {
+        "input_tokens": 21425,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2550,
+        "output_tokens_details": {
+          "reasoning_tokens": 168
+        },
+        "total_tokens": 23975
+      },
+      {
+        "input_tokens": 23833,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2256,
+        "output_tokens_details": {
+          "reasoning_tokens": 157
+        },
+        "total_tokens": 26089
+      },
+      {
+        "input_tokens": 26179,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1998,
+        "output_tokens_details": {
+          "reasoning_tokens": 52
+        },
+        "total_tokens": 28177
+      },
+      {
+        "input_tokens": 22366,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2453,
+        "output_tokens_details": {
+          "reasoning_tokens": 67
+        },
+        "total_tokens": 24819
+      },
+      {
+        "input_tokens": 2671,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 369,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3040
+      }
+    ]
+  },
+  "judgment_counts": {
+    "full": 102,
+    "invalid": 50,
+    "invalid_judgment": 0,
+    "missing_judgment": 0,
+    "partial": 31,
+    "unresolved": 9
+  },
+  "models": [
+    {
+      "C": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 10,
+          "conservative_95_interval": [
+            -0.4257438404494499,
+            0.4257438404494499
+          ],
+          "generalist_cases": 11,
+          "generalist_only": 1,
+          "neither": 0,
+          "net_cases": 0,
+          "net_proportion": 0.0,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 11,
+          "specialist_only": 1
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 10,
+          "conservative_95_interval": [
+            -0.2914803990397616,
+            0.5250810947605413
+          ],
+          "generalist_cases": 10,
+          "generalist_only": 0,
+          "neither": 0,
+          "net_cases": 2,
+          "net_proportion": 0.16666666666666666,
+          "sign_test_two_sided_p": 0.5,
+          "specialist_cases": 12,
+          "specialist_only": 2
+        },
+        "determined_only_descriptive": {
+          "both": 10,
+          "descriptive_net_proportion_of_observed": 0.09090909090909091,
+          "generalist_cases": 10,
+          "generalist_only": 0,
+          "inference": "none",
+          "neither": 0,
+          "net_cases": 1,
+          "observed_pairs": 11,
+          "specialist_cases": 11,
+          "specialist_only": 1
+        },
+        "determined_pairs": 11,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            null
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "unknown_pairs": 1
+      },
+      "C_plus_partial": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 11,
+          "conservative_95_interval": [
+            -0.42679152309692947,
+            0.3048728968252311
+          ],
+          "generalist_cases": 12,
+          "generalist_only": 1,
+          "neither": 0,
+          "net_cases": -1,
+          "net_proportion": -0.08333333333333333,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 11,
+          "specialist_only": 0
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 11,
+          "conservative_95_interval": [
+            -0.3048728968252311,
+            0.42679152309692947
+          ],
+          "generalist_cases": 11,
+          "generalist_only": 0,
+          "neither": 0,
+          "net_cases": 1,
+          "net_proportion": 0.08333333333333333,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 12,
+          "specialist_only": 1
+        },
+        "determined_only_descriptive": {
+          "both": 11,
+          "descriptive_net_proportion_of_observed": 0.0,
+          "generalist_cases": 11,
+          "generalist_only": 0,
+          "inference": "none",
+          "neither": 0,
+          "net_cases": 0,
+          "observed_pairs": 11,
+          "specialist_cases": 11,
+          "specialist_only": 0
+        },
+        "determined_pairs": 11,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            null
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "unknown_pairs": 1
+      },
+      "C_strict_completeness": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 2,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 9,
+          "conservative_95_interval": [
+            -0.5240334121130618,
+            0.4123513426639804
+          ],
+          "generalist_cases": 11,
+          "generalist_only": 2,
+          "neither": 0,
+          "net_cases": -1,
+          "net_proportion": -0.08333333333333333,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 10,
+          "specialist_only": 1
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 2,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 10,
+          "conservative_95_interval": [
+            -0.2914803990397616,
+            0.5250810947605413
+          ],
+          "generalist_cases": 10,
+          "generalist_only": 0,
+          "neither": 0,
+          "net_cases": 2,
+          "net_proportion": 0.16666666666666666,
+          "sign_test_two_sided_p": 0.5,
+          "specialist_cases": 12,
+          "specialist_only": 2
+        },
+        "determined_only_descriptive": {
+          "both": 9,
+          "descriptive_net_proportion_of_observed": 0.1,
+          "generalist_cases": 9,
+          "generalist_only": 0,
+          "inference": "none",
+          "neither": 0,
+          "net_cases": 1,
+          "observed_pairs": 10,
+          "specialist_cases": 10,
+          "specialist_only": 1
+        },
+        "determined_pairs": 10,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            null
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            1
+          ]
+        ],
+        "unknown_pairs": 2
+      },
+      "D": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 10,
+          "conservative_95_interval": [
+            -0.4257438404494499,
+            0.4257438404494499
+          ],
+          "generalist_cases": 11,
+          "generalist_only": 1,
+          "neither": 0,
+          "net_cases": 0,
+          "net_proportion": 0.0,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 11,
+          "specialist_only": 1
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 10,
+          "conservative_95_interval": [
+            -0.2914803990397616,
+            0.5250810947605413
+          ],
+          "generalist_cases": 10,
+          "generalist_only": 0,
+          "neither": 0,
+          "net_cases": 2,
+          "net_proportion": 0.16666666666666666,
+          "sign_test_two_sided_p": 0.5,
+          "specialist_cases": 12,
+          "specialist_only": 2
+        },
+        "determined_only_descriptive": {
+          "both": 10,
+          "descriptive_net_proportion_of_observed": 0.09090909090909091,
+          "generalist_cases": 10,
+          "generalist_only": 0,
+          "inference": "none",
+          "neither": 0,
+          "net_cases": 1,
+          "observed_pairs": 11,
+          "specialist_cases": 11,
+          "specialist_only": 1
+        },
+        "determined_pairs": 11,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            null
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "unknown_pairs": 1
+      },
+      "D_plus_partial": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 11,
+          "conservative_95_interval": [
+            -0.42679152309692947,
+            0.3048728968252311
+          ],
+          "generalist_cases": 12,
+          "generalist_only": 1,
+          "neither": 0,
+          "net_cases": -1,
+          "net_proportion": -0.08333333333333333,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 11,
+          "specialist_only": 0
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 11,
+          "conservative_95_interval": [
+            -0.3048728968252311,
+            0.42679152309692947
+          ],
+          "generalist_cases": 11,
+          "generalist_only": 0,
+          "neither": 0,
+          "net_cases": 1,
+          "net_proportion": 0.08333333333333333,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 12,
+          "specialist_only": 1
+        },
+        "determined_only_descriptive": {
+          "both": 11,
+          "descriptive_net_proportion_of_observed": 0.0,
+          "generalist_cases": 11,
+          "generalist_only": 0,
+          "inference": "none",
+          "neither": 0,
+          "net_cases": 0,
+          "observed_pairs": 11,
+          "specialist_cases": 11,
+          "specialist_only": 0
+        },
+        "determined_pairs": 11,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            null
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "unknown_pairs": 1
+      },
+      "D_strict_completeness": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 2,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 9,
+          "conservative_95_interval": [
+            -0.5240334121130618,
+            0.4123513426639804
+          ],
+          "generalist_cases": 11,
+          "generalist_only": 2,
+          "neither": 0,
+          "net_cases": -1,
+          "net_proportion": -0.08333333333333333,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 10,
+          "specialist_only": 1
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 2,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 10,
+          "conservative_95_interval": [
+            -0.2914803990397616,
+            0.5250810947605413
+          ],
+          "generalist_cases": 10,
+          "generalist_only": 0,
+          "neither": 0,
+          "net_cases": 2,
+          "net_proportion": 0.16666666666666666,
+          "sign_test_two_sided_p": 0.5,
+          "specialist_cases": 12,
+          "specialist_only": 2
+        },
+        "determined_only_descriptive": {
+          "both": 9,
+          "descriptive_net_proportion_of_observed": 0.1,
+          "generalist_cases": 9,
+          "generalist_only": 0,
+          "inference": "none",
+          "neither": 0,
+          "net_cases": 1,
+          "observed_pairs": 10,
+          "specialist_cases": 10,
+          "specialist_only": 1
+        },
+        "determined_pairs": 10,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            null
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            1
+          ]
+        ],
+        "unknown_pairs": 2
+      },
+      "interpretation": "inconclusive_incomplete",
+      "model": "gemma",
+      "panel_decisions": {
+        "generalist_faulty": {
+          "blocked": 11,
+          "unknown": 1
+        },
+        "generalist_faulty_blocked_without_full_concern": 1,
+        "generalist_repaired": {
+          "blocked": 4,
+          "cleared": 2,
+          "undecided": 5,
+          "unknown": 1
+        },
+        "specialist_faulty": {
+          "blocked": 11,
+          "unknown": 1
+        },
+        "specialist_faulty_blocked_without_full_concern": 0,
+        "specialist_repaired": {
+          "blocked": 3,
+          "cleared": 3,
+          "undecided": 4,
+          "unknown": 2
+        }
+      },
+      "repaired_false_blocks": {
+        "generalist": 4,
+        "specialist": 3,
+        "unknown_generalist": 1,
+        "unknown_specialist": 2
+      }
+    },
+    {
+      "C": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 7,
+          "conservative_95_interval": [
+            -0.42679152309692947,
+            0.3048728968252311
+          ],
+          "generalist_cases": 8,
+          "generalist_only": 1,
+          "neither": 4,
+          "net_cases": -1,
+          "net_proportion": -0.08333333333333333,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 7,
+          "specialist_only": 0
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 8,
+          "conservative_95_interval": [
+            -0.3059205794727107,
+            0.3059205794727107
+          ],
+          "generalist_cases": 8,
+          "generalist_only": 0,
+          "neither": 4,
+          "net_cases": 0,
+          "net_proportion": 0.0,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 8,
+          "specialist_only": 0
+        },
+        "determined_only_descriptive": {
+          "both": 7,
+          "descriptive_net_proportion_of_observed": 0.0,
+          "generalist_cases": 7,
+          "generalist_only": 0,
+          "inference": "none",
+          "neither": 4,
+          "net_cases": 0,
+          "observed_pairs": 11,
+          "specialist_cases": 7,
+          "specialist_only": 0
+        },
+        "determined_pairs": 11,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "unknown_pairs": 1
+      },
+      "C_plus_partial": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 9,
+          "conservative_95_interval": [
+            -0.42679152309692947,
+            0.3048728968252311
+          ],
+          "generalist_cases": 10,
+          "generalist_only": 1,
+          "neither": 2,
+          "net_cases": -1,
+          "net_proportion": -0.08333333333333333,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 9,
+          "specialist_only": 0
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 10,
+          "conservative_95_interval": [
+            -0.3059205794727107,
+            0.3059205794727107
+          ],
+          "generalist_cases": 10,
+          "generalist_only": 0,
+          "neither": 2,
+          "net_cases": 0,
+          "net_proportion": 0.0,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 10,
+          "specialist_only": 0
+        },
+        "determined_only_descriptive": {
+          "both": 9,
+          "descriptive_net_proportion_of_observed": 0.0,
+          "generalist_cases": 9,
+          "generalist_only": 0,
+          "inference": "none",
+          "neither": 2,
+          "net_cases": 0,
+          "observed_pairs": 11,
+          "specialist_cases": 9,
+          "specialist_only": 0
+        },
+        "determined_pairs": 11,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "unknown_pairs": 1
+      },
+      "C_strict_completeness": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 2,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 7,
+          "conservative_95_interval": [
+            -0.42679152309692947,
+            0.3048728968252311
+          ],
+          "generalist_cases": 8,
+          "generalist_only": 1,
+          "neither": 4,
+          "net_cases": -1,
+          "net_proportion": -0.08333333333333333,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 7,
+          "specialist_only": 0
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 2,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 6,
+          "conservative_95_interval": [
+            -0.2914803990397616,
+            0.5250810947605413
+          ],
+          "generalist_cases": 6,
+          "generalist_only": 0,
+          "neither": 4,
+          "net_cases": 2,
+          "net_proportion": 0.16666666666666666,
+          "sign_test_two_sided_p": 0.5,
+          "specialist_cases": 8,
+          "specialist_only": 2
+        },
+        "determined_only_descriptive": {
+          "both": 6,
+          "descriptive_net_proportion_of_observed": 0.0,
+          "generalist_cases": 6,
+          "generalist_only": 0,
+          "inference": "none",
+          "neither": 4,
+          "net_cases": 0,
+          "observed_pairs": 10,
+          "specialist_cases": 6,
+          "specialist_only": 0
+        },
+        "determined_pairs": 10,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            null
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            null
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "unknown_pairs": 2
+      },
+      "D": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 5,
+          "conservative_95_interval": [
+            -0.4257438404494499,
+            0.4257438404494499
+          ],
+          "generalist_cases": 6,
+          "generalist_only": 1,
+          "neither": 5,
+          "net_cases": 0,
+          "net_proportion": 0.0,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 6,
+          "specialist_only": 1
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 5,
+          "conservative_95_interval": [
+            -0.2914803990397616,
+            0.5250810947605413
+          ],
+          "generalist_cases": 5,
+          "generalist_only": 0,
+          "neither": 5,
+          "net_cases": 2,
+          "net_proportion": 0.16666666666666666,
+          "sign_test_two_sided_p": 0.5,
+          "specialist_cases": 7,
+          "specialist_only": 2
+        },
+        "determined_only_descriptive": {
+          "both": 5,
+          "descriptive_net_proportion_of_observed": 0.09090909090909091,
+          "generalist_cases": 5,
+          "generalist_only": 0,
+          "inference": "none",
+          "neither": 5,
+          "net_cases": 1,
+          "observed_pairs": 11,
+          "specialist_cases": 6,
+          "specialist_only": 1
+        },
+        "determined_pairs": 11,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            null
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "unknown_pairs": 1
+      },
+      "D_plus_partial": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 7,
+          "conservative_95_interval": [
+            -0.5240334121130618,
+            0.4123513426639804
+          ],
+          "generalist_cases": 9,
+          "generalist_only": 2,
+          "neither": 2,
+          "net_cases": -1,
+          "net_proportion": -0.08333333333333333,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 8,
+          "specialist_only": 1
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 1,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 7,
+          "conservative_95_interval": [
+            -0.4123513426639804,
+            0.5240334121130618
+          ],
+          "generalist_cases": 8,
+          "generalist_only": 1,
+          "neither": 2,
+          "net_cases": 1,
+          "net_proportion": 0.08333333333333333,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 9,
+          "specialist_only": 2
+        },
+        "determined_only_descriptive": {
+          "both": 7,
+          "descriptive_net_proportion_of_observed": 0.0,
+          "generalist_cases": 8,
+          "generalist_only": 1,
+          "inference": "none",
+          "neither": 2,
+          "net_cases": 0,
+          "observed_pairs": 11,
+          "specialist_cases": 8,
+          "specialist_only": 1
+        },
+        "determined_pairs": 11,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            null
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "unknown_pairs": 1
+      },
+      "D_strict_completeness": {
+        "bound_favoring_generalists": {
+          "assigned_unknown_pairs": 2,
+          "assignment": "every_unknown_pair_favors_generalists",
+          "both": 5,
+          "conservative_95_interval": [
+            -0.4257438404494499,
+            0.4257438404494499
+          ],
+          "generalist_cases": 6,
+          "generalist_only": 1,
+          "neither": 5,
+          "net_cases": 0,
+          "net_proportion": 0.0,
+          "sign_test_two_sided_p": 1.0,
+          "specialist_cases": 6,
+          "specialist_only": 1
+        },
+        "bound_favoring_specialists": {
+          "assigned_unknown_pairs": 2,
+          "assignment": "every_unknown_pair_favors_specialists",
+          "both": 4,
+          "conservative_95_interval": [
+            -0.26360834469519245,
+            0.6106979409713102
+          ],
+          "generalist_cases": 4,
+          "generalist_only": 0,
+          "neither": 5,
+          "net_cases": 3,
+          "net_proportion": 0.25,
+          "sign_test_two_sided_p": 0.25,
+          "specialist_cases": 7,
+          "specialist_only": 3
+        },
+        "determined_only_descriptive": {
+          "both": 4,
+          "descriptive_net_proportion_of_observed": 0.1,
+          "generalist_cases": 4,
+          "generalist_only": 0,
+          "inference": "none",
+          "neither": 5,
+          "net_cases": 1,
+          "observed_pairs": 10,
+          "specialist_cases": 5,
+          "specialist_only": 1
+        },
+        "determined_pairs": 10,
+        "pairs": 12,
+        "primary": null,
+        "rows": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            null
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            null,
+            null
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "unknown_pairs": 2
+      },
+      "interpretation": "inconclusive_incomplete",
+      "model": "nemotron",
+      "panel_decisions": {
+        "generalist_faulty": {
+          "blocked": 12
+        },
+        "generalist_faulty_blocked_without_full_concern": 4,
+        "generalist_repaired": {
+          "blocked": 11,
+          "unknown": 1
+        },
+        "specialist_faulty": {
+          "blocked": 12
+        },
+        "specialist_faulty_blocked_without_full_concern": 4,
+        "specialist_repaired": {
+          "blocked": 11,
+          "unknown": 1
+        }
+      },
+      "repaired_false_blocks": {
+        "generalist": 11,
+        "specialist": 11,
+        "unknown_generalist": 1,
+        "unknown_specialist": 1
+      }
+    }
+  ],
+  "money": {
+    "additional_retained_usd": "5.00",
+    "carried_total_usd": "5.522418935",
+    "cumulative_charged_or_reserved_usd": "9.362418935",
+    "historical_carried_usd": "0.522418935",
+    "new_batch_hold_retained_usd": "3.84",
+    "settlement_authorized": false,
+    "verified_billing_usd": null
+  },
+  "power_claimed": false,
+  "reviewers": {
+    "gemma_generalist": {
+      "claim_judgments": {
+        "full": 40,
+        "invalid": 9,
+        "partial": 9
+      },
+      "completion_tokens_reported": 8905,
+      "distinct_generation_ids": 89,
+      "elapsed_seconds": 815.4683830841095,
+      "inline_reported_cost_usd": "0.0143940",
+      "invalid_report": 20,
+      "missing": 7,
+      "missing_reasons": {
+        "failed_operation": 1,
+        "never_dispatched": 6
+      },
+      "observed": 69,
+      "planned": 96,
+      "positions_missing_cost_report": 0,
+      "positions_missing_token_report": 0,
+      "prompt_tokens_reported": 54160,
+      "raw_blocks": 50,
+      "reasoning_reported_zero": 89,
+      "tier_reported_normal": 89,
+      "verdicts": {
+        "abstain": 0,
+        "block": 50,
+        "clear": 19
+      },
+      "verified_identities": 89,
+      "witness_stages": {
+        "candidate_passes": 9,
+        "demonstrated": 46,
+        "no_witness": 1,
+        "wrong_expected": 2
+      }
+    },
+    "gemma_specialist": {
+      "claim_judgments": {
+        "full": 38,
+        "invalid": 7,
+        "partial": 7
+      },
+      "completion_tokens_reported": 11713,
+      "distinct_generation_ids": 87,
+      "elapsed_seconds": 997.836321012117,
+      "inline_reported_cost_usd": "0.0154288",
+      "invalid_report": 16,
+      "missing": 9,
+      "missing_reasons": {
+        "failed_operation": 2,
+        "never_dispatched": 7
+      },
+      "observed": 71,
+      "planned": 96,
+      "positions_missing_cost_report": 0,
+      "positions_missing_token_report": 0,
+      "prompt_tokens_reported": 53718,
+      "raw_blocks": 46,
+      "reasoning_reported_zero": 87,
+      "tier_reported_normal": 87,
+      "verdicts": {
+        "abstain": 0,
+        "block": 46,
+        "clear": 25
+      },
+      "verified_identities": 87,
+      "witness_stages": {
+        "candidate_passes": 11,
+        "demonstrated": 41
+      }
+    },
+    "nemotron_generalist": {
+      "claim_judgments": {
+        "full": 23,
+        "invalid": 19,
+        "partial": 10,
+        "unresolved": 5
+      },
+      "completion_tokens_reported": 6732,
+      "distinct_generation_ids": 87,
+      "elapsed_seconds": 103.9857145001879,
+      "inline_reported_cost_usd": "0.006559950",
+      "invalid_report": 36,
+      "missing": 9,
+      "missing_reasons": {
+        "failed_operation": 3,
+        "never_dispatched": 6
+      },
+      "observed": 51,
+      "planned": 96,
+      "positions_missing_cost_report": 0,
+      "positions_missing_token_report": 0,
+      "prompt_tokens_reported": 51562,
+      "raw_blocks": 87,
+      "reasoning_reported_zero": 87,
+      "tier_reported_normal": 87,
+      "verdicts": {
+        "abstain": 0,
+        "block": 51,
+        "clear": 0
+      },
+      "verified_identities": 87,
+      "witness_stages": {
+        "candidate_passes": 16,
+        "demonstrated": 23,
+        "no_witness": 6,
+        "out_of_domain": 3,
+        "wrong_expected": 9
+      }
+    },
+    "nemotron_specialist": {
+      "claim_judgments": {
+        "full": 24,
+        "invalid": 16,
+        "partial": 8,
+        "unresolved": 4
+      },
+      "completion_tokens_reported": 6516,
+      "distinct_generation_ids": 87,
+      "elapsed_seconds": 105.08910396019928,
+      "inline_reported_cost_usd": "0.006534675",
+      "invalid_report": 38,
+      "missing": 9,
+      "missing_reasons": {
+        "failed_operation": 2,
+        "never_dispatched": 7
+      },
+      "observed": 49,
+      "planned": 96,
+      "positions_missing_cost_report": 0,
+      "positions_missing_token_report": 0,
+      "prompt_tokens_reported": 52377,
+      "raw_blocks": 87,
+      "reasoning_reported_zero": 87,
+      "tier_reported_normal": 87,
+      "verdicts": {
+        "abstain": 0,
+        "block": 49,
+        "clear": 0
+      },
+      "verified_identities": 87,
+      "witness_stages": {
+        "candidate_passes": 13,
+        "demonstrated": 25,
+        "no_witness": 7,
+        "out_of_domain": 2,
+        "wrong_expected": 5
+      }
+    }
+  },
+  "unit_of_analysis": "change pair within model; n=12 per model; reviewers and twins are nested"
+}

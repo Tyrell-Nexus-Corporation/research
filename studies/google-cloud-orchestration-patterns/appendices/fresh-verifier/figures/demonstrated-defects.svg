@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="264" viewBox="0 0 480 264" role="img" aria-labelledby="title desc" font-family="Arial, DejaVu Sans, sans-serif" fill="#172f36">
+  <title id="title">Who showed a failing input?</title>
+  <desc id="desc">The same defective patches appear in both runs. A filled dot is a rejection with a demonstrated failure. A dash is a rejection without one.</desc>
+  <rect x="0" y="0" width="480" height="264" rx="0" fill="#ffffff" stroke="none" stroke-width="1" />
+  <text x="16" y="32" font-size="25" font-weight="bold" text-anchor="start" fill="#172f36">Who showed a failing input?</text>
+  <text x="260" y="68" font-size="20" font-weight="bold" text-anchor="middle" fill="#172f36">First run</text>
+  <line x1="198" y1="78" x2="322" y2="78" stroke="#b9c9c6" stroke-width="1" />
+  <text x="402" y="68" font-size="20" font-weight="bold" text-anchor="middle" fill="#172f36">Second run</text>
+  <line x1="340" y1="78" x2="464" y2="78" stroke="#b9c9c6" stroke-width="1" />
+  <text x="16" y="102" font-size="18" font-weight="bold" text-anchor="start" fill="#172f36">Defective patch</text>
+  <text x="225" y="102" font-size="18" font-weight="normal" text-anchor="middle" fill="#172f36">Fresh</text>
+  <text x="295" y="102" font-size="18" font-weight="normal" text-anchor="middle" fill="#172f36">Self</text>
+  <text x="367" y="102" font-size="18" font-weight="normal" text-anchor="middle" fill="#172f36">Fresh</text>
+  <text x="437" y="102" font-size="18" font-weight="normal" text-anchor="middle" fill="#172f36">Self</text>
+  <text x="16" y="135" font-size="20" font-weight="normal" text-anchor="start" fill="#172f36">First maximum</text>
+  <line x1="218" y1="129" x2="232" y2="129" stroke="#41585f" stroke-width="2.5" />
+  <circle cx="295" cy="129" r="8" fill="#00685c" stroke="none" stroke-width="2.5" />
+  <line x1="360" y1="129" x2="374" y2="129" stroke="#41585f" stroke-width="2.5" />
+  <circle cx="437" cy="129" r="8" fill="#00685c" stroke="none" stroke-width="2.5" />
+  <text x="16" y="169" font-size="20" font-weight="normal" text-anchor="start" fill="#172f36">Strictly rising run</text>
+  <line x1="218" y1="163" x2="232" y2="163" stroke="#41585f" stroke-width="2.5" />
+  <line x1="288" y1="163" x2="302" y2="163" stroke="#41585f" stroke-width="2.5" />
+  <line x1="360" y1="163" x2="374" y2="163" stroke="#41585f" stroke-width="2.5" />
+  <line x1="430" y1="163" x2="444" y2="163" stroke="#41585f" stroke-width="2.5" />
+  <text x="16" y="203" font-size="20" font-weight="normal" text-anchor="start" fill="#172f36">Drop one maximum</text>
+  <circle cx="225" cy="197" r="8" fill="#00685c" stroke="none" stroke-width="2.5" />
+  <line x1="288" y1="197" x2="302" y2="197" stroke="#41585f" stroke-width="2.5" />
+  <circle cx="367" cy="197" r="8" fill="#00685c" stroke="none" stroke-width="2.5" />
+  <circle cx="437" cy="197" r="8" fill="#00685c" stroke="none" stroke-width="2.5" />
+  <line x1="16" y1="218" x2="464" y2="218" stroke="#b9c9c6" stroke-width="1" />
+  <circle cx="26" cy="241" r="7" fill="#00685c" stroke="none" stroke-width="2.5" />
+  <text x="43" y="247" font-size="18" font-weight="normal" text-anchor="start" fill="#172f36">Failure shown</text>
+  <line x1="209" y1="241" x2="223" y2="241" stroke="#41585f" stroke-width="2.5" />
+  <text x="235" y="247" font-size="18" font-weight="normal" text-anchor="start" fill="#172f36">Rejected without proof</text>
+</svg>

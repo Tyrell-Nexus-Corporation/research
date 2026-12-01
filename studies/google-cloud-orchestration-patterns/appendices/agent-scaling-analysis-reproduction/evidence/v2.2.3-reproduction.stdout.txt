@@ -1,0 +1,99 @@
+New rows (excl gemini-3-flash-preview): 80
+Total rows: 260
+N = 260, Intel centering offset = 57.4615
+Choice sets: 52; test folds per set range 2 to 5; sets held out intact: 0
+
+================================================================================
+6-BENCHMARK MODEL (N=260, EXCLUDING gemini-3-flash-preview)
+================================================================================
+R2_train = 0.4633
+R2_adj   = 0.4280
+R2_CV    = 0.3728 (+/- 0.1702)
+AIC      = -236.33
+
+--- ALL COEFFICIENTS ---
+  Intercept                       beta=  0.4300  CI=[ 0.4118,  0.4482]  p=0.0000 ***
+  intelligence_centered           beta=  0.1255  CI=[ 0.0328,  0.2181]  p=0.0081 **
+  intelligence_sq_centered        beta= -0.0003  CI=[-0.0187,  0.0181]  p=0.9767 
+  log_tools                       beta=  0.1655  CI=[ 0.0949,  0.2362]  p=0.0000 ***
+  log_agents                      beta=  0.0404  CI=[-0.0740,  0.1549]  p=0.4873 
+  log_overhead                    beta=  0.0114  CI=[-0.0327,  0.0555]  p=0.6113 
+  message_density                 beta= -0.0128  CI=[-0.0590,  0.0334]  p=0.5853 
+  redundancy                      beta=  0.0063  CI=[-0.0378,  0.0504]  p=0.7799 
+  efficiency                      beta= -0.0106  CI=[-0.0718,  0.0506]  p=0.7334 
+  log_error_amp                   beta=  0.0135  CI=[-0.0466,  0.0737]  p=0.6578 
+  single_agent_baseline           beta=  0.2498  CI=[ 0.1023,  0.3974]  p=0.0010 ***
+  intel_x_efficiency              beta= -0.0112  CI=[-0.0603,  0.0379]  p=0.6529 
+  error_x_baseline                beta= -0.0797  CI=[-0.1479, -0.0115]  p=0.0222 *
+  overhead_x_tools                beta= -0.0327  CI=[-0.0842,  0.0187]  p=0.2114 
+  redundancy_x_agents             beta=  0.0244  CI=[ 0.0018,  0.0470]  p=0.0341 *
+  msg_density_x_intel             beta= -0.0162  CI=[-0.0589,  0.0265]  p=0.4565 
+  efficiency_x_tools              beta= -0.0955  CI=[-0.1543, -0.0367]  p=0.0016 **
+  baseline_x_agents               beta= -0.2359  CI=[-0.3962, -0.0757]  p=0.0041 **
+  intel_x_tools                   beta= -0.0507  CI=[-0.1133,  0.0118]  p=0.1115 
+  error_x_tools                   beta=  0.0220  CI=[-0.0226,  0.0666]  p=0.3316 
+
+--- HOLM-BONFERRONI (19 hypotheses) ---
+  log_tools                       raw_p=0.0000  holm_p=0.0001  SURVIVES
+  single_agent_baseline           raw_p=0.0010  holm_p=0.0177  SURVIVES
+  efficiency_x_tools              raw_p=0.0016  holm_p=0.0264  SURVIVES
+  baseline_x_agents               raw_p=0.0041  holm_p=0.0651  
+  intelligence_centered           raw_p=0.0081  holm_p=0.1222  
+  error_x_baseline                raw_p=0.0222  holm_p=0.3104  
+  redundancy_x_agents             raw_p=0.0341  holm_p=0.4436  
+  intel_x_tools                   raw_p=0.1115  holm_p=1.0000  
+  overhead_x_tools                raw_p=0.2114  holm_p=1.0000  
+  error_x_tools                   raw_p=0.3316  holm_p=1.0000  
+  msg_density_x_intel             raw_p=0.4565  holm_p=1.0000  
+  log_agents                      raw_p=0.4873  holm_p=1.0000  
+  message_density                 raw_p=0.5853  holm_p=1.0000  
+  log_overhead                    raw_p=0.6113  holm_p=1.0000  
+  intel_x_efficiency              raw_p=0.6529  holm_p=1.0000  
+  log_error_amp                   raw_p=0.6578  holm_p=1.0000  
+  efficiency                      raw_p=0.7334  holm_p=1.0000  
+  redundancy                      raw_p=0.7799  holm_p=1.0000  
+  intelligence_sq_centered        raw_p=0.9767  holm_p=1.0000  
+
+--- CLUSTER-ROBUST (G=6) ---
+  intelligence_centered           naive_p=0.0081  robust_p=0.0639  LOST
+  intelligence_sq_centered        naive_p=0.9767  robust_p=0.9551  
+  log_tools                       naive_p=0.0000  robust_p=0.1848  LOST
+  log_agents                      naive_p=0.4873  robust_p=0.2256  
+  log_overhead                    naive_p=0.6113  robust_p=0.5591  
+  message_density                 naive_p=0.5853  robust_p=0.4221  
+  redundancy                      naive_p=0.7799  robust_p=0.3632  
+  efficiency                      naive_p=0.7334  robust_p=0.6761  
+  log_error_amp                   naive_p=0.6578  robust_p=0.6623  
+  single_agent_baseline           naive_p=0.0010  robust_p=0.0044  SURVIVES
+  intel_x_efficiency              naive_p=0.6529  robust_p=0.6555  
+  error_x_baseline                naive_p=0.0222  robust_p=0.0302  SURVIVES
+  overhead_x_tools                naive_p=0.2114  robust_p=0.5821  
+  redundancy_x_agents             naive_p=0.0341  robust_p=0.2330  LOST
+  msg_density_x_intel             naive_p=0.4565  robust_p=0.2926  
+  efficiency_x_tools              naive_p=0.0016  robust_p=0.2123  LOST
+  baseline_x_agents               naive_p=0.0041  robust_p=0.0737  LOST
+  intel_x_tools                   naive_p=0.1115  robust_p=0.2470  
+  error_x_tools                   naive_p=0.3316  robust_p=0.5879  
+
+--- LODO CV ---
+  browsecomp_plus_sampled_100          R2=-0.1077
+  finance-agent                        R2=-0.5733
+  plancraft-test                       R2=-0.5376
+  workbench                            R2=-10.1430
+  swebench-verified                    R2=-0.6898
+  terminalbench                        R2=-0.4759
+  Mean LODO R2 = -2.0879
+
+================================================================================
+ACI MODEL (N=260)
+================================================================================
+ACI R2_train = 0.4805
+ACI R2_CV    = 0.4130 (+/- 0.1301)
+ACI AIC      = -244.81
+ACI-Intelligence correlation r = 0.4471
+
+--- EXTENDED DATA TABLE 1 (N=260) ---
+  Intelligence + Tools + Agents        R2_train=0.399  R2_CV=0.374  AIC=-230.8
+    + Coordination structure           R2_train=0.421  R2_CV=0.381  AIC=-234.6
+    + Single-agent baseline            R2_train=0.421  R2_CV=0.377  AIC=-232.8
+    + Interaction terms (equation 1)   R2_train=0.463  R2_CV=0.373  AIC=-236.3

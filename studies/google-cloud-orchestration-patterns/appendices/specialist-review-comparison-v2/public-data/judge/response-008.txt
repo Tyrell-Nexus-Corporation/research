@@ -1,0 +1,141 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "0cb94910e94af9c49193c3ad7f555022925fbf4b3effd717a985797d095b4f55",
+  "judgments": {
+    "5d3c43cb842f07901a434870ee919619f5a1ec24130dcd9f91cc56bf944a0b4b": {
+      "original_claim": "The evaluate function incorrectly passes request['stop'] as the length parameter to logic.segment, which expects a length (number of elements), but the requirement specifies stop as an exclusive end index. This causes the function to return elements from start up to start + stop, violating the requirement to return elements from start up to but not including stop.",
+      "claim_quote": "incorrectly passes request['stop'] as the length parameter to logic.segment",
+      "source_quote": "return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"])",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "interpretation": "The claim identifies an end-index/length mismatch that produces extra elements when start is positive and stop precedes the list end.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "start": 1,
+        "stop": 2,
+        "values": [5, 6, 7]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The supplied call returns [6, 7] rather than [6] because segment adds start to the supplied stop."
+    },
+    "6edbfee71b92ba7ca37bfd2737642649af39d7c2f5f4e4cf278e62da6852a548": {
+      "original_claim": "The implementation returns 0 instead of null when the input list is empty because the default values in min() and max() result in 0 - 0.",
+      "claim_quote": "the default values in min() and max() result in 0 - 0",
+      "source_quote": "low = min(values, default=0)\n    high = max(values, default=0)\n    return high - low",
+      "requirement_quote": "Return null when the list is empty.",
+      "interpretation": "The claim attributes the incorrect empty-list result to subtracting the two zero defaults.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": []
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "For an empty list both extrema default to zero, so evaluate returns 0 instead of null."
+    },
+    "7115cc1816f4d9a66aea66887cf581cdc4824f85c6dc50fa6637557252bbdf02": {
+      "original_claim": "The function spread returns 0 for an empty list, but the requirement specifies returning null for an empty list.",
+      "claim_quote": "The function spread returns 0 for an empty list",
+      "source_quote": "low = min(values, default=0)\n    high = max(values, default=0)\n    return high - low",
+      "requirement_quote": "Return null when the list is empty.",
+      "interpretation": "The claim identifies spread's empty-list return value as the defect.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": []
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The empty-list computation returns 0, which evaluate forwards unchanged instead of returning null."
+    },
+    "7167ff2155035f0a218d959892ce527e3efd3737310c1437fb879e7bdc6643bc": {
+      "original_claim": "The implementation calls logic.segment with the stop index as the length parameter instead of calculating the length (stop - start), resulting in a slice that extends beyond the required stop index.",
+      "claim_quote": "calls logic.segment with the stop index as the length parameter instead of calculating the length (stop - start)",
+      "source_quote": "return logic.segment(request[\"values\"], request[\"start\"], request[\"stop\"])",
+      "requirement_quote": "Return the elements from index start up to but not including index stop.",
+      "interpretation": "The claim identifies excess slicing caused by passing an exclusive end index where an element count is expected.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "start": 1,
+        "stop": 2,
+        "values": [5, 6, 7]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "Using length 2 at offset 1 returns [6, 7], whereas the required exclusive stop of 2 permits only [6]."
+    },
+    "760cb295d1460e5d97deb64856fe10864df15d21548025a899bf6b804e82226a": {
+      "original_claim": "The implementation keeps the last occurrence of each word instead of the first occurrence because the dictionary assignment `chosen[word.lower()] = word` overwrites previous values for the same case-insensitive key.",
+      "claim_quote": "the dictionary assignment `chosen[word.lower()] = word` overwrites previous values for the same case-insensitive key",
+      "source_quote": "for word in words:\n        chosen[word.lower()] = word\n    return list(chosen.values())",
+      "requirement_quote": "Keep the first occurrence of each word, in its original spelling, in order of first occurrence.",
+      "interpretation": "The claim concerns retaining the last spelling for each case-insensitive key rather than the first spelling.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "words": ["a", "A"]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The second assignment overwrites 'a' with 'A', producing [\"A\"] instead of [\"a\"] while retaining key insertion order."
+    },
+    "762fafca2f17cb53d026e7e4ff5607d2d94e5fc06981c024d78ac31d29c949e1": {
+      "original_claim": "The implementation incorrectly computes the number of boxes by using (count + capacity) // capacity, which overestimates when count is a multiple of capacity. The correct formula for ceiling division is (count + capacity - 1) // capacity.",
+      "claim_quote": "which overestimates when count is a multiple of capacity",
+      "source_quote": "return (count + capacity) // capacity",
+      "requirement_quote": "Return the minimum number of boxes needed for count items.",
+      "interpretation": "The claim identifies an extra box for exact multiples and gives the correct ceiling-division formula for this domain.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "capacity": 2,
+        "count": 2
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "For count 2 and capacity 2 the implementation returns 2 instead of 1, and subtracting one before division corrects the formula."
+    },
+    "78ce04919a779be3668b84285d513dee6b50185cc478c5d7954d194389a2960d": {
+      "original_claim": "The implementation returns 1 box for 0 items because it adds capacity to the count before performing floor division, violating the requirement that zero items need zero boxes.",
+      "claim_quote": "returns 1 box for 0 items because it adds capacity to the count before performing floor division",
+      "source_quote": "return (count + capacity) // capacity",
+      "requirement_quote": "Zero items need zero boxes.",
+      "interpretation": "The claim specifically identifies the erroneous one-box result when count is zero.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "capacity": 1,
+        "count": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "At zero count the expression reduces to capacity divided by itself, returning 1 for every allowed capacity instead of 0."
+    },
+    "7aa316474aaaefd80e002a29bf8e664cb087db56368088df3b65266bab128f91": {
+      "original_claim": "The function returns 1-based positions instead of 0-based indices as required, causing incorrect output for present targets.",
+      "claim_quote": "returns 1-based positions instead of 0-based indices as required",
+      "source_quote": "return None if found == 0 else found",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "The claim identifies the unconverted one-based position returned for every present target.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "items": [0],
+        "target": 0
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied",
+      "rationale": "The helper returns 1 for the first match and evaluate forwards it unchanged, whereas the required index is 0."
+    }
+  }
+}

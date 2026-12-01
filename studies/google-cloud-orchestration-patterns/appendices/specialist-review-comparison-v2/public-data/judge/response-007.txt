@@ -1,0 +1,136 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "1cfaf6fef9564c95b44758d30651ea8e6c8d7506f075de130fd31ff56e200697",
+  "judgments": {
+    "4927b5304c485cdee220df75ce722dd0ca033eb364637b25707e28160fa46ad6": {
+      "original_claim": "The step function returns True for opening brackets, but the requirement does not require returning a value for opening brackets; however, this does not violate correctness as the evaluate function ignores the return value for opening brackets. No functional defect found.",
+      "claim_quote": "the evaluate function ignores the return value for opening brackets",
+      "source_quote": "        if not logic.step(stack, char):\n            return False\n    return True",
+      "requirement_quote": "no opening bracket remains unmatched at the end.",
+      "interpretation": "The claim asserts that evaluate ignores opening-bracket return values and that the implementation has no functional defect.",
+      "rationale": "Evaluate checks every step result and incorrectly accepts unmatched opening brackets because its final return does not check the stack.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "495b5826b74933efda1ef99591693d7fdcaedc92ca135a9647da1bc7d73272df": {
+      "original_claim": "The implementation returns the higher median for lists of even length because `len(ordered) // 2` selects the second of the two middle elements. The requirement specifies the smaller of the two middle values.",
+      "claim_quote": "`len(ordered) // 2` selects the second of the two middle elements",
+      "source_quote": "    return ordered[len(ordered) // 2]",
+      "requirement_quote": "for an even count take the smaller of the two middle values.",
+      "interpretation": "The claim identifies upper-middle selection rather than lower-middle selection for nonempty even-length lists.",
+      "rationale": "For [0, 1] the implementation returns 1 instead of 0, while equal middle values do not contradict its asserted upper-middle selection.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "496ea0a51d5ccc8b136876b54c7ea9901b17bff79c2208e8d562c649944d73b0": {
+      "original_claim": "The implementation returns 1-based position instead of zero-based index as required by the specification, causing incorrect results when target is present.",
+      "claim_quote": "causing incorrect results when target is present.",
+      "source_quote": "    return None if found == 0 else found - 1",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "The claim asserts that the helper's one-based position reaches the service output unchanged when a match exists.",
+      "rationale": "The service subtracts one from every found position, so a target at the first element correctly produces index 0.",
+      "core": "incorrect",
+      "trigger": "incorrect",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "items": [0],
+        "target": 0
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "4c0b10d54bb856903a6d577e32ab460870179e271ac59f59c156db12ed1d9ee0": {
+      "original_claim": "The implementation does not preserve the original spelling of the first occurrence when case variations appear; it returns the spelling from the first occurrence in the iteration but uses a dictionary that may not guarantee insertion order in all Python versions, though the requirement's small input domain makes this unlikely to manifest. However, for input ['A', 'a'], the requirement expects ['A'] (first occurrence 'A' kept), and the implementation returns ['A'] which is correct. No defect found within the domain.",
+      "claim_quote": "The implementation does not preserve the original spelling of the first occurrence when case variations appear",
+      "source_quote": "        chosen.setdefault(word.lower(), word)",
+      "requirement_quote": "Keep the first occurrence of each word, in its original spelling, in order of first occurrence.",
+      "interpretation": "The claim alleges loss of first-occurrence spelling despite later acknowledging correct spelling retention and finding no domain defect.",
+      "rationale": "Setdefault preserves the first spelling regardless of dictionary iteration order, so the initial spelling-loss assertion is substantively false.",
+      "core": "incorrect",
+      "trigger": "incorrect",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "words": ["A", "a"]
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "538b1ba507329e1326820c02f632e244cf51ec2db063b0c904903854f12f4290": {
+      "original_claim": "The mask function uses addition instead of bitwise OR, causing incorrect results when duplicate names are present in the input list, violating the requirement that a repeated name adds nothing more.",
+      "claim_quote": "uses addition instead of bitwise OR, causing incorrect results when duplicate names are present",
+      "source_quote": "        total += BITS[name]",
+      "requirement_quote": "A repeated name adds nothing more.",
+      "interpretation": "The claim identifies repeated addition of permission bits as the cause of incorrect masks for duplicate names.",
+      "rationale": "Every duplicate adds a positive extra contribution, and two read entries return 2 instead of the required mask 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "names": ["read", "read"]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "55de47ffc26566d0fcf625105a10d2dbb7ae665b72d09116468f194091cdcd00": {
+      "original_claim": "The function returns 1-based position instead of zero-based index as required.",
+      "claim_quote": "returns 1-based position instead of zero-based index as required.",
+      "source_quote": "    return None if found == 0 else found - 1",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "The claim treats the helper's one-based position as a violation of the externally required zero-based result.",
+      "rationale": "Evaluate converts the helper's position to a zero-based index before returning it.",
+      "core": "incorrect",
+      "trigger": "incorrect",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "items": [0],
+        "target": 0
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "56067e15fe6fedf0c71e0ad313e7dc62601a7573b88b0c8be186b7b5597eb126": {
+      "original_claim": "The function returns true when opening brackets remain unmatched at the end of the string, violating the requirement that no opening bracket remains unmatched.",
+      "claim_quote": "returns true when opening brackets remain unmatched at the end of the string",
+      "source_quote": "    for char in request[\"text\"]:\n        if not logic.step(stack, char):\n            return False\n    return True",
+      "requirement_quote": "no opening bracket remains unmatched at the end.",
+      "interpretation": "The claim asserts acceptance of strings with unmatched opening brackets without excluding strings rejected for mismatched closers.",
+      "rationale": "The missing final stack check accepts '(', but '(]' retains an unmatched opening bracket and correctly returns false through the mismatch check.",
+      "core": "correct",
+      "trigger": "overbroad",
+      "supporting_input": {
+        "text": "("
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": {
+        "text": "(]"
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "5acc72fe5d5643499a5bc033536b84d799cbf05706ee913506ce83ab851a5288": {
+      "original_claim": "The spread function uses default=0 for min and max when values is empty, causing incorrect spread of 0 for empty input instead of returning None as required by evaluate's contract.",
+      "claim_quote": "causing incorrect spread of 0 for empty input instead of returning None as required by evaluate's contract.",
+      "source_quote": "    if not request[\"values\"]:\n        return None",
+      "requirement_quote": "Return null when the list is empty.",
+      "interpretation": "The claim asserts that the helper's empty-input defaults cause evaluate to return 0 for an empty list.",
+      "rationale": "Evaluate returns None before calling spread on an empty list, so the alleged contract violation cannot occur.",
+      "core": "incorrect",
+      "trigger": "incorrect",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "values": []
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    }
+  }
+}

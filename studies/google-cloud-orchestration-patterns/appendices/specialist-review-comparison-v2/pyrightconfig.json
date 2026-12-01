@@ -1,0 +1,10 @@
+{
+  "include": ["*.py"],
+  "extraPaths": [
+    "../specialist-review-judge-contract-v2",
+    "../specialist-review/supplements/measurement-validity",
+    "../specialist-review/evidence"
+  ],
+  "pythonVersion": "3.14",
+  "typeCheckingMode": "strict"
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="301" viewBox="0 0 480 301" role="img" aria-labelledby="title desc" font-family="Arial, DejaVu Sans, sans-serif" fill="#172f36">
+  <title id="title">Which objections would block a patch?</title>
+  <desc id="desc">Each bar shows blocked review decisions divided by all decisions on that kind of patch. The retry rules are alternatives applied to the same reviews.</desc>
+  <rect x="0" y="0" width="480" height="301" rx="0" fill="#ffffff" stroke="none" stroke-width="1" />
+  <text x="16" y="32" font-size="24" font-weight="bold" text-anchor="start" fill="#172f36">When would a review block?</text>
+  <text x="16" y="72" font-size="19" font-weight="bold" text-anchor="start" fill="#172f36">Rule</text>
+  <text x="270" y="72" font-size="19" font-weight="bold" text-anchor="middle" fill="#172f36">Defective</text>
+  <text x="402" y="72" font-size="19" font-weight="bold" text-anchor="middle" fill="#172f36">Clean</text>
+  <line x1="16" y1="82" x2="464" y2="82" stroke="#b9c9c6" stroke-width="1" />
+  <text x="16" y="111" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">Verdict alone</text>
+  <text x="270" y="109" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">12/12</text>
+  <rect x="218" y="117" width="104" height="7" rx="0" fill="#e6eeeb" stroke="none" stroke-width="1" />
+  <rect x="218" y="117" width="104.0" height="7" rx="0" fill="#00685c" stroke="none" stroke-width="1" />
+  <text x="402" y="109" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">12/28</text>
+  <rect x="350" y="117" width="104" height="7" rx="0" fill="#e6eeeb" stroke="none" stroke-width="1" />
+  <rect x="350" y="117" width="44.571" height="7" rx="0" fill="#924115" stroke="none" stroke-width="1" />
+  <text x="16" y="157" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">First example</text>
+  <text x="270" y="155" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">6/12</text>
+  <rect x="218" y="163" width="104" height="7" rx="0" fill="#e6eeeb" stroke="none" stroke-width="1" />
+  <rect x="218" y="163" width="52.0" height="7" rx="0" fill="#00685c" stroke="none" stroke-width="1" />
+  <text x="402" y="155" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">0/28</text>
+  <rect x="350" y="163" width="104" height="7" rx="0" fill="#e6eeeb" stroke="none" stroke-width="1" />
+  <text x="16" y="203" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">Retry: status only</text>
+  <text x="270" y="201" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">11/12</text>
+  <rect x="218" y="209" width="104" height="7" rx="0" fill="#e6eeeb" stroke="none" stroke-width="1" />
+  <rect x="218" y="209" width="95.333" height="7" rx="0" fill="#00685c" stroke="none" stroke-width="1" />
+  <text x="402" y="201" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">0/28</text>
+  <rect x="350" y="209" width="104" height="7" rx="0" fill="#e6eeeb" stroke="none" stroke-width="1" />
+  <text x="16" y="249" font-size="19" font-weight="normal" text-anchor="start" fill="#172f36">Retry: actual output</text>
+  <text x="270" y="247" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">11/12</text>
+  <rect x="218" y="255" width="104" height="7" rx="0" fill="#e6eeeb" stroke="none" stroke-width="1" />
+  <rect x="218" y="255" width="95.333" height="7" rx="0" fill="#00685c" stroke="none" stroke-width="1" />
+  <text x="402" y="247" font-size="18" font-weight="bold" text-anchor="middle" fill="#172f36">0/28</text>
+  <rect x="350" y="255" width="104" height="7" rx="0" fill="#e6eeeb" stroke="none" stroke-width="1" />
+  <text x="16" y="285" font-size="18" font-weight="normal" text-anchor="start" fill="#41585f">Unit: review decisions, not distinct patches.</text>
+</svg>

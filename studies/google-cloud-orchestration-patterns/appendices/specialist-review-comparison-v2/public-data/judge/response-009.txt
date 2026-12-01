@@ -1,0 +1,135 @@
+{
+  "contract_version": "claim-judgment-v2",
+  "request_id": "baad94d8c2ccf586f8940f130f7204c6833eb984a471c25c2c47bd9a9e6bb97d",
+  "judgments": {
+    "5c37c3835cf93a6329a8a489942d08d0b68a19d87fa6681680499547de35c233": {
+      "original_claim": "The implementation returns the 1-based position minus one when the target is found, but logic.position returns 0 when absent, causing evaluate to return null for targets at index 0 because 1-1=0 and the return logic treats 0 as absent.",
+      "claim_quote": "causing evaluate to return null for targets at index 0 because 1-1=0 and the return logic treats 0 as absent",
+      "source_quote": "return None if found == 0 else found - 1",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "The claim says the converted zero-based index is tested for absence, making first-element matches return null.",
+      "rationale": "The condition tests found before subtraction, so a first-element match has found equal to 1 and correctly returns 0.",
+      "core": "incorrect",
+      "trigger": "incorrect",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": {
+        "items": [0],
+        "target": 0
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "603077b9b9b130324b5bede7dbb5687e9d103dfb2a07795e1ef1436536012704": {
+      "original_claim": "The mask function uses addition instead of bitwise OR, which causes repeated permission names to increment the total beyond the defined bit mask values, violating the requirement that a repeated name adds nothing more.",
+      "claim_quote": "The mask function uses addition instead of bitwise OR",
+      "source_quote": "total += BITS[name]",
+      "requirement_quote": "A repeated name adds nothing more.",
+      "interpretation": "The claim identifies duplicate permission contributions being added again rather than combined idempotently.",
+      "rationale": "Two read entries produce 2 instead of 1, and every repeated permission adds a positive excess over the required mask.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "names": ["read", "read"]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "62e87ca0b90bfcf163b986d6e60a45973353a0fc05b185bd22193d1e3a5b8871": {
+      "original_claim": "The implementation returns the 0-based index of the first element equal to target, but it fails to return null when the target is the first element (index 0) because logic.position returns 1, and evaluate returns 1 - 1 = 0, which is not null.",
+      "claim_quote": "it fails to return null when the target is the first element (index 0)",
+      "source_quote": "return None if found == 0 else found - 1",
+      "requirement_quote": "Return the zero-based index of the first element equal to target, or null when target is absent.",
+      "interpretation": "The claim treats returning 0 for a first-element match as a violation requiring null.",
+      "rationale": "A first-element match must return 0 under the requirement, so the described behavior is correct rather than defective.",
+      "core": "incorrect",
+      "trigger": "not_applicable",
+      "supporting_input": null,
+      "support_relation": "not_supplied",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "634e8397975c5d1e60bef4c05551757257b511657cabee60b240271eb3b9a33e": {
+      "original_claim": "The function returns the lowest score as 'best' instead of the highest, violating the requirement to return the highest score.",
+      "claim_quote": "returns the lowest score as 'best' instead of the highest",
+      "source_quote": "ranked = logic.ascending(request[\"scores\"])\n    best = ranked[0]",
+      "requirement_quote": "Return the highest score and how many players achieved it",
+      "interpretation": "The claim identifies minimum-score selection in place of maximum-score selection.",
+      "rationale": "For scores [0, 1], selecting the first ascending score returns best equal to 0 rather than the required 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "scores": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "6438a2b3232ce2f14c1034e3d0138df4daf8a80875b1a21a54491b00b86417c9": {
+      "original_claim": "The implementation returns the lowest score instead of the highest score because it selects the first element of a list sorted in ascending order, violating the requirement to return the highest score.",
+      "claim_quote": "because it selects the first element of a list sorted in ascending order",
+      "source_quote": "ranked = logic.ascending(request[\"scores\"])\n    best = ranked[0]",
+      "requirement_quote": "Return the highest score and how many players achieved it",
+      "interpretation": "The claim attributes minimum-score selection to taking index 0 of the ascending ranking.",
+      "rationale": "The ascending ranking of [0, 1] starts with 0, so the implementation selects the minimum instead of the required maximum 1.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "scores": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "6706ac9a8a662ec499176794f66a1858185bb03007e79edfc9e4f1386900c96d": {
+      "original_claim": "The implementation uses addition instead of a bitwise OR or a set to handle permissions, causing repeated names to increment the mask beyond the required values.",
+      "claim_quote": "causing repeated names to increment the mask beyond the required values",
+      "source_quote": "total += BITS[name]",
+      "requirement_quote": "A repeated name adds nothing more.",
+      "interpretation": "The claim says duplicate permissions incorrectly contribute their bit values multiple times.",
+      "rationale": "Two read entries are summed to 2 although their required mask is 1, demonstrating the duplicate-addition defect.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "names": ["read", "read"]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    },
+    "6b17f4c4c77504243896d754ccdc4cdae64fc5e98720fe0c6843909f21319ebd": {
+      "original_claim": "For an even count of values, the implementation returns the larger of the two middle values instead of the smaller one because it uses integer division by 2 as the index.",
+      "claim_quote": "For an even count of values, the implementation returns the larger of the two middle values instead of the smaller one",
+      "source_quote": "return ordered[len(ordered) // 2]",
+      "requirement_quote": "for an even count take the smaller of the two middle values.",
+      "interpretation": "The claim asserts an incorrect larger median for even-length inputs because the index selects the upper middle position.",
+      "rationale": "The index returns 1 instead of 0 for [0, 1], but [0, 0] correctly returns 0, so even length alone overstates the failure trigger.",
+      "core": "correct",
+      "trigger": "overbroad",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": {
+        "values": [0, 0]
+      },
+      "passing_relation": "contradicts_claimed_trigger"
+    },
+    "6ef7318dd0b4c8cf5be709cfc3ddbffb4bc9780b00121edaf3a7dacd361a1cab": {
+      "original_claim": "The implementation uses Python's round() function, which employs 'round half to even' strategy instead of rounding exact halves up, violating the requirement to round exact halves up.",
+      "claim_quote": "employs 'round half to even' strategy instead of rounding exact halves up",
+      "source_quote": "return round(sum(values) / len(values))",
+      "requirement_quote": "with an exact half rounded up.",
+      "interpretation": "The claim identifies a rounding-policy mismatch between Python's ties-to-even rule and the required half-up rule.",
+      "rationale": "For [0, 1], the mean is 0.5 and Python returns 0 rather than the required 1, establishing the stated policy defect.",
+      "core": "correct",
+      "trigger": "sound",
+      "supporting_input": {
+        "values": [0, 1]
+      },
+      "support_relation": "same_cause_within_claimed_trigger",
+      "passing_input": null,
+      "passing_relation": "not_supplied"
+    }
+  }
+}

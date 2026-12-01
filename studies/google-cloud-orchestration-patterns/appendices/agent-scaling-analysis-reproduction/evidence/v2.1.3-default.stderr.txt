@@ -1,0 +1,2 @@
+/work/scripts/extended_mixed_effects_6benchmarks.py:386: SyntaxWarning: invalid escape sequence '\d'
+  Mirrors the logic in Cell 6: model_short = model.str.replace(r'-\d{8}$', '', regex=True)

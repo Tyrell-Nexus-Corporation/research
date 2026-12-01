@@ -1,0 +1,29 @@
+# These patterns detect unsafe constructs; they do not execute them.
+rules:
+  - id: python-shell-execution
+    languages: [python]
+    severity: ERROR
+    message: Pass subprocess arguments as a list without shell=True.
+    pattern: subprocess.$METHOD(..., shell=True, ...)
+  - id: python-unverified-tls-context
+    languages: [python]
+    severity: ERROR
+    message: Do not disable certificate verification for provider or source requests.
+    pattern: ssl._create_unverified_context(...)
+  - id: python-requests-tls-disabled
+    languages: [python]
+    severity: ERROR
+    message: Keep HTTPS certificate verification enabled.
+    pattern: requests.$METHOD(..., verify=False, ...)
+  - id: python-unsafe-pickle
+    languages: [python]
+    severity: ERROR
+    message: Research input should use validated data formats, not executable pickle deserialization.
+    pattern-either:
+      - pattern: pickle.load(...)
+      - pattern: pickle.loads(...)
+  - id: python-unsafe-yaml
+    languages: [python]
+    severity: ERROR
+    message: Use a non-executing YAML loader for configuration data.
+    pattern: yaml.unsafe_load(...)

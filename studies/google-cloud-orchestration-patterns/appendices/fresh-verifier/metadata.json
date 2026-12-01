@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "parent_article": "../../README.md",
+  "appendix_role": "Python review experiment and follow-up",
+  "study_id": "fresh-verifier",
+  "title": "Does a fresh AI code reviewer catch more bugs?",
+  "kind": "original-paired-model-experiment",
+  "status": "approved-for-publication",
+  "topics": [
+    "agent orchestration",
+    "software testing",
+    "code review",
+    "false alarms"
+  ],
+  "question": "Does removing the builder's visible conversation improve the same model's ability to demonstrate a defect without increasing false alarms?",
+  "dates": {
+    "created_at": "2026-11-22",
+    "research_started_on": "2026-11-22",
+    "research_ended_on": "2026-11-22",
+    "source_cutoff_on": "2026-11-22",
+    "published_at": null,
+    "evidence_checked_on": "2026-11-22"
+  },
+  "scope": {
+    "applies_to": "Gemma 4 E4B instruction GGUF Q4_K_M; ten eligible synthetic Python integration patches from six task families; visible test feedback; no model tools.",
+    "limits": [
+      "Three defective and seven clean patches; two paired decoding repetitions are not independent patches.",
+      "Ten of twenty requested implementations did not qualify. The sample is not random.",
+      "A valid failing example measured demonstrated defects, not every accurate diagnosis in the prose.",
+      "Input length and prior wording change together with history. No test of other model families, freely reasoning tool agents or production pull requests."
+    ]
+  },
+  "review": {
+    "human_editorial_approval": null,
+    "external_reviews": [],
+    "formal_peer_review": null,
+    "parent_article_editorial_approval": {
+      "editor": "Will Bohn",
+      "approved_on": "2026-12-01",
+      "record": "../../metadata.json",
+      "scope": "Covered as supporting material for the consolidated article; no separate human re-adjudication or peer review is claimed."
+    }
+  },
+  "provenance": {
+    "human_contributors": [],
+    "ai_assistance": [
+      {
+        "model": "gpt-6.2-astra",
+        "provider": "openai-codex",
+        "roles": [
+          "experimental design",
+          "fixture and harness authoring",
+          "execution",
+          "analysis",
+          "drafting"
+        ],
+        "identity_basis": "Active Hermes session metadata; exact serving snapshot unknown. Not a study subject.",
+        "fallback": "No route change observed; provider-internal routing unknown."
+      },
+      {
+        "model": "gemma-4-E4B-it-Q4_K_M",
+        "provider": "local llama.cpp",
+        "roles": [
+          "patch builder",
+          "fresh reviewer",
+          "self-reviewer"
+        ],
+        "identity_basis": "GGUF file digest matched pinned public manifest; native responses returned this alias; server fingerprint checked at both ends of the run.",
+        "fallback": "None; fixed local GGUF and single inference server."
+      }
+    ],
+    "harness": {
+      "orchestrator": "Hermes Agent Desktop",
+      "installed_hermes_cli_version": "0.23.3+560.g25a1302",
+      "desktop_runtime_revision": null,
+      "study_runner": "evidence/trial.py",
+      "inference_engine": "llama.cpp b12110-cd959bae99",
+      "python": "3.14.9",
+      "os": "Linux 7.3.4-arch1-2 x86_64",
+      "device": "Vulkan0 AMD Radeon 890M Graphics (RADV STRIX1)",
+      "context_tokens": 4096,
+      "server_slots": 1
+    },
+    "method_file": "methods.md",
+    "source_file": "sources.md"
+  },
+  "execution": {
+    "experiment_performed": true,
+    "runs": [
+      {
+        "protocol": "evidence/protocol.md",
+        "registration": null,
+        "started_utc": "2026-11-22T05:16:55.386+00:00",
+        "ended_utc": "2026-11-22T05:21:15.769+00:00",
+        "build_calls": 20,
+        "eligible_patches": 10,
+        "unique_defective_patches": 3,
+        "unique_clean_patches": 7,
+        "review_calls": 40,
+        "review_calls_per_arm": 20,
+        "repetitions_per_patch_per_arm": 2,
+        "raw_calls": "evidence/run.jsonl",
+        "raw_sha256": "7d83debcfe9ee8e25a14582d513e80a98c247a555e86435c760caa19d5cdc885",
+        "results": "evidence/results.json"
+      },
+      {
+        "design": "Exploratory paired continuations of every objection unsupported as submitted in the parent run; no new builds",
+        "protocol": "witness-followup/protocol.md",
+        "registration": null,
+        "started_utc": "2026-11-22T05:48:50.424+00:00",
+        "ended_utc": "2026-11-22T05:52:01.814+00:00",
+        "selected_review_decisions": 19,
+        "distinct_selected_patches": 7,
+        "new_model_calls": 38,
+        "conditions": [
+          "status_only",
+          "execution_detail"
+        ],
+        "runner": "evidence/retry_witness.py",
+        "scorer": "evidence/score_retries.py",
+        "raw_calls": "witness-followup/run.jsonl",
+        "raw_sha256": "9117981a74d23feb443bbd388a53fc12bb6cfc4cae023a0a879b158d293b63be",
+        "results": "witness-followup/results.json"
+      }
+    ]
+  },
+  "freshness": {
+    "status": "fixed-version-pilot",
+    "recheck_when": [
+      "A new held-out suite, model or tool-enabled review workflow is tested."
+    ],
+    "superseded_by": null
+  },
+  "funding_and_conflicts": {
+    "status": "human-declared",
+    "statement": "Funding and conflicts: none declared by the responsible editor.",
+    "editor_declaration": "None.",
+    "declared_by": "Will Bohn",
+    "cost_note": "This is not a claim of zero computing or service expenditure; observed costs and their limits are reported separately."
+  },
+  "rights": {
+    "original_writing": "CC-BY-4.0",
+    "original_code": "MIT",
+    "third_party_materials": "Model weights and upstream publications are not redistributed. Raw responses are labeled as model-generated. See sources.md."
+  },
+  "publication_authorized": true
+}

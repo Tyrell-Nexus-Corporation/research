@@ -1,0 +1,2787 @@
+{
+  "schema_version": 1,
+  "scope": "Immutable inputs for the public hosted-analysis replay; not independent authentication of private transport records",
+  "original_analysis_sha256": "0faff49739077b8b6b6e1a1748d364e7e11de4faae003d21a2a068b908a9f90f",
+  "removed_results_paths": [
+    "judge.native_usage[0].attribution",
+    "judge.native_usage[1].attribution",
+    "judge.native_usage[2].attribution",
+    "judge.native_usage[3].attribution",
+    "judge.native_usage[4].attribution",
+    "judge.native_usage[5].attribution",
+    "judge.native_usage[6].attribution",
+    "judge.native_usage[7].attribution",
+    "judge.native_usage[8].attribution",
+    "judge.native_usage[9].attribution",
+    "judge.native_usage[10].attribution",
+    "judge.native_usage[11].attribution",
+    "judge.native_usage[12].attribution",
+    "judge.native_usage[13].attribution",
+    "judge.native_usage[14].attribution",
+    "judge.native_usage[15].attribution",
+    "judge.native_usage[16].attribution",
+    "judge.native_usage[17].attribution",
+    "judge.native_usage[18].attribution",
+    "judge.native_usage[19].attribution",
+    "judge.native_usage[20].attribution",
+    "judge.native_usage[21].attribution",
+    "judge.native_usage[22].attribution",
+    "judge.native_usage[23].attribution",
+    "judge.native_usage[24].attribution"
+  ],
+  "files": [
+    {
+      "path": "scripts/figure_svg.py",
+      "bytes": 2361,
+      "sha256": "a578c63158362c88aee2f559652c7d3b622f412bc40f671c2cf7dcb7650c660e",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "scripts/figure_svg.py",
+      "source_sha256": "a578c63158362c88aee2f559652c7d3b622f412bc40f671c2cf7dcb7650c660e"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review/evidence/cases.py",
+      "bytes": 18514,
+      "sha256": "04a5413672ead2c32ae7e388728ec0fed7d2ab3f8c67312c68cb016538941942",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review/evidence/cases.py",
+      "source_sha256": "04a5413672ead2c32ae7e388728ec0fed7d2ab3f8c67312c68cb016538941942"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review/evidence/scoring.py",
+      "bytes": 5055,
+      "sha256": "a23e0e9fc8cf2f25034f8fce517b5e9570beb7a7ac197570db7e09f721a6ab02",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review/evidence/scoring.py",
+      "source_sha256": "a23e0e9fc8cf2f25034f8fce517b5e9570beb7a7ac197570db7e09f721a6ab02"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review/evidence/transport.py",
+      "bytes": 10158,
+      "sha256": "21df520c2b463d9e3e5a5bc0b9d222f5b334da58a1aa55715a545fc789c02934",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review/evidence/transport.py",
+      "source_sha256": "21df520c2b463d9e3e5a5bc0b9d222f5b334da58a1aa55715a545fc789c02934"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review/supplements/measurement-validity/controls.py",
+      "bytes": 12652,
+      "sha256": "3c9817aea1d19d2502cc9f1a469af80610475eb7e16a3a6afccedaa601ba0575",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review/supplements/measurement-validity/controls.py",
+      "source_sha256": "3c9817aea1d19d2502cc9f1a469af80610475eb7e16a3a6afccedaa601ba0575"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/figures/correct-case-decisions.svg",
+      "bytes": 4084,
+      "sha256": "8ebfe2fdf82342e0692a085406f46e13e69ca8a94cc4f60def676934ad5c2f1b",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/figures/correct-case-decisions.svg",
+      "source_sha256": "8ebfe2fdf82342e0692a085406f46e13e69ca8a94cc4f60def676934ad5c2f1b"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/figures/plot.py",
+      "bytes": 2682,
+      "sha256": "568f8993e3f7399b5cb6ee49c4e7f01e38e27237dbf1efbeed4cf104ec8b60a7",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/figures/plot.py",
+      "source_sha256": "568f8993e3f7399b5cb6ee49c4e7f01e38e27237dbf1efbeed4cf104ec8b60a7"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/panels.csv",
+      "bytes": 6814,
+      "sha256": "cfd089a4ef25bbe934d1f1e469ea1d636c182ed8bba11b04d03a8ef9482ee006",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/panels.csv",
+      "source_sha256": "cfd089a4ef25bbe934d1f1e469ea1d636c182ed8bba11b04d03a8ef9482ee006"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-000.json",
+      "bytes": 117924,
+      "sha256": "3852e2b3398e90e8690aa2aba32e813344095a431612194898f230a02978c147",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-000.json",
+      "source_sha256": "3852e2b3398e90e8690aa2aba32e813344095a431612194898f230a02978c147"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-001.json",
+      "bytes": 128468,
+      "sha256": "5fc84b8a8e8944b0427fa4333de046838aa0142b2e7959df85f70920e84c281c",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-001.json",
+      "source_sha256": "5fc84b8a8e8944b0427fa4333de046838aa0142b2e7959df85f70920e84c281c"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-002.json",
+      "bytes": 137072,
+      "sha256": "0cf9b50df5833405be0668ab7ab4eb5580f699b431c9d4313b0b6168a716d580",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-002.json",
+      "source_sha256": "0cf9b50df5833405be0668ab7ab4eb5580f699b431c9d4313b0b6168a716d580"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-003.json",
+      "bytes": 140815,
+      "sha256": "1ccb327a6f6366bd7732ec1ef51f4cbe63bae65b296ffd8489211178dba19802",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-003.json",
+      "source_sha256": "1ccb327a6f6366bd7732ec1ef51f4cbe63bae65b296ffd8489211178dba19802"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-004.json",
+      "bytes": 169768,
+      "sha256": "2224f8a034c43c95a2eab808ee26a08cf08b3d6da2dac18da700ded9af014c11",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-004.json",
+      "source_sha256": "2224f8a034c43c95a2eab808ee26a08cf08b3d6da2dac18da700ded9af014c11"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-005.json",
+      "bytes": 149792,
+      "sha256": "b1442fe224c501a014cee81fb0caa7a60dbcc8c9f29ad5723e12dee157036a92",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-005.json",
+      "source_sha256": "b1442fe224c501a014cee81fb0caa7a60dbcc8c9f29ad5723e12dee157036a92"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-006.json",
+      "bytes": 133152,
+      "sha256": "04c83b288357aa940727a7bf2bda9df2c13557b77d02005e5e77641011af6bf1",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-006.json",
+      "source_sha256": "04c83b288357aa940727a7bf2bda9df2c13557b77d02005e5e77641011af6bf1"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-007.json",
+      "bytes": 139927,
+      "sha256": "c25145102b2c18f5c8f551ed2158364adb2bd304f30a6a8ee4f1c7eae7de11a6",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-007.json",
+      "source_sha256": "c25145102b2c18f5c8f551ed2158364adb2bd304f30a6a8ee4f1c7eae7de11a6"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-008.json",
+      "bytes": 134065,
+      "sha256": "926442f0c76eac7c0ea916334595b8d8050e281d832c6cbf9cff595dac5d6187",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-008.json",
+      "source_sha256": "926442f0c76eac7c0ea916334595b8d8050e281d832c6cbf9cff595dac5d6187"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-009.json",
+      "bytes": 155471,
+      "sha256": "ddd671e4598b064aa6583d873757122bd182d6bd3b6d60c2a8e4fb04b2dfafa8",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-009.json",
+      "source_sha256": "ddd671e4598b064aa6583d873757122bd182d6bd3b6d60c2a8e4fb04b2dfafa8"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-010.json",
+      "bytes": 111735,
+      "sha256": "92dd580022f3c3051d18cd3af938ce896b2aec43612d0859873c9056b3f17675",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-010.json",
+      "source_sha256": "92dd580022f3c3051d18cd3af938ce896b2aec43612d0859873c9056b3f17675"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-011.json",
+      "bytes": 132145,
+      "sha256": "f33d4b94faf410de428745f18522b19b3d3e5d0b5f43e7b366b7bc7e9539deaa",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-011.json",
+      "source_sha256": "f33d4b94faf410de428745f18522b19b3d3e5d0b5f43e7b366b7bc7e9539deaa"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-012.json",
+      "bytes": 120072,
+      "sha256": "91ad676f728322b597c7d26aa49182188336773e3e7437d6e0be85cad9bfd6cd",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-012.json",
+      "source_sha256": "91ad676f728322b597c7d26aa49182188336773e3e7437d6e0be85cad9bfd6cd"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-013.json",
+      "bytes": 120628,
+      "sha256": "9604483e6d30cecf570028ae5b62b14c01dc6141f2861899aae15bacdae21308",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-013.json",
+      "source_sha256": "9604483e6d30cecf570028ae5b62b14c01dc6141f2861899aae15bacdae21308"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-014.json",
+      "bytes": 144823,
+      "sha256": "4b8e19b852d5522066b05c582f63755072ba8187f1d80fc540257286a844e657",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-014.json",
+      "source_sha256": "4b8e19b852d5522066b05c582f63755072ba8187f1d80fc540257286a844e657"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-015.json",
+      "bytes": 151136,
+      "sha256": "ec912afc44063f40d0d60eff58c120ea0777ba62d7233c689b5c3c2dae06dfbe",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-015.json",
+      "source_sha256": "ec912afc44063f40d0d60eff58c120ea0777ba62d7233c689b5c3c2dae06dfbe"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-016.json",
+      "bytes": 129791,
+      "sha256": "316914733da850eb2173fffbb94d570dc6e317fb507f4295e6f352409ff0b433",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-016.json",
+      "source_sha256": "316914733da850eb2173fffbb94d570dc6e317fb507f4295e6f352409ff0b433"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-017.json",
+      "bytes": 156099,
+      "sha256": "76405a0a0c6de06a4a74ecece8ac85e5636c3778b1d56aff27daaee428dee8fb",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-017.json",
+      "source_sha256": "76405a0a0c6de06a4a74ecece8ac85e5636c3778b1d56aff27daaee428dee8fb"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-018.json",
+      "bytes": 132477,
+      "sha256": "e3f70891bb0ff75083b1b4a1c41eaa950a0fe4966237fbe73d1062b572fb2a44",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-018.json",
+      "source_sha256": "e3f70891bb0ff75083b1b4a1c41eaa950a0fe4966237fbe73d1062b572fb2a44"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-019.json",
+      "bytes": 127183,
+      "sha256": "ec047d837b14f5366dcd8020db77a2a5a3d6cdc195823b64b8fc2ac76df43baf",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-019.json",
+      "source_sha256": "ec047d837b14f5366dcd8020db77a2a5a3d6cdc195823b64b8fc2ac76df43baf"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-020.json",
+      "bytes": 118560,
+      "sha256": "7f70ba2d61abaad1b928f9d42b0e3b75999d8f632bff293b51fcdcef3bb2ef75",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-020.json",
+      "source_sha256": "7f70ba2d61abaad1b928f9d42b0e3b75999d8f632bff293b51fcdcef3bb2ef75"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-021.json",
+      "bytes": 138682,
+      "sha256": "b7822f42392fecf430a62d9b616fd0488374148be2c55fffbd43649f92940736",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-021.json",
+      "source_sha256": "b7822f42392fecf430a62d9b616fd0488374148be2c55fffbd43649f92940736"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-022.json",
+      "bytes": 148143,
+      "sha256": "5f5e4ac276299dba0a97a71856d5d8f387459251a9038672035196f4aeeabcfe",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-022.json",
+      "source_sha256": "5f5e4ac276299dba0a97a71856d5d8f387459251a9038672035196f4aeeabcfe"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-023.json",
+      "bytes": 126241,
+      "sha256": "396799a86819bc461f3f83bfc0f01469340867135d6e8e55715baf322d226f0a",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-023.json",
+      "source_sha256": "396799a86819bc461f3f83bfc0f01469340867135d6e8e55715baf322d226f0a"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/request-024.json",
+      "bytes": 14495,
+      "sha256": "dedfd6a023de307a8e29eff569c0702a13db8494caaa8118960edf38c059f390",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/request-024.json",
+      "source_sha256": "dedfd6a023de307a8e29eff569c0702a13db8494caaa8118960edf38c059f390"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-000.txt",
+      "bytes": 8702,
+      "sha256": "b1ca3d7b1fe1153e937600ae81db9815fbed4991e1acae395b15ec39ba3c7bc6",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-000/response.txt",
+      "source_sha256": "b1ca3d7b1fe1153e937600ae81db9815fbed4991e1acae395b15ec39ba3c7bc6"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-001.txt",
+      "bytes": 8467,
+      "sha256": "68b1432020788ace01dd0ce5d659c67122b1a73d405d60d95b22dedc953a8f5d",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-001/response.txt",
+      "source_sha256": "68b1432020788ace01dd0ce5d659c67122b1a73d405d60d95b22dedc953a8f5d"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-002.txt",
+      "bytes": 9530,
+      "sha256": "cf1fa1cb6341668bb410c89a4a633bdc363b9088897163ef76f3ecbd6effd5d9",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-002/response.txt",
+      "source_sha256": "cf1fa1cb6341668bb410c89a4a633bdc363b9088897163ef76f3ecbd6effd5d9"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-003.txt",
+      "bytes": 9081,
+      "sha256": "6f60550299c7763d36a55a72c8e6ad6d05c6aca170a71ed31cde977afad39247",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-003/response.txt",
+      "source_sha256": "6f60550299c7763d36a55a72c8e6ad6d05c6aca170a71ed31cde977afad39247"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-004.txt",
+      "bytes": 9155,
+      "sha256": "7b1f751e562e212bb486cc08bf00cdaf64d540ff78aaa9a8b5e62e8d2e1a5d4f",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-004/response.txt",
+      "source_sha256": "7b1f751e562e212bb486cc08bf00cdaf64d540ff78aaa9a8b5e62e8d2e1a5d4f"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-005.txt",
+      "bytes": 9097,
+      "sha256": "ba375117ddb7257cbd768bc2f19dc99844a88843b69c96993d33ab06dd274c57",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-005/response.txt",
+      "source_sha256": "ba375117ddb7257cbd768bc2f19dc99844a88843b69c96993d33ab06dd274c57"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-006.txt",
+      "bytes": 8712,
+      "sha256": "cd5aad604850b5eef8b0ed59d67751e6316c03b6e80ca569524b39df012ffd01",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-006/response.txt",
+      "source_sha256": "cd5aad604850b5eef8b0ed59d67751e6316c03b6e80ca569524b39df012ffd01"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-007.txt",
+      "bytes": 9367,
+      "sha256": "545b2e2f011903e9bf274348ee1461e0cabc62a2673a6f00aa646e28d38d06e1",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-007/response.txt",
+      "source_sha256": "545b2e2f011903e9bf274348ee1461e0cabc62a2673a6f00aa646e28d38d06e1"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-008.txt",
+      "bytes": 9046,
+      "sha256": "95f3da46b8e093c3f0337dfb8ba162b2988a07bf37a32b2091cc5ddf6ee46587",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-008/response.txt",
+      "source_sha256": "95f3da46b8e093c3f0337dfb8ba162b2988a07bf37a32b2091cc5ddf6ee46587"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-009.txt",
+      "bytes": 8777,
+      "sha256": "acf3029b937f29dd5db2d6a033ec19d21387d1e9e468aadab70477e6f6ded1fd",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-009/response.txt",
+      "source_sha256": "acf3029b937f29dd5db2d6a033ec19d21387d1e9e468aadab70477e6f6ded1fd"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-010.txt",
+      "bytes": 10101,
+      "sha256": "6bf40d2d2f246f4cbef2c5d11210cf9bfc05908e5e0990577ffc8408f4804511",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-010/response.txt",
+      "source_sha256": "6bf40d2d2f246f4cbef2c5d11210cf9bfc05908e5e0990577ffc8408f4804511"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-011.txt",
+      "bytes": 8576,
+      "sha256": "a876d02c58a81bc33695804ebf7f6e12ccaa321b856d88840b9890ba17d46811",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-011/response.txt",
+      "source_sha256": "a876d02c58a81bc33695804ebf7f6e12ccaa321b856d88840b9890ba17d46811"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-012.txt",
+      "bytes": 9194,
+      "sha256": "c27b3675210673cd0b5c0c6457839b58f9cba5992b5edc375c99e47d701b254c",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-012/response.txt",
+      "source_sha256": "c27b3675210673cd0b5c0c6457839b58f9cba5992b5edc375c99e47d701b254c"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-013.txt",
+      "bytes": 8341,
+      "sha256": "7ec76a4cf43bb697bfb170b753889c2a630cb19eac72ca1a0652770a016f6b9f",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-013/response.txt",
+      "source_sha256": "7ec76a4cf43bb697bfb170b753889c2a630cb19eac72ca1a0652770a016f6b9f"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-014.txt",
+      "bytes": 9725,
+      "sha256": "ce5aad360c51ddf3f9f17adff21032bf9ae7ec222826a17aa83fe352fb5a38e7",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-014/response.txt",
+      "source_sha256": "ce5aad360c51ddf3f9f17adff21032bf9ae7ec222826a17aa83fe352fb5a38e7"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-015.txt",
+      "bytes": 9299,
+      "sha256": "e3118fa83c85563436a3c5be2f11d813ffdee26930bd959e997ec60b3dc06caf",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-015/response.txt",
+      "source_sha256": "e3118fa83c85563436a3c5be2f11d813ffdee26930bd959e997ec60b3dc06caf"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-016.txt",
+      "bytes": 10380,
+      "sha256": "6c9a61622d87afea286fb80052862329b7c4a6e9cca1d4a6d8379d9de8d65812",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-016/response.txt",
+      "source_sha256": "6c9a61622d87afea286fb80052862329b7c4a6e9cca1d4a6d8379d9de8d65812"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-017.txt",
+      "bytes": 8455,
+      "sha256": "15272603706e00e9077222d66ed7f423d63bed177ad822d0ba0e36f1251e9a76",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-017/response.txt",
+      "source_sha256": "15272603706e00e9077222d66ed7f423d63bed177ad822d0ba0e36f1251e9a76"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-018.txt",
+      "bytes": 8582,
+      "sha256": "f8b7b1fd11eb72f1cdd9e0c453ccf226ad72a0d6c78a65208ca1800bb7efc092",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-018/response.txt",
+      "source_sha256": "f8b7b1fd11eb72f1cdd9e0c453ccf226ad72a0d6c78a65208ca1800bb7efc092"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-019.txt",
+      "bytes": 9830,
+      "sha256": "752240157afe40507075d2a0213615fa66526ce7f6cec3bee06e8fe385114e9a",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-019/response.txt",
+      "source_sha256": "752240157afe40507075d2a0213615fa66526ce7f6cec3bee06e8fe385114e9a"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-020.txt",
+      "bytes": 9579,
+      "sha256": "31cdd8b80220b6f6fa3e51fb34f65a2465217caaa8a68c8377e9f09720f6a174",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-020/response.txt",
+      "source_sha256": "31cdd8b80220b6f6fa3e51fb34f65a2465217caaa8a68c8377e9f09720f6a174"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-021.txt",
+      "bytes": 8604,
+      "sha256": "6b60e83571d744ae51fb49dc32d8c4f63678eacaf599a2992d09d440d7725187",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-021/response.txt",
+      "source_sha256": "6b60e83571d744ae51fb49dc32d8c4f63678eacaf599a2992d09d440d7725187"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-022.txt",
+      "bytes": 7867,
+      "sha256": "d6de90441745ce57f847997ee8a8e09cd59f6424afa60a18b1b984f275f44e8f",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-022/response.txt",
+      "source_sha256": "d6de90441745ce57f847997ee8a8e09cd59f6424afa60a18b1b984f275f44e8f"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-023.txt",
+      "bytes": 9495,
+      "sha256": "af6df2b99878104cd084a8343b658d94ee0d034a9d73a497aac685c6027b75f1",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-023/response.txt",
+      "source_sha256": "af6df2b99878104cd084a8343b658d94ee0d034a9d73a497aac685c6027b75f1"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge/response-024.txt",
+      "bytes": 1232,
+      "sha256": "6682bbf9c6b6e8e4db5627c64eface4cda6aacc47ff52654568c9bb7061a7c46",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/judge/run/batch-024/response.txt",
+      "source_sha256": "6682bbf9c6b6e8e4db5627c64eface4cda6aacc47ff52654568c9bb7061a7c46"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/judge-summary.json",
+      "bytes": 9714,
+      "sha256": "ac109311e4039dfa08473cc74e8ea4b810fa1bc2333c5897b17f5d798b056645",
+      "mode": "0644",
+      "transformation": "select_judge_summary_and_omit_native_usage_attribution",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/results.json",
+      "source_sha256": "0faff49739077b8b6b6e1a1748d364e7e11de4faae003d21a2a068b908a9f90f"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/observations.jsonl",
+      "bytes": 475101,
+      "sha256": "40e0202226424884fbc2b6794592aad1309888568557139c1b5e1870bc683310",
+      "mode": "0644",
+      "transformation": "allowlisted_report_projection_and_generation_fingerprints",
+      "sources": [
+        {
+          "position": 0,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-000/response.body",
+          "source_sha256": "7b6a37a5b4b90c30e5ac00c6c2698c880ec9228b89c07e40c852962e54e7505d",
+          "output_text_sha256": "0886eacaf72ac0f821ba5fa7c5ba8c6f68d3cf5daa45fedf40b4e14bce7dc904"
+        },
+        {
+          "position": 1,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-001/response.body",
+          "source_sha256": "2f7d443c98b5b2ba183b6d530246ad8a0c2ab98a991d43aafb9d775b376a28a2",
+          "output_text_sha256": "d38baba10643e56ad26d4a7c26170708e185a6f9d5019b70f1d80da6961a9c56"
+        },
+        {
+          "position": 2,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-002/response.body",
+          "source_sha256": "52f41596d26205ec9259a51db9533537a3022de35849dd7521c9d8f1350b67fb",
+          "output_text_sha256": "e8478ccfefd7e489e6caf4caf52c136565371eab75502567209a74fee11d162b"
+        },
+        {
+          "position": 3,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-003/response.body",
+          "source_sha256": "aa416a5c6d62d19517b9f0a229060165a2f28bb22d86014154d1ad87027da796",
+          "output_text_sha256": "c614f87561b775cbf82bbf75866fd57f2370d21dd5b5fef57f28d3784debdc92"
+        },
+        {
+          "position": 5,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-005/response.body",
+          "source_sha256": "bba45d5339c33e8c27316deeeaec60381141b6ef101455a31fffcbb407efb8ee",
+          "output_text_sha256": "affd50d8dccd1d414cf2f463139e6acc5604cf2b7f17b0a036f2ca41af191c36"
+        },
+        {
+          "position": 6,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-006/response.body",
+          "source_sha256": "8e9fbf32c15093cca4fb9b0ce32abd18b41a602e0aceb6f050d27dfc72bcea1a",
+          "output_text_sha256": "a42a29861394a13385ac8051affd0e1503d8cc0a40c03c8e620bd45ad494eb55"
+        },
+        {
+          "position": 7,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-007/response.body",
+          "source_sha256": "877f42753923b1bafe5ee4636e3e108d9e81a0ff8115846d53fe64b3789d7522",
+          "output_text_sha256": "3ea8f8193ed603a6e75a1ad521de99b41a3b2254f2c373d4e48fd059703fb975"
+        },
+        {
+          "position": 8,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-008/response.body",
+          "source_sha256": "5017f3c2e9c98383d11a18cd8609a96a2138fc07a2da06041804251983bc1f71",
+          "output_text_sha256": "4f2a5eb94a74f1ede23155fa649d08a9d40701568bfac5f09e49e1e6493ce94e"
+        },
+        {
+          "position": 10,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-010/response.body",
+          "source_sha256": "85843fea253a53d610a61619e0580ae9fd9b2fb8b1958077b0d864d3b4656579",
+          "output_text_sha256": "7b56011dc007616ac07bb7cba55657a63c59672e0fc23897bf586433e35ec006"
+        },
+        {
+          "position": 11,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-011/response.body",
+          "source_sha256": "64a893f813847f3f095d481c2db0c2c27a172b1a694a297c70b2f9e83160ea6e",
+          "output_text_sha256": "b8a620da3439080952534e7b0b3bfdaa3e10d3f37041c8b224231f9ea2bd8166"
+        },
+        {
+          "position": 12,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-012/response.body",
+          "source_sha256": "b006b4f726d91265ee393abe47e34a57518b99518a86b35433a974531d93620f",
+          "output_text_sha256": "dcccf244b4f6ea96a4b88cf106139fd5e37bf5e896eb60a2196e53723ad96c49"
+        },
+        {
+          "position": 13,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-013/response.body",
+          "source_sha256": "bc6e9ddfeeecec52532851e0ecc9da91c1beb9c5439ad78045470cff452ebedc",
+          "output_text_sha256": "bfc6fe9441b0cc50386a60be3747eaac1e903f29621ed78491fde0b3aac25b24"
+        },
+        {
+          "position": 14,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-014/response.body",
+          "source_sha256": "6d2747cec6cfe7cefeb87bbc71f6e51ff054c52f512a1711e8d75a79be5a51d0",
+          "output_text_sha256": "e4cfb4f7da5a379a06aa261bd2780b09a11125ac1e07926cb7d08dda8af10662"
+        },
+        {
+          "position": 15,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-015/response.body",
+          "source_sha256": "b29a676aeec537ff7b04f93815f6d084ee64360a59c79db70bc5ade8af49e267",
+          "output_text_sha256": "0ce2fb3d5f00e96441103ce41aadc6f3fc5ff772baf1d03a4c68477464c6fcc4"
+        },
+        {
+          "position": 17,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-017/response.body",
+          "source_sha256": "0aed59b137e9b7cb000a43b6261677a8cbe0d5c261845682bc42dee1bd86fa50",
+          "output_text_sha256": "6df55dd994660efe1515992112d5e8321478783fd8a0502d14c0fb3247b24eef"
+        },
+        {
+          "position": 18,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-018/response.body",
+          "source_sha256": "0e1b506356082129c6e48ce375817cf8077da4cd07239415264af1c76bb7fa16",
+          "output_text_sha256": "2520256e113375ae04a7a79c8b5bd4219b2d7494d353ea4f64e24f4a746e5f2f"
+        },
+        {
+          "position": 19,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-019/response.body",
+          "source_sha256": "1eaa743a7b88a802a33414f1b586d53cdbef6bba5c1996a27e1f83fc6d7f8300",
+          "output_text_sha256": "44a7fda14b4b7a9aaf5cfd3980ee6b3a82ac5ba024adaceff756f47bab2d8b39"
+        },
+        {
+          "position": 20,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-020/response.body",
+          "source_sha256": "651c43a23e3024244c77ffa2aa6ad50d32fa046833d75bcba927004b16875c2e",
+          "output_text_sha256": "508a43a7e9d1bd03b925ea975dad81f9141756ef7fcc6aab04f6e72d28c5a3cd"
+        },
+        {
+          "position": 21,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-021/response.body",
+          "source_sha256": "f99832cb86cce1ac35382b6fac161a3bff1617f9216f05994907fc11d4be8c3e",
+          "output_text_sha256": "d6dc7186c3bb4af8a0be79aac870fe7de665b429c87ef29f180961dabfc005c8"
+        },
+        {
+          "position": 22,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-022/response.body",
+          "source_sha256": "8c62dd0240337cc971a8c6d894da09134ec3708e073aa3dea9fb41d53855c13b",
+          "output_text_sha256": "ac31f8b1ba4f879cf4ec012b7d11ea10d8d3064c05a824126c34ed4fa5b9af58"
+        },
+        {
+          "position": 23,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-023/response.body",
+          "source_sha256": "3c41433cd5326909290724501d03cc17c4934e3bab7b006cdd62d5998a2dedf1",
+          "output_text_sha256": "4a23b81eded1f37e42a1f4559144b67128693217aa507caa57376240efbef745"
+        },
+        {
+          "position": 24,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-024/response.body",
+          "source_sha256": "01de4e7d47fd15cf1effe2ba474c7e68d6c243b5614358d3e132dbb5c288efe5",
+          "output_text_sha256": "958e598e94f1b4851217597b9275af61039e023e16d11574f8b37359b896bacb"
+        },
+        {
+          "position": 25,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-025/response.body",
+          "source_sha256": "799dc204d150c0af435ac022ebb91219e389af53c1692301c875b8b640dcd193",
+          "output_text_sha256": "fac877bbc373c02b846b579fcc2a192c6ef6c9a099ad8151aa5345a8ab895b8c"
+        },
+        {
+          "position": 26,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-026/response.body",
+          "source_sha256": "0b17f6b453a55a4379c2338daf4561fcbe6d68bd23bc17a17c7140bf9e515412",
+          "output_text_sha256": "e07ab5536f570aa826bcac683e02e3bfb150e9b9aaac58a8c60264da5871ac42"
+        },
+        {
+          "position": 27,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-027/response.body",
+          "source_sha256": "899b873316e11d197282c2c5a62ae5cc8cd670a468d97800e81250f78a5ba561",
+          "output_text_sha256": "05ace5d0ea8f3001f98b05f19abfc1a410bf07d9a34f236cce5ab5ced8f6f15d"
+        },
+        {
+          "position": 28,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-028/response.body",
+          "source_sha256": "47cf31c9f800195403671a795dda911469868a5d33eef4107a8f885fd1a8a2a6",
+          "output_text_sha256": "e8073e9c421d28760906721b3acc7235cff6386557a64b74b56f30323254f844"
+        },
+        {
+          "position": 29,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-029/response.body",
+          "source_sha256": "96dbf63c7d0778631c61152b470b046cc6359c9b47b1665079418b2130a4c48f",
+          "output_text_sha256": "d04b286c5a7f29e215b7ccc3d9aa95ee7438e7e6de17d49abfaba3935fba0419"
+        },
+        {
+          "position": 30,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-030/response.body",
+          "source_sha256": "a53ddcd0fead298edce1a0638aff31f78af3ec90dd519cd5c35d872ffd03dc83",
+          "output_text_sha256": "58139365c03e347d674a2f38e629441d55cfafa0fe564b7190ec3aebd5860597"
+        },
+        {
+          "position": 31,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-031/response.body",
+          "source_sha256": "4514442a5777c95740ad50cbb50f10bcb49c63eb2021e590e2cafe01c7accb93",
+          "output_text_sha256": "e8073e9c421d28760906721b3acc7235cff6386557a64b74b56f30323254f844"
+        },
+        {
+          "position": 32,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-032/response.body",
+          "source_sha256": "c01a618fc6db484018638985b6885ce51256854c87beabdf1b8ebd630a8ad415",
+          "output_text_sha256": "1834cf8fed7f4eb112557e7d812dba2de8e03e5156a8c700d01c9959969ea44c"
+        },
+        {
+          "position": 33,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-033/response.body",
+          "source_sha256": "c03a379bf414734841e4e1775e230df5786a00a249b40af06aa6bc81c56dc858",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 34,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-034/response.body",
+          "source_sha256": "ded9c4eb8b1318767de051e658eaf2860420eed8fef9221e5ca67aabe77aa0e3",
+          "output_text_sha256": "9e41eab29e1aff601925102fa13cf31bb8325265009cc1a538b0dd1bb9e275f6"
+        },
+        {
+          "position": 35,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-035/response.body",
+          "source_sha256": "1715c4366dc6f18b19caf304384e4de01c802b1e2492d3e14a352fabf5585d5e",
+          "output_text_sha256": "63bdc7a1662ddd82f5a10e03ca174949c71c3f20f443a6b2922eb73a8f74a298"
+        },
+        {
+          "position": 36,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-036/response.body",
+          "source_sha256": "f389ea60203d361fecb2faaa9f06ce206390c3bd1ced2ee20a1d6e65a13eb5d9",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 37,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-037/response.body",
+          "source_sha256": "b68d8e3bd71587b43af720f08a5964c7be954ff7aa7f9825b7c5dbf1905a9a29",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 38,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-038/response.body",
+          "source_sha256": "85e8156468c0bd0454f26bf65d8839f7b22b174815446cec7f02516ca72b52cf",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 39,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-039/response.body",
+          "source_sha256": "fb57087346385015f55d21821242d123981f26d0b9a5cf67b177513db6836570",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 40,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-040/response.body",
+          "source_sha256": "b71802ae0495a2b3c20ca0949dfb2f0be705d85270bde92bd191a13ee646dbe0",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 41,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-041/response.body",
+          "source_sha256": "9357c9f2c085375758df49ab50bcde6d2f360aa8f1e2de92ca78ad5efbd598b0",
+          "output_text_sha256": "d9634ac21eed1c7705fad1b5dcfca1edbcb3712012078df3f8b411105eead2f2"
+        },
+        {
+          "position": 42,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-042/response.body",
+          "source_sha256": "00e9b6793ee3d0859b73594f46e4d8c27a1be42cff893eb90ee5b0f12ff19205",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 43,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-043/response.body",
+          "source_sha256": "8a8b5f159389dce02d13af0da9dfd6d22ed082978bc880583c72270ba9f0b93b",
+          "output_text_sha256": "85269e7fa61d73aa0bbbd899316b2b5f7d77ffa89c4e8180f13b4076a53d6922"
+        },
+        {
+          "position": 44,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-044/response.body",
+          "source_sha256": "31e826505d7ccebe152aafe9bb9e03248bf9089767516380e7e02e038d817626",
+          "output_text_sha256": "9dd117ca7e3e5c2880e160f0764f87bce999fee5de45caee898df8fe96fa5299"
+        },
+        {
+          "position": 45,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-045/response.body",
+          "source_sha256": "33748855a0d89baaebf87bf1a5a9e8dc5756b0b296d24147e1a28e52e90b4b0c",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 46,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-046/response.body",
+          "source_sha256": "d9017d3ce916705b67cd238694c9a393a7bb32c43e7e9c88d255ca251122da9b",
+          "output_text_sha256": "d9634ac21eed1c7705fad1b5dcfca1edbcb3712012078df3f8b411105eead2f2"
+        },
+        {
+          "position": 47,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-047/response.body",
+          "source_sha256": "f77dd2f85524b5dc71066250a24bfa3ca855895b2e1d90502f5081c3e977543e",
+          "output_text_sha256": "23707e05bf9e90d98ac259b6dff822379d35839ee08a6adbfe192d98a19dfdae"
+        },
+        {
+          "position": 48,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-048/response.body",
+          "source_sha256": "d3b2bad7b2cccacbc0ca9e471b1a7382fa1abb6eddb366a906a4138121288c19",
+          "output_text_sha256": "60af7607734bcd9b06d343241e9a3aa219e3e89f1d5391964ef8de8705e4f521"
+        },
+        {
+          "position": 49,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-049/response.body",
+          "source_sha256": "3a7ed48e2f58b3334ae11cc37a13bdcc4f9be4db577a8eaeebb8009da173c406",
+          "output_text_sha256": "d9634ac21eed1c7705fad1b5dcfca1edbcb3712012078df3f8b411105eead2f2"
+        },
+        {
+          "position": 50,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-050/response.body",
+          "source_sha256": "f165d9c13848ffde121755a02482436fbb83e0fb3a28f6254d274781fd30aca0",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 51,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-051/response.body",
+          "source_sha256": "585cdb98a9e4b9e38a0e3c933f7053b7a3c0ef3173895f5a65095a2a58e55a36",
+          "output_text_sha256": "7975137dce6422c48bbe02eacd9b338816419a0551af92e2f614335250fcdc1e"
+        },
+        {
+          "position": 52,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-052/response.body",
+          "source_sha256": "36a2906641d7e8d2e92b64dba2248cb69cf2232d9d72a35065ae4fa85e3715f5",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 53,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-053/response.body",
+          "source_sha256": "b857560acd486954ba27d19fbe6b54494b997028ac4b4bc6d1a2fe0cdf31876a",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 54,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-054/response.body",
+          "source_sha256": "07264b8bb722287ecf93f1ba19ab0002ae0cb3e99b09d515f90477343a847921",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 55,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-055/response.body",
+          "source_sha256": "ee96f0c8e32d6878f94bdb01ef8c28ea0aa9b3f1e36386ff8c4d12fbf7ac3fc7",
+          "output_text_sha256": "3f6e60ae7f01a12af7b35904e0651ef49c628ca84856318662452fab2cef480e"
+        },
+        {
+          "position": 56,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-056/response.body",
+          "source_sha256": "d424673a64be194ffa6f93b949a51726893aa31a8a2f4e85a3f706cc384d76a4",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 57,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-057/response.body",
+          "source_sha256": "c8fd18e5d404d52c26965bbaae9f33f026c95234812cca81ac84796a38c9d1d4",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 58,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-058/response.body",
+          "source_sha256": "9df0aabe91e7d6931e1929763cba365c93a1d4d2808e88062f313afc4717b9f5",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 59,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-059/response.body",
+          "source_sha256": "eb95f53e6e0d3c7a54ce895b3bee1815a50e675b56c0e9dc6cb7a08731f811bf",
+          "output_text_sha256": "14eb9a77b0becbb5237bbc8b420466d64b0e2480da10a91bb37c1db78835973c"
+        },
+        {
+          "position": 60,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-060/response.body",
+          "source_sha256": "199f84b8de7bf125a2d4abb7a261f4260a47ee52559f0ef224300fd3321a6eb2",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 61,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-061/response.body",
+          "source_sha256": "d6c8c19416197888af48736823e2de69055d8b949c9fe61e954221465ea5737d",
+          "output_text_sha256": "d9634ac21eed1c7705fad1b5dcfca1edbcb3712012078df3f8b411105eead2f2"
+        },
+        {
+          "position": 62,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-062/response.body",
+          "source_sha256": "9d31b7180f1e11215ed87818deefe4bc059ac1abea171aebec05d099b0b436fd",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 63,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-063/response.body",
+          "source_sha256": "6e7d5c1dabc8ba662f9bcaabc067fa959860a244778842d65a61da489f49a079",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 64,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-064/response.body",
+          "source_sha256": "61648f778b5dbe33be7e530b4bc462263df63080d454d74e01989d59e641fa4c",
+          "output_text_sha256": "8843ae31d27ba8eec19cbf83f93fb9a20d250c8830dda6998b4071f426f682c4"
+        },
+        {
+          "position": 65,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-065/response.body",
+          "source_sha256": "14956d6b95a591b90b79d3a662eae594a30bbe32c88142e8e981accfd1d70d3a",
+          "output_text_sha256": "71efbdff5f5bd31d38be8e045847beb09f9e77ef5d9207fabc6acba313862511"
+        },
+        {
+          "position": 66,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-066/response.body",
+          "source_sha256": "672840793832db0be1f153b2b8981d88f9cc06c63597f4719cc9b69edf4961ff",
+          "output_text_sha256": "d1984e2cc8cc3315f0d3a6d9d1baca5fbd6e5b8b54621479c30280ddcfb48154"
+        },
+        {
+          "position": 67,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-067/response.body",
+          "source_sha256": "efc08d786d31679a925d67d735b5f2ac2815d9725deb93accbe0ed54fe703acc",
+          "output_text_sha256": "c3eb0b4a0ed95fd1980e3aa823f655dd0a408eb8a34ab632ff3714b74840c9b0"
+        },
+        {
+          "position": 68,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-068/response.body",
+          "source_sha256": "9f5a5c7a441bf774b858782914d461af3e9cda5655d7f4279621fc96274dadb6",
+          "output_text_sha256": "b7714e3fc624339f22a532c190e98784cab1814cd7d6ff6ec90a4a0e9caebc30"
+        },
+        {
+          "position": 69,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-069/response.body",
+          "source_sha256": "72cc6419828c3355901e03510722f9d4ccb13e7b07115b1989ba14f78851aa7b",
+          "output_text_sha256": "9e41eab29e1aff601925102fa13cf31bb8325265009cc1a538b0dd1bb9e275f6"
+        },
+        {
+          "position": 71,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-071/response.body",
+          "source_sha256": "09f4f4eba38ff7fea99a0c7594fadb793642ae1187682159ba8090755ede19ee",
+          "output_text_sha256": "7da3b65103642887b5c018b683b77f6fa84bb9d82e5c7b1fd0024baa4bd28946"
+        },
+        {
+          "position": 72,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-072/response.body",
+          "source_sha256": "f74d9b86b537715acb50149869bf75054f92ae96f8ddee351f5d37bdcf0439ea",
+          "output_text_sha256": "17a1a6cccb24aa19f5939752f2520585d6c959a1a6292ff3b3b902d3d311f575"
+        },
+        {
+          "position": 74,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-074/response.body",
+          "source_sha256": "5c4f3ee5915047c1efea61e8ef966467cc6b66993140b2f65a77610a2c5f244d",
+          "output_text_sha256": "17001dddba74006746f4e74c322f2b77c1b780264d5089c463f571174da527c6"
+        },
+        {
+          "position": 75,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-075/response.body",
+          "source_sha256": "80b291db01b83d0b434c44ab2c9da06b60d29b04386f820381c09da3f370e073",
+          "output_text_sha256": "36168805f028dd777f7736a5977c3cff4e5f9cd6f907f8e878feca962e477b47"
+        },
+        {
+          "position": 76,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-076/response.body",
+          "source_sha256": "7170c78550b78cf1da54921084ed730270c83428c42f5bb836fa0a2ac8d506ed",
+          "output_text_sha256": "a0ee80bf5afe5b91dd8b1b14ee95952d8687440ba2eb2dd5aa50a475c35a9cd4"
+        },
+        {
+          "position": 77,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-077/response.body",
+          "source_sha256": "1dc7048b84a9fff36ff7f9ff1d2845ad9ae99c872ca98de58ff16b0d293b4057",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 78,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-078/response.body",
+          "source_sha256": "fa61ee09be36f457a4897e46db02446fd03d7f9e6b8fd5e4e95c5919daba81c9",
+          "output_text_sha256": "f9ea65de0d19a47ce621905c0486d5e00f5bdf238aaa39244f4bc6915003ac7e"
+        },
+        {
+          "position": 79,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-079/response.body",
+          "source_sha256": "d20cbd348dd769f989e8b0256a66ec3ae44b28a21b08b783acb6a4e56d453a01",
+          "output_text_sha256": "03f1e45e7e0667e0ca96b1a7bb4969e90d4ac7bcc5848b21466d590c9ff8466f"
+        },
+        {
+          "position": 80,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-080/response.body",
+          "source_sha256": "5f6fcfa3cd04ccbb8957ec69e373fa5fa92fbbe97fb5e0193f8cdeda717a9389",
+          "output_text_sha256": "9bd866e981fb43443d03031deda33beaa02f9e762a0bba6710ee556b89005f38"
+        },
+        {
+          "position": 81,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-081/response.body",
+          "source_sha256": "5fe359bce697dda792df609074af5b403d49d1a179ee140c385eef9c0a75e0b2",
+          "output_text_sha256": "d0f6ad46105f723bc96485fb578b6c7431d69d1b04a269d1f2044705f9921afe"
+        },
+        {
+          "position": 82,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-082/response.body",
+          "source_sha256": "b8dd35121c7dd669be52c90edd7f373b79a32b510fe445264ffae2cfc056252e",
+          "output_text_sha256": "97d6d13b7c9929b6bb33f267198b8701d7a626175e98a95b320c3e2795904791"
+        },
+        {
+          "position": 83,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-083/response.body",
+          "source_sha256": "8812234821ba5b850f7c6e10df8328095270d1e9ff00736fe38d7e17135ad6d2",
+          "output_text_sha256": "fd78bd86eaa97265876e06640b15447d55ba1077ea1ac6aa166f437cc5140ccd"
+        },
+        {
+          "position": 84,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-084/response.body",
+          "source_sha256": "d6b8190130d2c0bd7c0c89e989c6dea7aa9a4417457d8c663ebd6dd535d898c7",
+          "output_text_sha256": "bbc620f70832f27e65cf90f9808236e63aca9e1ee4965ba5fe36e05abf02f262"
+        },
+        {
+          "position": 85,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-085/response.body",
+          "source_sha256": "42deecae86d1e8f6562601e9aef08592212a1bb2682b2f8a4036bcf19884d80f",
+          "output_text_sha256": "bcb05adfa9acac1a12737335573fcb7303e3b6e3fc0bcc398f6eeac056268f5e"
+        },
+        {
+          "position": 86,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-086/response.body",
+          "source_sha256": "1ca2d300602e53f70aaf38855a2959319c1e35c0a3f9f204e328ef3e736cfde6",
+          "output_text_sha256": "8fe3713890ddc4d10a9f47587399814d4afd627ed78eb27ececf9ba41c80822c"
+        },
+        {
+          "position": 87,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-087/response.body",
+          "source_sha256": "eac786a20b7f44fc6e81233168cc9d051434de8ea9b3be9315443f1c9e465cc5",
+          "output_text_sha256": "731db22856e3759b5237b0bdb501987b8bfa184c10a713e12781c70e9a756756"
+        },
+        {
+          "position": 88,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-088/response.body",
+          "source_sha256": "0422e2622d8e996f345afc20c6042ff9e843aabc3671c77313787b85503300f2",
+          "output_text_sha256": "f99d9467fee75ac93cb4d28161c76cf8662326c68b600e2e2b9a3126b826607a"
+        },
+        {
+          "position": 89,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-089/response.body",
+          "source_sha256": "361b18470051131076d4d3a816d581df05c1ac69d853070bce5f97793a7a871b",
+          "output_text_sha256": "e2a97262bcca23d757ca38973ff235e3f8e41f59651cf32d0a5f63d7ca75f86c"
+        },
+        {
+          "position": 90,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-090/response.body",
+          "source_sha256": "6138c1b23998526a9e94723c8750c456c524ee2a1c819da115a796a8245329c2",
+          "output_text_sha256": "91d049c847f2dd30f5a7097677c2516ad99007f913633e57a89cffb32ebd617c"
+        },
+        {
+          "position": 91,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-091/response.body",
+          "source_sha256": "799c7d596a270ceca4cb1d6aaee2605b6c239adc14eea9bb94b73b06455aca86",
+          "output_text_sha256": "4b3462a0b020a85ee0bb5598c7c85e508815e1b533dc85e55acf43b4367145fd"
+        },
+        {
+          "position": 92,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-092/response.body",
+          "source_sha256": "fb9bddca804a42464535e00b0fd0ffd9e6875ee515fdf84aadf4546513522bb3",
+          "output_text_sha256": "568b63681d5e5270ae6e6a11670546e702e862be50f62e3860b7f6a78cc2bcb7"
+        },
+        {
+          "position": 93,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-093/response.body",
+          "source_sha256": "2aba65167e430c16b6f8afc24ed1c95374b5a08ec55544a5283dee6ad3c79d61",
+          "output_text_sha256": "603b4ec7887dbdc6aa2841288bf042fc51c8d2c11f035304145841d886a80b43"
+        },
+        {
+          "position": 94,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-094/response.body",
+          "source_sha256": "f347e41e304c6c284f112d7f2bfb49fe48fdfe1995f5a41b612f873605856d0c",
+          "output_text_sha256": "ec2b0fc01af47de863bad4cdac23c2a1bba10d3351975df548f38be091b45472"
+        },
+        {
+          "position": 95,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-095/response.body",
+          "source_sha256": "999205c942733439bb09442c5d4490acffd7164a799cb52fdf214b0098b8cc34",
+          "output_text_sha256": "044f1e55114df5a439513b0f66c1c97fca4e3c7c4dcd02d9eee6727badebd853"
+        },
+        {
+          "position": 96,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-096/response.body",
+          "source_sha256": "669ed5221ebb5590615ff42526e44abdd85dcd2b29393bda633c0170039d02fa",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 97,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-097/response.body",
+          "source_sha256": "2e2d859421f1f4a93acb81caebd1f9ca642f6e15e28f8d1fa9fba6bced00a472",
+          "output_text_sha256": "10f509ef5ce88c7bf7c372f6785a5038637ed5c45fe90e364ea6e6a395544f85"
+        },
+        {
+          "position": 98,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-098/response.body",
+          "source_sha256": "1c4596fd8c234e9140fbcff0baa71574d6c645b90c6b621449fe2b4657fa3475",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 99,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-099/response.body",
+          "source_sha256": "ed48227eb2019b46e6e3201a622a5f875ccdf7bbcab49a51ca565f22a01db889",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 100,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-100/response.body",
+          "source_sha256": "d90dbeeaeb9fc3264f4123e330a7314caf8af09a1eedbb3c58fa160a27496396",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 101,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-101/response.body",
+          "source_sha256": "8870090d680da6ebd72cd75d8eb026d8973e22ab0c2744c6dfc2c3f95e9aee0f",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 102,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-102/response.body",
+          "source_sha256": "1230452ab16587534ed89e19a72bf8ee20d268d8f2e76bd2eac46627860282ab",
+          "output_text_sha256": "e24581dc5184b6d5067f822217682c86959d879913b96e186f3f4e5893ceccc0"
+        },
+        {
+          "position": 103,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-103/response.body",
+          "source_sha256": "127520e01921d61f3f85a0957cd668893b0d000dd92f5fe3499d62845b34f5ec",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 104,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-104/response.body",
+          "source_sha256": "07a13a7e7f8d8e144e1ac2ee2f29ac3abc32bf415f8e30cbcce04592e039c1f9",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 105,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-105/response.body",
+          "source_sha256": "6cf4b632c95abc9f52c21077f574588c889c1c15bdf2c818dfef31240c036253",
+          "output_text_sha256": "1958b3450025c4b24f0d8c8405ea0e6c84fdb1944dbef2bd1496f712b2ec73cc"
+        },
+        {
+          "position": 106,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-106/response.body",
+          "source_sha256": "f4fddc02a8c5eec08da4a8463280ae1359e4e8e8369794786ce3886e7fd4fd47",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 107,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-107/response.body",
+          "source_sha256": "873335cfd56b3f3bf60a3f6055742187abb4fa07207cdd6c129e9db993930887",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 108,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-108/response.body",
+          "source_sha256": "d899239dc37a802bacfa63a4e37759dc70a3272b98008706c3c6b74843b95978",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 109,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-109/response.body",
+          "source_sha256": "d17fdab03abe7af843e2e17ad14f452c8950cd9cc0695023b96003ce97f614f2",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 110,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-110/response.body",
+          "source_sha256": "9442b4f6f07a328d59de4e166a15ddcc1e0fbc5f2a39aa9aa4cf158d7448d536",
+          "output_text_sha256": "d9634ac21eed1c7705fad1b5dcfca1edbcb3712012078df3f8b411105eead2f2"
+        },
+        {
+          "position": 111,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-111/response.body",
+          "source_sha256": "709db24e13373d85740374778ca41009fa97aec5586ddaf73b67b7f570f0db6b",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 112,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-112/response.body",
+          "source_sha256": "d3ec39072de24490c704722005e36e332d78876325b7503f10e087eb4e22f601",
+          "output_text_sha256": "e96cda5ab0be072121927834ad9df1d8624da3c00f46230a4c4a0105374102ab"
+        },
+        {
+          "position": 113,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-113/response.body",
+          "source_sha256": "d6fc0ec23de56d633378db9dba66c0759260b294ccffe3e6b8fb4f82f38c7518",
+          "output_text_sha256": "ba2166d78443c01d2ed5512d09ff40b075e84090507c6234c5530e974d406680"
+        },
+        {
+          "position": 114,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-114/response.body",
+          "source_sha256": "1c212c7cc1e0855f494b8933383a6a04bd7e7712fb8c0fc36ca5d9a8b152ba38",
+          "output_text_sha256": "0b962a0cd04e50cdb4aa99a01057a49f5edaff3528df0afd3d9b03d38a7e7265"
+        },
+        {
+          "position": 115,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-115/response.body",
+          "source_sha256": "94d06688b9ddd29869f844ad5855f09cab46c9148ea5a954683ac1482d68b977",
+          "output_text_sha256": "fdd74d2e69ae5f86bf65c9fe4efb6e4ed1a9d7f4191db0a98b0bae1d1450581b"
+        },
+        {
+          "position": 116,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-116/response.body",
+          "source_sha256": "507137da12a6d7e1027971f12d9728b9c915e2c53f67ba64e57665b6d59c9a82",
+          "output_text_sha256": "9fb14b5ca37a8d141b88bff782d8c3effeb56c6b0e530245cdab1ea3e0b62b28"
+        },
+        {
+          "position": 117,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-117/response.body",
+          "source_sha256": "cfbe7ffc507ed29c7173c557660f82b3b63aef02c793924321c17d598dc4eeb4",
+          "output_text_sha256": "e70b42c87d436a1ea8fb9883ddd597ee248b7fd7c46267f3639d540b7de12a86"
+        },
+        {
+          "position": 118,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-118/response.body",
+          "source_sha256": "449809edf0570d151bc0f93a725812c79bfba46705ff25926fcce408706e2772",
+          "output_text_sha256": "e70b42c87d436a1ea8fb9883ddd597ee248b7fd7c46267f3639d540b7de12a86"
+        },
+        {
+          "position": 119,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-119/response.body",
+          "source_sha256": "3118d647eaeebd6f61b9d82980f8f730367fd4ab31d87cc24d42a6d11f29fd0f",
+          "output_text_sha256": "3087e61df6bd6968f0c06d3bb9bc4c26cf08ad470fd5da4e6cc776c2a635939c"
+        },
+        {
+          "position": 120,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-120/response.body",
+          "source_sha256": "ccb3e280b36c7fb1eaad98714a137133e46fadfd22d707d42d3430f21a93d8e2",
+          "output_text_sha256": "dfe5f1f76e97ecde41daf2b579c998ba744aa48864246e44a056e72d44f4cf56"
+        },
+        {
+          "position": 121,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-121/response.body",
+          "source_sha256": "91d250307240bc76027ecf11465c57189e5b575e1886971fe65905818c4d445e",
+          "output_text_sha256": "bb4cea129f38743c7e4138b80a5138ab0ff12db25e8649b067beb79d5c2538bb"
+        },
+        {
+          "position": 122,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-122/response.body",
+          "source_sha256": "40fa38db21d81451dce330a422e6792d5848db5f76be99ccb70ffa0e40c97cce",
+          "output_text_sha256": "76e9fb118dd17c87268d5109bbe06175f4d830abfb979b68a8dcbd7e3f7dbd67"
+        },
+        {
+          "position": 123,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-123/response.body",
+          "source_sha256": "474e063ee010b6f65fb64cb0cb007debbe8b476395771d98b3994181f5539922",
+          "output_text_sha256": "d807f9dea8c75c1b4d050f7230be3238157ff74ab302569c14a248557e3fe5e7"
+        },
+        {
+          "position": 124,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-124/response.body",
+          "source_sha256": "94dd0e85896a0a039d4ad2bdce4a8578adec0f8cf204fcc10a2c81142d78f69b",
+          "output_text_sha256": "682ac516bc6cdfa1d27e95c75bef4b0d173aff4ac387f15bee39f3ae8ba40335"
+        },
+        {
+          "position": 125,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-125/response.body",
+          "source_sha256": "aa083fa48eaaa190f3363a5a31e036907de7a3f0fba5a63eeae9f1f12726dcb0",
+          "output_text_sha256": "0c5ba357ae993050478b553b06b65a5792918ed556f54a4735c05ab763a1b51d"
+        },
+        {
+          "position": 126,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-126/response.body",
+          "source_sha256": "7174ff6966b8a49b1b2f1cd98bc0adc328a1312a964aee0d430f3e9873d574ea",
+          "output_text_sha256": "75f45725dbcd95a5ee4ebdcb0d818ad47aa0a01562b9c1221f7b50132e6a6f45"
+        },
+        {
+          "position": 127,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-127/response.body",
+          "source_sha256": "0e313f833ff0ebac5586ae2ad19a629b7c6373a6e011296f234c344a7603fb63",
+          "output_text_sha256": "0a5ad3e6e42bd1d6686b7a7a3a35c6b33655c4a0c42b68924bf6ad5c3db751d2"
+        },
+        {
+          "position": 128,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-128/response.body",
+          "source_sha256": "41113393d91799cc979152330e1071e12d0a3e8d1e0b7f03acd8359054ba43c9",
+          "output_text_sha256": "b2611dfef6411738b2cf7ebb5143dfa96ef4950767a607ec1b38ebc623ebb7f5"
+        },
+        {
+          "position": 129,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-129/response.body",
+          "source_sha256": "8c085bd25e865ac02e69dcae06ee9401f06e04bd1ce81567432712766a2803f0",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 130,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-130/response.body",
+          "source_sha256": "615b46b01620f1e549e38befa0d7f5cf0697f3a8e4ed8109a40728461f584c21",
+          "output_text_sha256": "a268db11389d6d5fa08ecd3721c605346704d8198c387df19721a35d87a071fd"
+        },
+        {
+          "position": 131,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-131/response.body",
+          "source_sha256": "8f37ab0da18ee9f1beedfff4e90e075752715e3f85c8ffabd310ef73cd015b00",
+          "output_text_sha256": "2453f2456dec3f15806023d74536a7a39349cef6711cc5cff97acd2efb0ed475"
+        },
+        {
+          "position": 132,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-132/response.body",
+          "source_sha256": "0887fa9b53ef218e585b818b33cee387763538a3c3401417f6a43084f91cab48",
+          "output_text_sha256": "16ab98f3a369f6016b510831c02cd13334712b671c0f0ba66b7ab6347f01d2bc"
+        },
+        {
+          "position": 133,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-133/response.body",
+          "source_sha256": "11eb043244e02b17aee305cf08423903bc1c11ea28182a14e60d5fa0fdb223df",
+          "output_text_sha256": "2ea1f83e4e8106747c95732c7708de818c1b17d999215b60e6d15ed4b11f97fe"
+        },
+        {
+          "position": 134,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-134/response.body",
+          "source_sha256": "080e14e8d136e4992944cdd573657b2a6c7d15fb0b5e94e54d4b3326586c6d90",
+          "output_text_sha256": "a46ffd2e42e48f558b014ebb4b7887d054c711b70854694701d4aefbeff92626"
+        },
+        {
+          "position": 135,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-135/response.body",
+          "source_sha256": "c1ba1a154b5bac87699139a4c60ddb7d92ecf82fe8419c3771d0c150d0f5544a",
+          "output_text_sha256": "6f3e5c15aeddaeb49c124d3a6782418b60962019707fcf681d7ffbe94044159b"
+        },
+        {
+          "position": 136,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-136/response.body",
+          "source_sha256": "3cdeed861d66999e90a4c85868fd9299d4a069bc379d2ffdbfc5104ef12c8716",
+          "output_text_sha256": "e029ea1b3c32a1a30630511f5e53f35f4791c15526741383727666306deed8d7"
+        },
+        {
+          "position": 137,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-137/response.body",
+          "source_sha256": "24e5bdaee32c7295ad63dbc8f0269e176a2cd76b83a8510c48908e529cb3b700",
+          "output_text_sha256": "890ec33230b96e1d26faa2a1f4fc4150ae9c6e4f7c5f5f75c75926882ca2b4d1"
+        },
+        {
+          "position": 138,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-138/response.body",
+          "source_sha256": "4ca45260acd941f689bd7cd80051ffe68ac6325583101b66bfefea1d0099ffda",
+          "output_text_sha256": "e503d2d8ed64bfd7ab55844df6c2a412fa405bee0f6c9a41c53567d21bb7a3fd"
+        },
+        {
+          "position": 139,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-139/response.body",
+          "source_sha256": "f6d42c7c24a1a401a8a6a1e6c69ffa2b45c911bf49b196ff23e4834e70e412c9",
+          "output_text_sha256": "49a250d157ee4cf2a5236a1b2b2aee148ac985a47340fec96e3708c45e8d9289"
+        },
+        {
+          "position": 140,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-140/response.body",
+          "source_sha256": "d8c72d9708887e24b8c7a3bdc5ae3fb116e3fd65c3b60a41db081baf60037dea",
+          "output_text_sha256": "9f4e5eb019bdeb9a9e75b3a18135f73b82a2c086b39ecce3ad9bd6a51c76fc21"
+        },
+        {
+          "position": 141,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-141/response.body",
+          "source_sha256": "2b7920cae4d3edc1bcefef962a28a1b5108ec20955c390b4863a087a90bb2672",
+          "output_text_sha256": "56aa7808b7ca3ad7234bf05af8eaf2cebe37917fc15ae05d10021659fbf2588f"
+        },
+        {
+          "position": 142,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-142/response.body",
+          "source_sha256": "8bf6029ac0b1937ec9485f7e27261a4fe978003ef43c83ef0b683c1e17f41a20",
+          "output_text_sha256": "546dc617cb149f772aff525d9928b4b41953facf936dd421c93f20b13f9f06bb"
+        },
+        {
+          "position": 143,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-143/response.body",
+          "source_sha256": "94cc8864b87ef7dc7a5188ed615caeb7bebb0d3c969034ff94e99dc9ab70aeef",
+          "output_text_sha256": "6e4688bcb20af22a44a84f4e39389ae7afca7a70dc39016d8847fc762bd826a9"
+        },
+        {
+          "position": 144,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-144/response.body",
+          "source_sha256": "ee26890cc773df379b394fdb243670d021eac5a67010a64b277e51db1e038f6c",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 145,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-145/response.body",
+          "source_sha256": "b01278b37767e71c63b7048fac8bb79a9db79fde8a71ca3bee483849d6e038c8",
+          "output_text_sha256": "9e41eab29e1aff601925102fa13cf31bb8325265009cc1a538b0dd1bb9e275f6"
+        },
+        {
+          "position": 146,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-146/response.body",
+          "source_sha256": "0d82fbd92eee518676c38d9de5e63f5f3366ed2750cc5de2f8c0fc4dd0e5afb1",
+          "output_text_sha256": "d9634ac21eed1c7705fad1b5dcfca1edbcb3712012078df3f8b411105eead2f2"
+        },
+        {
+          "position": 147,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-147/response.body",
+          "source_sha256": "1f86c5ad5a9f84550607d07ea9527a1267ae8f0b1aa13a6707423309d43e35c4",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 148,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-148/response.body",
+          "source_sha256": "15e36964ed2371598a71362c89f1fa6a0b150fd2962f37feee283f0cf4965ef1",
+          "output_text_sha256": "14eb9a77b0becbb5237bbc8b420466d64b0e2480da10a91bb37c1db78835973c"
+        },
+        {
+          "position": 149,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-149/response.body",
+          "source_sha256": "af0a7744375d827cb575e94ab561c6b8925d57dd520347bee530d69e7e269073",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 150,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-150/response.body",
+          "source_sha256": "507157bf1aee4f37718b0d297de5db449c94347c2d83a646200145cc7d168096",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 151,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-151/response.body",
+          "source_sha256": "c6fc4a6106b349e4ef67ca4d7c314454f7a641e0fafa553246aae48edb698b61",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 152,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-152/response.body",
+          "source_sha256": "34154e5fb28d99ef0d0190ce275ad1b918f1e4f68edfdf9a182e4ef0dcff20d4",
+          "output_text_sha256": "14eb9a77b0becbb5237bbc8b420466d64b0e2480da10a91bb37c1db78835973c"
+        },
+        {
+          "position": 153,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-153/response.body",
+          "source_sha256": "05b840aab7f8bb9502ba94d077df4a6f31e2f86c872af3b5ce24d2a6c6cf9078",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 154,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-154/response.body",
+          "source_sha256": "2aabdb7bb7c4b8a7b1b0680eac14d00d2615538720151ed100e460f4c0a36726",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 155,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-155/response.body",
+          "source_sha256": "c47ba6a101489c0b6ad44115c3d8f7c8a942532d87d3c9d07da663e90b8102f2",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 156,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-156/response.body",
+          "source_sha256": "42c689cf82e99af557b7991da563b1f60bdfb91441fe58f4f5aa663ce681a359",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 157,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-157/response.body",
+          "source_sha256": "fb353f92b47c462aaf2ff22f00c4f64755cd92d5da92c2f50023ddc1493c9df2",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 158,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-158/response.body",
+          "source_sha256": "fdca0003cb17a30c4eea13709d9794165922e4295797bfddca000c4b116a13f6",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 159,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-159/response.body",
+          "source_sha256": "5c24c2f5518ffa784469b1443da653cd7bd66fee5146ef2fc30b55ee8b486d27",
+          "output_text_sha256": "414a5846491a2d12fd5356f559d018a0c2b98dbf468097a946eea2231a2bbc8e"
+        },
+        {
+          "position": 160,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-160/response.body",
+          "source_sha256": "207baf021544c1ab6a0776f95b53c60be2488e2d589c23631f9f027f96f03b3a",
+          "output_text_sha256": "698991774b201e1800cdbb79f15b922fe0089c8b08b729a5223d2e3ae52d1af3"
+        },
+        {
+          "position": 161,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-161/response.body",
+          "source_sha256": "274b2c70925e5ca442b97a8b03556bba6cf0b6586ed21959f37ad22ce34aced4",
+          "output_text_sha256": "4db1490ca57ddf3e35d14cb749f051530304e50b4cd37f99b22aa6916a0076fb"
+        },
+        {
+          "position": 162,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-162/response.body",
+          "source_sha256": "56f8730e3dd55b1dac74423c59ca7b08b2481edf1f3cabc91846d450fdcf09ed",
+          "output_text_sha256": "26cc7317a32a77b7720e64d074f62c94e00309d930b39631ef92bba0d9bd620b"
+        },
+        {
+          "position": 163,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-163/response.body",
+          "source_sha256": "a4538a2c7665e0619557c10b71bbc2220e451003f191460bb392fe8257b75495",
+          "output_text_sha256": "3db5615e3702c6877bcd5181ac56016a14f4ec0252b43139d7103d489ed01630"
+        },
+        {
+          "position": 164,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-164/response.body",
+          "source_sha256": "bc9e344da79aa7ed00ee25ec7c6a11ff998fbd5a86f70ceec9ecf8f89258de0a",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 165,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-165/response.body",
+          "source_sha256": "ea09350d0d37be5ce4a820e7130a7f6b29d37691200a1484fb66761ca202ab92",
+          "output_text_sha256": "efea3e9176b198399e76b50bd2dcf3719a203f2eb31118015bec3dd9c2d06a81"
+        },
+        {
+          "position": 166,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-166/response.body",
+          "source_sha256": "1b605ae2fc94cd514c57a7cea056d8941f27976398d00ae23c424432c360741a",
+          "output_text_sha256": "d9634ac21eed1c7705fad1b5dcfca1edbcb3712012078df3f8b411105eead2f2"
+        },
+        {
+          "position": 167,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-167/response.body",
+          "source_sha256": "6a38a4a98966a96ed5595fad8baee242905049752248d7f018f33d427a74d233",
+          "output_text_sha256": "09949322007098e9f6677f7d7d44ace31a23eaa78b548334cdb965e15062bf66"
+        },
+        {
+          "position": 168,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-168/response.body",
+          "source_sha256": "02fd8bd44596fbacf752b99b3d6ac1a25eb34b701234eb508b94297d65f48114",
+          "output_text_sha256": "f84904b26a380f1ba13efa37afe05006e84ceff01a55999327fd724e71b9e535"
+        },
+        {
+          "position": 169,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-169/response.body",
+          "source_sha256": "d37854816d646540d49c56099fd8afb10056a1c7c5cd96fa03451df74d6b1ef3",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 170,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-170/response.body",
+          "source_sha256": "28e0ba1e3154fa0ff4648a1f69c99b015e973f92f0604e7e1069a4b259387030",
+          "output_text_sha256": "38be385a4c7e1a8152fd60a4fa5e3f2a68eb629377058334bb0b34c388c1beb1"
+        },
+        {
+          "position": 171,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-171/response.body",
+          "source_sha256": "a49c6d322d275ad8f42fa2fe990ab9f27023694fada5f72fdaab98fc54ad7c3b",
+          "output_text_sha256": "127d92b51cc2b7973209cde8e1b246d151794ecca865383869894970ef0f7e1d"
+        },
+        {
+          "position": 172,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-172/response.body",
+          "source_sha256": "3d1aee36bd315da0149d4cc422fca6ea316b0c83782cc11ef1d885d0b782f6c9",
+          "output_text_sha256": "7535e759e2c9174e3e345feeeaf0c3ca8a9813d180f235555fe427ce500cd2af"
+        },
+        {
+          "position": 173,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-173/response.body",
+          "source_sha256": "9b28fb71babea14fdea4bf6f66f742f8efc9e7577b1d28f7e523bd389576486d",
+          "output_text_sha256": "e3d3273ebd339cbe8eedf39c4f0a9452dcc44b88969426f445414b8c4e7a384e"
+        },
+        {
+          "position": 174,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-174/response.body",
+          "source_sha256": "860057317881a13bccb0895f5222d1049f0ffca605812aa52a887f54d9271826",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 175,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-175/response.body",
+          "source_sha256": "e5b8589ae8834e4e72435c8e8aec76a6108ba81cbfa754a138fc9534b39564dd",
+          "output_text_sha256": "2e04966fa147f03cad90482ba8006072045077a9f636e190db92477082b39af8"
+        },
+        {
+          "position": 176,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-176/response.body",
+          "source_sha256": "52a2b0d0b4b2fb3fc8098d2cfb2b1016259b0045540ba1d086896ac20706e73b",
+          "output_text_sha256": "744fbb6c7c0f5f08922831762d361d8c351c80c091e8dad1d7db3379441ecd03"
+        },
+        {
+          "position": 177,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-177/response.body",
+          "source_sha256": "02d0b98c7881e59c9f808e3f661fe031e9f6a08f932637a8d5c037656c92feeb",
+          "output_text_sha256": "4ab2e911cbfbda3b947be0da02ccdde418028316b2008f0e00fa91328e5201b1"
+        },
+        {
+          "position": 178,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-178/response.body",
+          "source_sha256": "0db3141b8c6e8b6fab71bb212322992143b9898c01c6886c4a0e4a2f9816ebab",
+          "output_text_sha256": "917427d8381de8b173f842ae3ca6b070f85abccc3bc87db01c3bb9dee36b3b64"
+        },
+        {
+          "position": 179,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-179/response.body",
+          "source_sha256": "6dd49daadffd5e6afea5cb01875bea1fab484fbc1c5468235b17f43c472b5559",
+          "output_text_sha256": "936eaae803ba664197782ec75825b0034ba36714d94c234dad33b4c81531c67f"
+        },
+        {
+          "position": 180,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-180/response.body",
+          "source_sha256": "5d176d4b64ddef7d7f9a2c7f795b9d16af294dec4b880353f6314daa43d868c9",
+          "output_text_sha256": "da945576e014720da22ca131e347d0d3dea6e08f424fdd9175caef4f7e112421"
+        },
+        {
+          "position": 181,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-181/response.body",
+          "source_sha256": "7520ec9cb9b799319b6228fd53079b648b068a106aea5261f0a29d757b3149b4",
+          "output_text_sha256": "71c40e3833d45b8dfd59f4210796b408fea9f7e1e57f633948dee4b3f81c6e8e"
+        },
+        {
+          "position": 182,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-182/response.body",
+          "source_sha256": "878d69f9af6785da2addf3bc50545288016676edfe44ec7ba681f72dfe4facd1",
+          "output_text_sha256": "d71af18735178bc9f83d65134da7b477e1b95fd967e04f9bfb854577065e5ec0"
+        },
+        {
+          "position": 183,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-183/response.body",
+          "source_sha256": "278a799610d45980a9e61694d4adfd445dfc393a4bc3b22f79dbb447f65cf7f8",
+          "output_text_sha256": "cb0ac524fa3ee9212fa6c1c5ade9f0d1fad90283ce5a7fefa18780b5706c7574"
+        },
+        {
+          "position": 184,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-184/response.body",
+          "source_sha256": "5ef3148840e71f561f91d7e16ca9db66317f0423132fd11486668e551bbe3861",
+          "output_text_sha256": "1ddbaa4d3534f38b47557b6c8d6f7903004004e10f60b45ed22906a5b857aa24"
+        },
+        {
+          "position": 185,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-185/response.body",
+          "source_sha256": "cd983b682d76307ae4182465a4165f975831c778de685e2386a5ac1cade98e0f",
+          "output_text_sha256": "e9c9787009e65375827683142c43cf57e486c1b4c1bef37e4459e52a7bbdb2f5"
+        },
+        {
+          "position": 186,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-186/response.body",
+          "source_sha256": "d7aa49766425b464755ac4fc65b2ad2237139695349bc7ca4af37e7d2a3d9397",
+          "output_text_sha256": "8430f132dd36a987c6389eea1560c027283e9db3c4511d8715872e759a33c463"
+        },
+        {
+          "position": 187,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-187/response.body",
+          "source_sha256": "6057175d8eace5676fd640e4105a9b34ab5e84d684c3212da7c3bf646c93a20b",
+          "output_text_sha256": "7698e5752044d9b60deb891e29522475202649b1481b7539412e1c758d64acdb"
+        },
+        {
+          "position": 188,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-188/response.body",
+          "source_sha256": "d5fe2fd88200acfa450d8e3669ca331a522d4535c3c8f295cb2e330ba9968acc",
+          "output_text_sha256": "b9dbddc5804bbbd283165e8689fd1ab896691c09f62611cae69493af0b3b377c"
+        },
+        {
+          "position": 189,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-189/response.body",
+          "source_sha256": "3f6baa32572a6a413e9996bd72d65dc7f888ec0b6e80070c58b1da1d9607de7b",
+          "output_text_sha256": "5dad932f59b60041d6a780597181e55bc2d03cbb8b500ae5c4c5d9c8331cbec3"
+        },
+        {
+          "position": 190,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-190/response.body",
+          "source_sha256": "b1ee529cc5dde0bed8f704d5f55942252ddb32986ce23b7ca2167c21f95df6b8",
+          "output_text_sha256": "a8e8f2139c817752a22c83946d5d84eac3b1f2b91a9f31dd3aa2399a591ef870"
+        },
+        {
+          "position": 191,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-191/response.body",
+          "source_sha256": "e179e101cdd2875743c4291ada9906a60910da3fa8d1ef4dc7092c7e3f051a79",
+          "output_text_sha256": "486da104bca3af4b5f04396dafc5b4ffde6302bae2c97aa4d1de9f9d6690c64a"
+        },
+        {
+          "position": 192,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-192/response.body",
+          "source_sha256": "9fd2764538aa48e45c2b38f430412a724a4c3f839e00e7f6086d301e4579467b",
+          "output_text_sha256": "4b81ab52d1364dfc2b7650fc547d67fe26e4beaf67b08b6f298ae86bb682218e"
+        },
+        {
+          "position": 193,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-193/response.body",
+          "source_sha256": "8733a57a036590a729ebd1e82e5c791d5324fc393d53ff52e60efb9620437430",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 194,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-194/response.body",
+          "source_sha256": "1a6dfd624bef7a238fa658cae3dabe96c946dc1bf63c53306cf2daed4a4ef254",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 195,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-195/response.body",
+          "source_sha256": "95b0e7d73c298943471ebbc20a84167b646b4b66638bcd1c44ebf195ca57d58a",
+          "output_text_sha256": "687efca05fc84eeb448b04995eead86db4060aed0f3a0635c7a32e22e9ee39e2"
+        },
+        {
+          "position": 196,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-196/response.body",
+          "source_sha256": "7fb06ac62f44578def685df2073019d4615841ea529ada611ad572731ab25407",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 197,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-197/response.body",
+          "source_sha256": "7a68204cbeb2435682ad118bca0e12d169b984e271a3243cd0e0ee618dc6f991",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 198,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-198/response.body",
+          "source_sha256": "96de0c288d568339870c997e6c82c1b616145f21a6c6756c3a8552f4b8d76309",
+          "output_text_sha256": "d9634ac21eed1c7705fad1b5dcfca1edbcb3712012078df3f8b411105eead2f2"
+        },
+        {
+          "position": 199,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-199/response.body",
+          "source_sha256": "c3a6001c52a1244004140cc141432d56de6f10e0474838870235a2efc31de39e",
+          "output_text_sha256": "eb2d5c56bfb2713cda17d27aca566f0cced7930093110d4a69ed9ce0de2fe97f"
+        },
+        {
+          "position": 200,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-200/response.body",
+          "source_sha256": "28db379f4719e7cc26a87c6ef6b556963c31cae31a434ec0e3d4355df40d2b99",
+          "output_text_sha256": "f7e07c0bb58bf2e032e0c6b76ba7f1667015d0eb4c24df23ab94d693d17f850f"
+        },
+        {
+          "position": 201,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-201/response.body",
+          "source_sha256": "0b838eed2d1581a300a01ea37a3cfebafb7e323ae011b5ecad21a55341007fd7",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 202,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-202/response.body",
+          "source_sha256": "9c7f19a3196a3f5602809a162eb7072ef278e1fabbd3dfdca542138745f85dac",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 203,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-203/response.body",
+          "source_sha256": "f07a975f7b797208b40542078f4e1bba84b28d615bd0c6c27932d11aefe21070",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 204,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-204/response.body",
+          "source_sha256": "cd2cb34e4b0a53793a2bf25e92dd1a54072243a793d6296a9feb4b7f00f9a833",
+          "output_text_sha256": "ffa6fe2cd26a28e37ce927d80276e9791d3a1df464ab07ff39b04ab7c4857cdb"
+        },
+        {
+          "position": 205,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-205/response.body",
+          "source_sha256": "60807b0916338f25f6c2681cdbfa1a50c41bb7a8af483339c59103d21bc45211",
+          "output_text_sha256": "7de337041ca757436c365f7f63f9872b92d2b4a29ebddc689b1ba2c0630b2bda"
+        },
+        {
+          "position": 206,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-206/response.body",
+          "source_sha256": "0d129e66e205fce1a332b5849a7cca924bb456fb59c1e4f51bd3324541f5ee45",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 207,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-207/response.body",
+          "source_sha256": "618fa6b2b81ade8dc1234422cec801ddee9f1c87d1e2e300059eca57bb516d5a",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 208,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-208/response.body",
+          "source_sha256": "f88704ee815b15f966af449de087baf3a97e9d4c7cf703da842ceb9850ac42ce",
+          "output_text_sha256": "ab0c947a856b5816292ce11d649d8e70f1b72c056bd7711a082e1d9d1ce5c8e9"
+        },
+        {
+          "position": 209,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-209/response.body",
+          "source_sha256": "b101fd8ad1fb464d86acda36d6cae9ff46fd15839014e73697d6c7a7210ea075",
+          "output_text_sha256": "f56141f0db1a2faeef03d26ff0886573ba5cd34d02c5f0d958879a0c1f107d34"
+        },
+        {
+          "position": 210,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-210/response.body",
+          "source_sha256": "2ae75f3217b4c1c62ebcb04cd292821d06a7a96d75f128eb7f8ef3f4f6bd5ec7",
+          "output_text_sha256": "f2ec6076f6430b9b473d262b4b6dc763c1180f81ac7f487312c2fc89eb58ea87"
+        },
+        {
+          "position": 211,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-211/response.body",
+          "source_sha256": "6e3cc9f4f00ddd246cdff84548c990ff1e20093693f25b5a570fdb8ebe543ada",
+          "output_text_sha256": "15727fab30f30920c157f9873d173db3418aafd7f80a9eb1ec35ec7a768e5072"
+        },
+        {
+          "position": 212,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-212/response.body",
+          "source_sha256": "9794b3f29729535a2b218f5f7bc7b1c2cb5b39592ba2ab4e3bb024222e65584c",
+          "output_text_sha256": "c63c501be56c475c95a23f3c36eab38f41758c1dcb6bc7a83755496d6ea36d7e"
+        },
+        {
+          "position": 213,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-213/response.body",
+          "source_sha256": "a8c458216a862f8f8c50c79c51102c3865a5e90a3a49e92d08e374d5374c0ff7",
+          "output_text_sha256": "dbf27c2f041ee1dd405ec0fc18d79a9fb7ab37191241bee6945de73ce06a5346"
+        },
+        {
+          "position": 214,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-214/response.body",
+          "source_sha256": "5873a2b4860482f5802fb218da4b936a848959d4a9e0e4147a544b95226a28ad",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 215,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-215/response.body",
+          "source_sha256": "c5773d7bba389104bdc12ad45cc5459e3bd1b747deeef52df24c3ed1df791292",
+          "output_text_sha256": "15855530d610684c5af31bbcde83c788ff512b0a4ad831cd0f6ecc34a9014aac"
+        },
+        {
+          "position": 216,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-216/response.body",
+          "source_sha256": "fa92991454cca52de6269d40bbba3b048a5573a9a6f9488029749646ee3883c6",
+          "output_text_sha256": "f613d5ada52e24ad24d1eb34736ee7fedb459225dc09385a1a635a33d210c275"
+        },
+        {
+          "position": 217,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-217/response.body",
+          "source_sha256": "cb706abae9e3f1789590ad33a84c819c792790f51cf32a0e752a07700671b014",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 218,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-218/response.body",
+          "source_sha256": "171baf6abc72faa4d7b0f1ec1e71530f29a06fc7269adcfd739c106172b7ad7c",
+          "output_text_sha256": "e13f199dc0c724a3910df8ef4649625bd4a882d5d3538ad431e72bd0f0a9068f"
+        },
+        {
+          "position": 219,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-219/response.body",
+          "source_sha256": "67df2b95b384a162968c752795882d39f5e5ba8c60433f25f4ed825243169a34",
+          "output_text_sha256": "58b2816b83ef8b8c4a986cc51438bb92747fa46e6938c2aff99df0c3341f2796"
+        },
+        {
+          "position": 220,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-220/response.body",
+          "source_sha256": "c80ec46c3536b65bc03c3eb27ccde88e4843b1e69fb019d928df990b0180cbe6",
+          "output_text_sha256": "7b07e0d0c5acf2202dcb90500ddeb602ebc767cb2774b228a84d5b5f3b95b2e5"
+        },
+        {
+          "position": 221,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-221/response.body",
+          "source_sha256": "600da8b67ad49fa4ad9ac38234bf336c45a7b23501ab51d833b127084c2ebe94",
+          "output_text_sha256": "40be8d5e149edccaee600d1322d6df180a17ab7bbadb7e1fd658ea12c07e020e"
+        },
+        {
+          "position": 222,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-222/response.body",
+          "source_sha256": "4eb4f8662762bdfd1403fee1a94fd7dd3f2d6b4f4b6fa1ed38d926e50c497dc1",
+          "output_text_sha256": "5d28d9ce977b5af7607aead8011999ed4809ab86344e197cdd39de71ddd41b65"
+        },
+        {
+          "position": 223,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-223/response.body",
+          "source_sha256": "5de179384e97c2df5b5784d3cff76edb7fe088afb9f51a0d584abcc04344899e",
+          "output_text_sha256": "9aa2404d06fe790ae3afa8cee9f184b863e7967986d3a939a34ab02b16d4b6da"
+        },
+        {
+          "position": 224,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-224/response.body",
+          "source_sha256": "163d15e6df190c4f502456269c348fd038d56f907e7227eeeacfb4cd7bdca0df",
+          "output_text_sha256": "ac28f981512df0ae756b9a68bedbaabec85c02934070ae7efc076fce704ac054"
+        },
+        {
+          "position": 225,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-225/response.body",
+          "source_sha256": "733fdeebdd362dcd0fdafbf103fba8febf0215d475a3654e6539b8965c0b0384",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 226,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-226/response.body",
+          "source_sha256": "4204a672c32046c40694653206f9a5ab860639772d94cf8505b91cecd4a96653",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 227,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-227/response.body",
+          "source_sha256": "a5602767e6d906744671d70014062795e0ac75e2d507be05bb9d287fb6e5b7b2",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 228,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-228/response.body",
+          "source_sha256": "334612bb33db2a8838147f8a2ce09c49705016ffe770185c0856445089ce1d7b",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 229,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-229/response.body",
+          "source_sha256": "d58b530d986964cdc8b2bd2c1e31aa8e7be6e1b1c9593768c21d77f615e611c6",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 230,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-230/response.body",
+          "source_sha256": "279b1071b648f7e3e4f6a590f2857278a68c2083ef4ae07f57f214ac7e2e4cf8",
+          "output_text_sha256": "760eb9828852a828132e764df8b2b0c5f800b4fc6f864bbebdedaba3290f9789"
+        },
+        {
+          "position": 231,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-231/response.body",
+          "source_sha256": "f2c7806b5c3c3ac3e885b25274898d4cef643906982a4574ef974bbed9da6a5c",
+          "output_text_sha256": "13c7eed93e03b0ef84fcc4dc76251e675e9603bf4527b2869c744f02fa78b42d"
+        },
+        {
+          "position": 232,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-232/response.body",
+          "source_sha256": "2fbb1de2e3b717d8d0878e95129b036bb2f55962fba5cee4caa08587d59d41da",
+          "output_text_sha256": "14eb9a77b0becbb5237bbc8b420466d64b0e2480da10a91bb37c1db78835973c"
+        },
+        {
+          "position": 233,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-233/response.body",
+          "source_sha256": "fc36496ba12b1f4076b5a5ba63feade84d7f22c7de23a68e99cf0507e5054afb",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 234,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-234/response.body",
+          "source_sha256": "95a00971ecbec347402adb65fb35c777597edbb42e333c86aeea68e42a2e2a49",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 235,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-235/response.body",
+          "source_sha256": "fdd591dd59c5d6122898b8ea8d977c0e494cb1d8d15483500599bb54aead00b6",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 236,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-236/response.body",
+          "source_sha256": "beb6a29139aa9c86421201161e3de46558db1f7c1272fea71ea4cd71c77c6719",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 237,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-237/response.body",
+          "source_sha256": "be736bda8f7a0ce28dd1464c70114fd66ef809dea9897081971598b2f3bf1224",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 238,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-238/response.body",
+          "source_sha256": "e6c8326cf8fe6eb86ec99bd2fa2e0ac95418c847159e642b697d5409ff629abd",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 239,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-239/response.body",
+          "source_sha256": "225b8d6ab25da4b039bf25ef6266b4d2c4c4c16488670401c7600e1b92e63ad3",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 240,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-240/response.body",
+          "source_sha256": "8b7372454d138e67e7219abbd84cc5e7cf56fcf644c04e150fec371ef64b1a41",
+          "output_text_sha256": "da628b67233982e1a11860adc5dfeeab6519222e23decfec0a7ca00dbd488110"
+        },
+        {
+          "position": 241,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-241/response.body",
+          "source_sha256": "aaa58f293f6409df62a0c7b241105066f412a7bb6cd017a269b3b644bf35e130",
+          "output_text_sha256": "5632324b2b38a16ac467b85376c27582afe436c8ae083ac0cfdd4d85ef155c5b"
+        },
+        {
+          "position": 242,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-242/response.body",
+          "source_sha256": "b4991e27c954def194c0f2202df258ebab07efcb3757d4eca7c5ef641d5758c9",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 243,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-243/response.body",
+          "source_sha256": "aa9c8c33e9eeacedeb567d78c6523da8530f701e44fdff0103d8b80d5bdf4030",
+          "output_text_sha256": "7ff1cca453e3036f650e5d7a7030ac2e16f9ed19539bd1e3872600f349a1d193"
+        },
+        {
+          "position": 244,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-244/response.body",
+          "source_sha256": "b338e203ddfa2faafa45bb9f22ce9ecdb06bf52ec18631500e5bc251bc39e334",
+          "output_text_sha256": "62f8ea3fe159515f976bd09d38407be051c6c5757f06337f8195cfce03b54c93"
+        },
+        {
+          "position": 245,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-245/response.body",
+          "source_sha256": "09ef1e3cbf7a8010682c98d2ad9890937334f98c077978fe49cf94378db85e69",
+          "output_text_sha256": "8686f35e6a284914844c549d67e3c39d83368d8bcd9f1fe953d1a00bf00c4351"
+        },
+        {
+          "position": 246,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-246/response.body",
+          "source_sha256": "65c03f85d579c9f921f0a29ded1ad63fd99b4d9351e761e17ed127960c3fa63c",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 247,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-247/response.body",
+          "source_sha256": "0e120caf450a9e0d4ceb8adbd7ec083c86bb161e79c5d8d34535dc3bcb53d468",
+          "output_text_sha256": "3a4f867e46c129ab9712171d4c1a8a9c59c911359c4ece8962ba39952ba1ce22"
+        },
+        {
+          "position": 248,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-248/response.body",
+          "source_sha256": "9d8f5a16534c31f3394969adfaa57d3bf3bf4c4b032ecea5a912103c62177fc4",
+          "output_text_sha256": "163c029613fc25e38a69470cb661ce9f06d9d4c058b10f80282e0e0ffda97028"
+        },
+        {
+          "position": 249,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-249/response.body",
+          "source_sha256": "9e528f584d2c19f798138bb663f635aa925f5a69abf5594bda53b55348777ddd",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 250,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-250/response.body",
+          "source_sha256": "d5b86c81c5ffadb3b106b01285dd693a938c7fd1acf1e978af608321755ab3f1",
+          "output_text_sha256": "97f0afbe43bf17ea66137956cb25047e7f2f5f12f8364c9d9649481f865a6acf"
+        },
+        {
+          "position": 251,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-251/response.body",
+          "source_sha256": "3cfdebd84ebc8220e16d4508d3f427091eb06cd27836dde47fc26bcd99b01136",
+          "output_text_sha256": "0e2d5f42d97d977a09cc96cc59810c37540a111b7f0c9a20847e2b1a920c25ea"
+        },
+        {
+          "position": 252,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-252/response.body",
+          "source_sha256": "1f1bbcb95e3d252496bca666f9352a09d5777a95bb44462f434d2f1670242a5f",
+          "output_text_sha256": "fdd6a65ee013ab66693404c9558a5874a1b1938a0d958633e65995378f1120d4"
+        },
+        {
+          "position": 253,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-253/response.body",
+          "source_sha256": "508bfd3294974d383dfe52487cca5bb6b06bc6aefd6734da3d5796335531bafb",
+          "output_text_sha256": "6b0e82d6c23dfa3e25ead8c4f4c430ef6db2ad03c0d222ea4b05d5a4fbea1844"
+        },
+        {
+          "position": 254,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-254/response.body",
+          "source_sha256": "8941b905b8e049ccf5d118aec9c5ed94bb8ceddf2915c7cad58b2d1cc7bb7a95",
+          "output_text_sha256": "56862fca5b6a9ebdc5a0c6bc5234f3907a8441a99fb04cf75bf13015040a0f11"
+        },
+        {
+          "position": 255,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-255/response.body",
+          "source_sha256": "0769ddc0840126d51763c388be0ea44486550355811f57d494efcfaef756e965",
+          "output_text_sha256": "ff504b703a0a64c3076b15262c7bd6b300fc1d26a41c1b686c7afdf33ff99bb5"
+        },
+        {
+          "position": 256,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-256/response.body",
+          "source_sha256": "4e502dbeb39a7993331935ed45ce41913eb8b57ad0e7d73d094aee89be79a22a",
+          "output_text_sha256": "7744f8eecb12ab0a968886f719bfe403a7e1ff9e3126501e56fe48b664507024"
+        },
+        {
+          "position": 257,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-257/response.body",
+          "source_sha256": "e02822b4f59180ab9ef9362d7f6d7fb8e911730594ad7247ce12dfabccc87c04",
+          "output_text_sha256": "7896ffff856eb4ea3c0d25c89e08eeed2e8b0726d94ffab382accf82af1926ac"
+        },
+        {
+          "position": 258,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-258/response.body",
+          "source_sha256": "2ea884d5afad7a3a822281be34442140aa6595307e1a8c8254942fdfbe4ef0a8",
+          "output_text_sha256": "2f636de04b42c2a83c83274f19df304ea9a171afef4a26eac2cb5460ba9939dd"
+        },
+        {
+          "position": 259,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-259/response.body",
+          "source_sha256": "6988f64b52b07cbcc9ecf5ccbd17301bc7b4f823d27922cf202a1226faa13851",
+          "output_text_sha256": "8d4e2a9c00c6d85bffd3606ba51607e6de172e47ebf23dfe196508c9b9fad07c"
+        },
+        {
+          "position": 260,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-260/response.body",
+          "source_sha256": "aa2e150036225bd1a8f370876126ad158cbf0b526a5616409acd8b9fe0fdcb9f",
+          "output_text_sha256": "0b8f340f219f7790f48426a98a89528ace414a3f514b98a6dfe502f193d88d59"
+        },
+        {
+          "position": 261,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-261/response.body",
+          "source_sha256": "05ba23739b2ca46785a8e1e0b276705f3c08463182508725944141f07d0c9986",
+          "output_text_sha256": "755890fdde3462c70fe811bd355860f51f36db3ae781c3d3b3774e20a157377d"
+        },
+        {
+          "position": 262,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-262/response.body",
+          "source_sha256": "b761648e066278451ae738d892fdb8354211dc7e11c5a33f692b4bcd21b6428f",
+          "output_text_sha256": "7339ad3ef3cc0304a18c4204893348c979ac656eb475aea11ba7df6317991257"
+        },
+        {
+          "position": 263,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-263/response.body",
+          "source_sha256": "dd9e3af504415f72c30413a918dbdf8b340ff2a29a6ac20f25a4d6be367b369d",
+          "output_text_sha256": "c559938e7cf89d0597ce186995c927a0aac7d107bcd5b46878180287300140eb"
+        },
+        {
+          "position": 264,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-264/response.body",
+          "source_sha256": "b52005b73379fd0eb4f643ce39facf6cb7777aa5c31da08b97431ba5928ebbdf",
+          "output_text_sha256": "3912659d82f7c1cf5f864e785bbb13d72d1811721c2a7af7439f1e03775f28e5"
+        },
+        {
+          "position": 265,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-265/response.body",
+          "source_sha256": "fee7937b039c6e32035a404f70cbf10099562c7a7fc75b4b0f37dfd0a91511a4",
+          "output_text_sha256": "894eb43e5883dd2f9489848f0b3cf9193f0c440faadb2ec2b45ff1aa6311e717"
+        },
+        {
+          "position": 266,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-266/response.body",
+          "source_sha256": "e7ec4dc5b5d2a7d45286a149f4bcc105b93c41e9d654a4787df2d3495d9f22a9",
+          "output_text_sha256": "78e8b145e1f7d4f9ec8f06ecd53116d319d88044586ada7befa6fa00cb070919"
+        },
+        {
+          "position": 267,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-267/response.body",
+          "source_sha256": "0cdcb69ee82f6a4e24011a7b4b36c6d90ec41073b52051545980934f0c4abb4e",
+          "output_text_sha256": "d33f115002da1694a3c42a69772cdc53f6dfdee034de3cee98e67c3f7e832593"
+        },
+        {
+          "position": 268,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-268/response.body",
+          "source_sha256": "f0efd9c2e864146bec317ddd67fdb5ccd66f38ec9889bbdee1f7c5f0b24bd7b9",
+          "output_text_sha256": "5695ecb3347146156fc7acef5f53413b3d10144d700b86e952b6dc9270c34348"
+        },
+        {
+          "position": 269,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-269/response.body",
+          "source_sha256": "5f4a2823e54a6cb4a556af3c96d209ea8984c99cc291f8729dd24bbd5f49fa32",
+          "output_text_sha256": "15cd1cf61d585a9d4a3db7ce406afb43292f835f9c88f68a90182328b04a9a96"
+        },
+        {
+          "position": 270,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-270/response.body",
+          "source_sha256": "8f7c36d2e67471ea0897591dff9d12ab557aa34df5fc06ab965fa54fd927ea36",
+          "output_text_sha256": "a0f5753f700e0a27be95184ade790c4e49cef5e1c15d48693f62a834103b962b"
+        },
+        {
+          "position": 271,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-271/response.body",
+          "source_sha256": "9ec307d2bb34f2ab1c031c0a868f86153f9aaab2174a09037d75d2e27e360467",
+          "output_text_sha256": "ec24aa3b5b9ea73983eefd06d64823cc0a5d8288313af9e7e3451ed5e9c5c54a"
+        },
+        {
+          "position": 272,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-272/response.body",
+          "source_sha256": "cd00b305c321a64935cc610245656cb29eae8234ef2cab4cbd2994bb2fe9c994",
+          "output_text_sha256": "b1d3b519f09ee522f12c0029021cde49cf5db8faf5841b613be37691ad16a2c6"
+        },
+        {
+          "position": 273,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-273/response.body",
+          "source_sha256": "5246b41f81cb569a51b5f51401eb77a6af26685d7b9355bf51bc3e1193583545",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 274,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-274/response.body",
+          "source_sha256": "768f97239f4978145604fc291e156bc8aa2f29c0d657c12e6efbd0df12d07eb7",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 275,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-275/response.body",
+          "source_sha256": "35a14dae9c2d639f6c29fe68f4d34367da20145c1ce872f80f65fbe8ca564f2c",
+          "output_text_sha256": "40040648899a119aa44b1856b034b84ceaa9a54b4f3c3a9b7f88efcfb85bffe6"
+        },
+        {
+          "position": 276,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-276/response.body",
+          "source_sha256": "c9a16652ff8531624d8fc289b72b34d82aa55ba5cad8b66b5dbe8ba50eec072a",
+          "output_text_sha256": "7ef2342d764487f464c3ccc53629bc09f16de2c21270cadcfd79373a13eb2918"
+        },
+        {
+          "position": 277,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-277/response.body",
+          "source_sha256": "6a83fac81340e63ab982e60af05f3dd8534ca82025d6271d5355d51653d9dcf6",
+          "output_text_sha256": "d9634ac21eed1c7705fad1b5dcfca1edbcb3712012078df3f8b411105eead2f2"
+        },
+        {
+          "position": 278,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-278/response.body",
+          "source_sha256": "6f774d0e601a9fe399b88b05cd3dd074c5e019bd9294ef5345c1e46df8d14041",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 279,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-279/response.body",
+          "source_sha256": "069fa33ea17c53df5b6322ab0b3d023ed00734881285a11907f3419f03dc22e1",
+          "output_text_sha256": "4cdd0a97b50ccf40fdad2a59d2a007ab338e44ea98114739bc2662dffe402937"
+        },
+        {
+          "position": 280,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-280/response.body",
+          "source_sha256": "893309f2cec606a91f11600e26ecc4eec05c086d6765c6929a1e215e228a1b75",
+          "output_text_sha256": "009598c3f5aabd0b5b9b248e856bbe0e93fbaece595c37b752695e5ed7a1c7c2"
+        },
+        {
+          "position": 281,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-281/response.body",
+          "source_sha256": "c310642238515ed8018b011e4e1a1d1f3b82d7827bb2991155209863a4df394e",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 282,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-282/response.body",
+          "source_sha256": "c8c22fe4ae722b65042947678f478b260a3f2559442566459ed96908ba680ed8",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 283,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-283/response.body",
+          "source_sha256": "3ca11a8efd89ecdfa869dc781488c98a67981fef8005d18715c8f861bfc79f04",
+          "output_text_sha256": "b0579fb649236d715edb726b18ab8dd3a5b6b0f23a8dd1f90ba62ef97dc2b689"
+        },
+        {
+          "position": 284,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-284/response.body",
+          "source_sha256": "b8a40102b0e12b628faa483c8101197e90a43e4f8d956d6cfee53f90d7e929d3",
+          "output_text_sha256": "fdc4291adcd2abad1fe30d015e8a02da0c4553155f7488fabe6f39132f20abd3"
+        },
+        {
+          "position": 285,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-285/response.body",
+          "source_sha256": "603c4b3a7ed326e3c6b5a205bec4201b6b37d2b7f9896b4e6438057a84e487b5",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 286,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-286/response.body",
+          "source_sha256": "0a81c2097a2e65c5a5b5718246ad16ccaf4a837a9ca2d12ec6493dfe8003edb9",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 287,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-287/response.body",
+          "source_sha256": "ebdc922e1b2638c4cc3b2cd3ea525d56330cc20f32f0b6c051ffe770fe06efdd",
+          "output_text_sha256": "e8654bcca2d8c2a94f8dc3387d3021ad0e7e6afb6847f9ed317be07abac9d9e7"
+        },
+        {
+          "position": 288,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-288/response.body",
+          "source_sha256": "10f98bb4136f08db33d25b9a480a38a99930e80cf722e31289dcd156f33a2e7c",
+          "output_text_sha256": "f498a6c93663c6171346dbe09674af03434fb947c962de558b4591578b046d4d"
+        },
+        {
+          "position": 289,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-289/response.body",
+          "source_sha256": "955a02f0661762ab36d27a1be601bf92935f3ee72972773f6f3b8c910948a49e",
+          "output_text_sha256": "f3b29e8ea003643cda63ec7517959a7fbc482b372ec6303b6b95cb96e4cbbe70"
+        },
+        {
+          "position": 290,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-290/response.body",
+          "source_sha256": "6d7b2a75a63f5febd31f221dc7ce965f393aa4a65dc8b33a3bf88829057c7bd7",
+          "output_text_sha256": "2ee0458affa40dac9bca7ddf8651670de69f7f65dd0bc6fc899d4c8e1fb7027a"
+        },
+        {
+          "position": 291,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-291/response.body",
+          "source_sha256": "6f8eeba76dacafb8efb8d0ddfcc03d41b5f2e0d41878eceb73836ab5b635f801",
+          "output_text_sha256": "7eb723802e9564fcfb5ac3820ddd9d173f6526f32156162fb89d6209c636ee76"
+        },
+        {
+          "position": 292,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-292/response.body",
+          "source_sha256": "66c6ede4eff8913c281f93e98705c2c28f0fb0da59e505f87e6503e13d87c709",
+          "output_text_sha256": "27d65ff94fca32be947882cf557ab93cac20719529b33c49e7a1e8a614aea9f7"
+        },
+        {
+          "position": 293,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-293/response.body",
+          "source_sha256": "0d3673caaf7f6b4e9add54c7fc8af08b341fa74aac15a71bfc912eb6138dfe4f",
+          "output_text_sha256": "54069bb2c047ec8d0952be0c128cf2b16d3ef43a2637933e0ede08b91d3ba27f"
+        },
+        {
+          "position": 294,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-294/response.body",
+          "source_sha256": "c2d3878f3a13132eae6552bc4c34ef47a7f62a21bca8b6625ae326c7d01999c6",
+          "output_text_sha256": "bb08c2603ecd2b79ab5886d9a5e1f217926446b6c4a8193190bf75807f00fd48"
+        },
+        {
+          "position": 295,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-295/response.body",
+          "source_sha256": "49b5a451df211ea16b344aa1e394be492b15b8a7b92de1a57ffea983d714d469",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 296,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-296/response.body",
+          "source_sha256": "fc758e8d684b15e1b6792188e601e0c867221aac6562d736f81eb81b57ffb31d",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 297,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-297/response.body",
+          "source_sha256": "9a1957a757f2060686989b2add8144ca0b83cf6b59ac907319ca661cdd2dc4e6",
+          "output_text_sha256": "148416ddd0545f4af854802f4b34f1280e568d2f85f43637f76a7290296438b1"
+        },
+        {
+          "position": 298,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-298/response.body",
+          "source_sha256": "b2ceb9a2c7cb9ece009c357cc204c63ad6fe433af2c27ce2841ae84cc770466f",
+          "output_text_sha256": "e270f590d67f8e72d82bf7542657bb198537e75415821af3d571b4532c14acf9"
+        },
+        {
+          "position": 299,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-299/response.body",
+          "source_sha256": "34b1a00c50e135384e037830dbdbee0bbcec47aa394960041f0a81f8df9b95e9",
+          "output_text_sha256": "b4f0c3d12c9ad2200e9b93de12580a2d45fe3b1bdd8d6666c3279380024883fd"
+        },
+        {
+          "position": 300,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-300/response.body",
+          "source_sha256": "bc848dd11048f805b7af14401295026818204b4b78813102d938cc5321cd6021",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 301,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-301/response.body",
+          "source_sha256": "b2b152906a965762393cdde63415fc81b4bd8f2d3234713f52623099efc08bdd",
+          "output_text_sha256": "c895b2ae8edab5c985e4e186f69aeeb6056554b6d31659300f0038a641fb7da5"
+        },
+        {
+          "position": 302,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-302/response.body",
+          "source_sha256": "8ce23cf981961b9120bcb09353954bc5a8400b2313ac6b78c651e8753a7d421c",
+          "output_text_sha256": "adb0f4d1125129f7dc95b30bf2166e38e91faf18decdbbb0e56f62848661b766"
+        },
+        {
+          "position": 303,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-303/response.body",
+          "source_sha256": "f66059c427c6b6df90722781c88cd90099e1871a2735cde463b64333eace848d",
+          "output_text_sha256": "245e2294610ca031ce46ed2529448af438fc7f5d1d6bf18b331e9dd8f3f7a7e0"
+        },
+        {
+          "position": 304,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-304/response.body",
+          "source_sha256": "6d59de6125add4c09c153f2d442b8a5903e4f174579c768a3cf267ca95ba1e24",
+          "output_text_sha256": "c5b733cfc03787ca2b25276f73a3f14ab9202289f25b26497e162ee7facddbcb"
+        },
+        {
+          "position": 305,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-305/response.body",
+          "source_sha256": "fb4e4b404239ce2edfbbbe8afbea0525c14bdd4fa795e00360101c7c8dfd4d06",
+          "output_text_sha256": "23ca67a50c71da04a182b8d4fc799aa61dd4b009376077fd29c96ee75976d6e1"
+        },
+        {
+          "position": 306,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-306/response.body",
+          "source_sha256": "f1ca92b38d0457bf8a93c3520675946ef038b6fae4eb646124cdbe8b695cfc45",
+          "output_text_sha256": "250cad95c6d0dbe32c00941267d3fa972a787d1fec167bc9cfcbaeb3d7ed410d"
+        },
+        {
+          "position": 307,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-307/response.body",
+          "source_sha256": "71f8b38afdca59dfe2846234622f66d384df84a4dc595db59cf46716429cb57a",
+          "output_text_sha256": "6feb6f4d08d910b75bda17afa7ea6a6d434540cc6d5b4d8183f83b11caa8c63a"
+        },
+        {
+          "position": 308,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-308/response.body",
+          "source_sha256": "f2f1f49da1b581c49a364d703ccf657ebd386e0cc514639984be98f1f9bb47e3",
+          "output_text_sha256": "92d9f5ea5d29cb7b47d490eeffb1a0a6c276eca352ea8f98fec857d0227ca878"
+        },
+        {
+          "position": 309,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-309/response.body",
+          "source_sha256": "5b3d47b3e084afe3265b82b3064f73be2b211ac4111849d402ea00b7538646c9",
+          "output_text_sha256": "ca679d7e4de263dee1d409eb2474621a7ad2e4335f434ae68fd03578cd5189b2"
+        },
+        {
+          "position": 310,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-310/response.body",
+          "source_sha256": "34d4b0e0487b51f99778c7bf1ae22f03bcec33fc5daa7891673fe45b64338e4c",
+          "output_text_sha256": "e26a747a34c1c0fe5ef99d329f56ed1c297b1d45bc76fb2314fb1f5c81b26629"
+        },
+        {
+          "position": 311,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-311/response.body",
+          "source_sha256": "88fed011d7be2f84852de0bfe57310a435846d2f54a49fb240742b28dd1a3d6d",
+          "output_text_sha256": "c5b733cfc03787ca2b25276f73a3f14ab9202289f25b26497e162ee7facddbcb"
+        },
+        {
+          "position": 312,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-312/response.body",
+          "source_sha256": "492699bd9ab611b8fea02de3acde9d5d8650f5c9515a5be2f48c8de6f9b7163c",
+          "output_text_sha256": "c76d0e79a6a517709a5a013ab36a32a806ba620b73e55f176183c54e897871be"
+        },
+        {
+          "position": 313,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-313/response.body",
+          "source_sha256": "56abb58820381d77e438125356d51ceedc20edf4baf5587789fa6695c183ffa3",
+          "output_text_sha256": "2f2f867d92063187f7731df4ab444ae6e9f4d5794dc4098aa04549c1ec6bf372"
+        },
+        {
+          "position": 314,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-314/response.body",
+          "source_sha256": "b4390218cc41cefe5ec8b4b816496054ebdc500380a5af850168ae8528f8e2ac",
+          "output_text_sha256": "74668cd886ee2d500c904958d3f38c2df9dc44b450927443db719829b7ddbd74"
+        },
+        {
+          "position": 315,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-315/response.body",
+          "source_sha256": "cec3585de291813de82014bc93264aa517c3944e9a07bae3e9558989855944cb",
+          "output_text_sha256": "a5586f413393a4f84817c4f65780aaa189d4fb1aef484c881775f75056e155e2"
+        },
+        {
+          "position": 316,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-316/response.body",
+          "source_sha256": "03aedcfce2729442d4e14b0be098a34d3bc76d3e702e54e5e0100c29321ae75f",
+          "output_text_sha256": "3c7b446394a1f05fa3dc6bab031995c476e903c21a5f8b8e24b6bd08c60c4c6d"
+        },
+        {
+          "position": 317,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-317/response.body",
+          "source_sha256": "483066a9844d94949bb311c28e69a5629ca50b2b87b2e188423b320c27fe1cb9",
+          "output_text_sha256": "385e814d89f1b54d06820f80b3b520bfe016544ed5203eec49f0ef9b4e05a740"
+        },
+        {
+          "position": 318,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-318/response.body",
+          "source_sha256": "1e08f0b2eaa6db7fde4df66db7c4883dc95b83ecd787d4113ab35e973055cd12",
+          "output_text_sha256": "37b51d0840b3dbfc94c8dc4990f3d668b56b12aeadaf840c513221fa90bc49d3"
+        },
+        {
+          "position": 319,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-319/response.body",
+          "source_sha256": "c280ae06b4d246a9f8351ddd326535ff582279854520d48723bc41189af37f92",
+          "output_text_sha256": "a5586f413393a4f84817c4f65780aaa189d4fb1aef484c881775f75056e155e2"
+        },
+        {
+          "position": 320,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-320/response.body",
+          "source_sha256": "bace5b9d52de96c393204a9692a385a255fccb654fd7016e468d55bf682fc3c1",
+          "output_text_sha256": "daeb985bf7a92c557e4139d34b7b6a13162adcba12480dd55659b9f2e26470bc"
+        },
+        {
+          "position": 321,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-321/response.body",
+          "source_sha256": "42eddba7b812cda0238ca2b3da236a213f6f108fd399b2994188cacb24394999",
+          "output_text_sha256": "4ab2d133c894f4d52cee30003739c87e07b59716e94e93537d7c433ca0d0adf7"
+        },
+        {
+          "position": 322,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-322/response.body",
+          "source_sha256": "0b3f9e1c67a531e226bd7ac89bdd4d1407588996d19885d2f776375dc81dcadd",
+          "output_text_sha256": "f3ef1958fbb5bcb318872357630e04222f3484c066aa0d493a4284aa83487548"
+        },
+        {
+          "position": 323,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-323/response.body",
+          "source_sha256": "40216c36edf2275074cc15a18bcf721728575412b773ea0fcbc81f90cf8cae2b",
+          "output_text_sha256": "c18ad41044a4bb86a5553789811e230a2f2c53a1b60282aa58180707c62342de"
+        },
+        {
+          "position": 324,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-324/response.body",
+          "source_sha256": "89ad84d7cb5173fdef52c3a146ebb6224a3b26c117f102dccf59026597934f5a",
+          "output_text_sha256": "ee8117ef1f8a47b546f3e21811f32443e6500b15c601d57f196eb4b9ac064c9c"
+        },
+        {
+          "position": 326,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-326/response.body",
+          "source_sha256": "e6023855f32b9468862907481e8fd376d9eea6c3253e2b5b1aa433f7c0a32857",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 327,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-327/response.body",
+          "source_sha256": "1628be350fce61b3e85dfca8ad7707c49ab9b406f704d5abc3e5e75a40cfb637",
+          "output_text_sha256": "1107e9fcc4a7d36af68eff0acc1e523ffdc967065491343775cfdbf32f9e236d"
+        },
+        {
+          "position": 328,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-328/response.body",
+          "source_sha256": "5d8fc550ff05e4101da22f362b5bf0dca9d9785230fce73e1d1f1ccb5b7ef510",
+          "output_text_sha256": "1fafd4b2a4d917e3295c057b9db4fc3a1424c693784d58f69d5e6f8e9a271983"
+        },
+        {
+          "position": 329,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-329/response.body",
+          "source_sha256": "5deaed5901bccebe6722f6d8686233e2b9cf5c9b1279a21d00ba48f8cf67bdae",
+          "output_text_sha256": "279c154e83f71eb02173476cc8e37fd0dea194b5041c0d2e6901163e7c6fe30a"
+        },
+        {
+          "position": 330,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-330/response.body",
+          "source_sha256": "55195119547621ba54f369c93e2d36d9ead7ecde5d420c89b770f0cd31fca4dc",
+          "output_text_sha256": "9e41eab29e1aff601925102fa13cf31bb8325265009cc1a538b0dd1bb9e275f6"
+        },
+        {
+          "position": 331,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-331/response.body",
+          "source_sha256": "bc9120b0f2fb37edc934d701729df54a36813f0980d5a23face479711373ccd4",
+          "output_text_sha256": "1042c82833b9a3a31f4f65e5acde42c551e592aad4322bf085173ac9568448dd"
+        },
+        {
+          "position": 332,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-332/response.body",
+          "source_sha256": "166de3e1edc765ef96fca5cd6b4c8000612a6e95a3318f1dea031525f245b19b",
+          "output_text_sha256": "5b39de6630312fc3a1a9b20e21022cf94afe79ecfdf2592bad1a3fd00713b2e0"
+        },
+        {
+          "position": 333,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-333/response.body",
+          "source_sha256": "bc30aa74c144fd48527f2a66adc315ec983fc75ff7cd8f4a8e4b40db199ac622",
+          "output_text_sha256": "3c66f4949db5e5bf7c31d41f07f3f477515577a1675ecbcd77ad4fb0e02743ba"
+        },
+        {
+          "position": 334,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-334/response.body",
+          "source_sha256": "13097889b1a2c0f7221adebb631d66185bc96763d8986af89be6a4ddff76cad6",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 335,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-335/response.body",
+          "source_sha256": "01eed095ae809cba8b1d3ab2e30a445f16af02db1a156a37514d985fc66f570b",
+          "output_text_sha256": "90d1c70f11b0791ad785c66afd75dba307787deb5753126de0123edede51a926"
+        },
+        {
+          "position": 336,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-336/response.body",
+          "source_sha256": "b93921df0d39028df0f0cdcd84fcc764c2bf1400c69bc342474ec037822e63e8",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 337,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-337/response.body",
+          "source_sha256": "ee3af92cbb4eaedba7b8f0308e7fb07b1b1f950040c78b5b6fc8a30c4b6db710",
+          "output_text_sha256": "9e41eab29e1aff601925102fa13cf31bb8325265009cc1a538b0dd1bb9e275f6"
+        },
+        {
+          "position": 338,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-338/response.body",
+          "source_sha256": "fd5db644a06557e521f420613ac4154a3cc1ce8f6c2b18a2ca825e3e5de781f1",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 339,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-339/response.body",
+          "source_sha256": "7621492b5ad0353ea10c3799676194b728e8544a77f81e694819e15005275790",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 340,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-340/response.body",
+          "source_sha256": "dd596cc4eabf7737ec50db4f470e37181fa7e10408cba80624941162b8ecefba",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 341,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-341/response.body",
+          "source_sha256": "d02ead4440abc5db3ec3345887227255839e25cdd3ea84b21679307e4e676e8d",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 342,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-342/response.body",
+          "source_sha256": "6dbc0d0a2ab5a7df581e0f44549b3abcb506dac3ef9283eda2b668f5082b7028",
+          "output_text_sha256": "d9634ac21eed1c7705fad1b5dcfca1edbcb3712012078df3f8b411105eead2f2"
+        },
+        {
+          "position": 343,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-343/response.body",
+          "source_sha256": "faea514ca0e593f4ce73b9d0d81a3a68b4f6562321d512d836e6d8447cde7f8f",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 344,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-344/response.body",
+          "source_sha256": "841fae0a86a22c3f7f67d33c05fc21f80c6cff5ecdb497cc43e925202ee26178",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 345,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-345/response.body",
+          "source_sha256": "a435f23a5f403b63fd17d2fbda3922cc858ce5ab338bbb30fc4bca9a886fa2f3",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 346,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-346/response.body",
+          "source_sha256": "8a2279388722204b83d1924adec222527b41ff4d49c9ef5be51823fc8950e656",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 347,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-347/response.body",
+          "source_sha256": "639df319dc3ecb08b00026cadeecd3093a586687f5c430b113df161d415da0d5",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 348,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-348/response.body",
+          "source_sha256": "1997e0ada3dad77c45a24034cf4b2d353af2ec65a7a7052b3be969c23040b60e",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 349,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-349/response.body",
+          "source_sha256": "ac23c6c66660a2214cc03e16f1c06b13c0ee491f553a5735a80ec8537efb7b15",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 350,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-350/response.body",
+          "source_sha256": "9a9ac2b9d14ca43ba248cc9f8a2742e9201064d017f70825839bc71642742830",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 351,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-351/response.body",
+          "source_sha256": "b763e7de70d7f92e6ecc65cd8a1c6ba502cdd8adefe6dd274607ebd11e53a0b7",
+          "output_text_sha256": "fc5d95c8df7b3cc2c3a644b0fbaade09e19385904efc147e1928fb2c9beeae65"
+        },
+        {
+          "position": 352,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-352/response.body",
+          "source_sha256": "445532750485180b84d1b9aeb95ccceabbddb79f11f6ea256f21946ada920389",
+          "output_text_sha256": "08de00b5afb6cd46f07d561a40e24993cc21658b9954eae04e73c2962d5cdff3"
+        },
+        {
+          "position": 353,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-353/response.body",
+          "source_sha256": "8c37a8d3c543b0922fa494854f42b330624573d4ff04b66c95b3f11df6dc694c",
+          "output_text_sha256": "72055dc41365358d238617589dab4ee888e737d29931d213245faec0f05a1875"
+        },
+        {
+          "position": 354,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-354/response.body",
+          "source_sha256": "26f08aa53ed6b4011fbe7d1ee9a882177d64387bfdd3e54ea375abda1ab420f1",
+          "output_text_sha256": "635a4d7097df5696ee89055d59d456468018876c23400da484f98f79bea57fa6"
+        },
+        {
+          "position": 355,
+          "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/execution/run/pos-355/response.body",
+          "source_sha256": "9010da178ae4a1969dcb043467ff6f7f1641c72bd326629b4032efb10fa4704f",
+          "output_text_sha256": "70003896c7f115888a005d5c3b015c50e13d321000a93d9873fc893e09c4c6a9"
+        }
+      ]
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/provenance.json",
+      "bytes": 1492,
+      "sha256": "0041c58d4f958cd54e9ba3fda8ef68393b4605484c6f3aa0e63799fdb72abcf3",
+      "mode": "0644",
+      "transformation": "explicit_public_field_allowlist",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/launch/judge-verification.json",
+      "source_sha256": "6eb8d027aa692d5afa87ab61d2c61580da1c268799021ef1e39a9f0385e60a43",
+      "publication_change": "public replay adapter or public provenance summary; no scientific observation changed"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public-data/report-consistency.json",
+      "bytes": 766,
+      "sha256": "248b1dfe6607902bec4c2785b848690659fc7525a5bae9eefa8b332e59afc00e",
+      "transformation": "new publication adapter or explicit diagnostic copy"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/public_replay.py",
+      "bytes": 10567,
+      "sha256": "c573fd99c07990e721225f3e3a8409567d23e7facb2090e0f4e126de5e064451",
+      "transformation": "new publication adapter or explicit diagnostic copy"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/reports.csv",
+      "bytes": 60618,
+      "sha256": "bb97d9ef670dfa4bfdac2d866effba8b61479a9277577bcc78183a3b25cfbe8b",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/reports.csv",
+      "source_sha256": "bb97d9ef670dfa4bfdac2d866effba8b61479a9277577bcc78183a3b25cfbe8b"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/results.json",
+      "bytes": 44650,
+      "sha256": "74dac7a095e8c7aeded4aea3882ad3ac19f02a7325c8c099325e6defa031c9e8",
+      "mode": "0644",
+      "transformation": "omit_only_judge.native_usage[*].attribution",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/results.json",
+      "source_sha256": "0faff49739077b8b6b6e1a1748d364e7e11de4faae003d21a2a068b908a9f90f"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_analysis.py",
+      "bytes": 17708,
+      "sha256": "82eee54e308eb03ce3af22d519565ba0f2d7733eb3d2fa9efecd058ea8228647",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_analysis.py",
+      "source_sha256": "82eee54e308eb03ce3af22d519565ba0f2d7733eb3d2fa9efecd058ea8228647"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_cases.py",
+      "bytes": 20478,
+      "sha256": "cdb650ed0f16a288a5b5a565ecd940b22196d54219953c92b5e81ef10fe72825",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_cases.py",
+      "source_sha256": "cdb650ed0f16a288a5b5a565ecd940b22196d54219953c92b5e81ef10fe72825"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_judging.py",
+      "bytes": 24844,
+      "sha256": "78edc8fff2fa8df0af8e11ee1f53c683de61d69afcae2eda32eed61bffb4837e",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_judging.py",
+      "source_sha256": "78edc8fff2fa8df0af8e11ee1f53c683de61d69afcae2eda32eed61bffb4837e"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_launcher.py",
+      "bytes": 48374,
+      "sha256": "e549326f92f9ce79d11e7440102748a30cb776a3fb11518498fb3e46f4b87266",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_launcher.py",
+      "source_sha256": "e549326f92f9ce79d11e7440102748a30cb776a3fb11518498fb3e46f4b87266"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_packets.py",
+      "bytes": 9027,
+      "sha256": "1b7fd7608a5000e9a1f4d1a47831980fa20d4890051a2af7a4ded6956c2dc5f3",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_packets.py",
+      "source_sha256": "1b7fd7608a5000e9a1f4d1a47831980fa20d4890051a2af7a4ded6956c2dc5f3"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_references.py",
+      "bytes": 3628,
+      "sha256": "6c3665f16a12cc266d1f5ac9fb084c73b6706f9934e77910e19d6340240b45a0",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_references.py",
+      "source_sha256": "6c3665f16a12cc266d1f5ac9fb084c73b6706f9934e77910e19d6340240b45a0"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_reports.py",
+      "bytes": 13463,
+      "sha256": "900b2cd2217f9d711b53313bfa8bfaa380fe4d16d048ca7a112e7b4b6dc93af7",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-comparison-v2/study_reports.py",
+      "source_sha256": "900b2cd2217f9d711b53313bfa8bfaa380fe4d16d048ca7a112e7b4b6dc93af7"
+    },
+    {
+      "path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-judge-contract-v2/contract.py",
+      "bytes": 14876,
+      "sha256": "c5622902be1310b44f08f20998a137b663bffacb1c3d27d9ad44ef5f41a01c24",
+      "mode": "0644",
+      "transformation": "exact_copy",
+      "source_path": "studies/google-cloud-orchestration-patterns/appendices/specialist-review-judge-contract-v2/contract.py",
+      "source_sha256": "c5622902be1310b44f08f20998a137b663bffacb1c3d27d9ad44ef5f41a01c24"
+    }
+  ],
+  "private_work_retained": true
+}

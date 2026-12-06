@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-No unreleased changes.
+- Added a citation for the research collection and a BibTeX file for the Google Cloud orchestration report, with the responsible editor's ORCID and links for citing individual experiments.
 
 ## 2026-12-01
 

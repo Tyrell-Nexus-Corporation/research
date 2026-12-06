@@ -16,6 +16,12 @@ Fill in the article, method, source notes, and metadata together. Use `null` for
 
 Add the study to the README index with its real publication and review status. Link its article, methods, sources, and metadata. Include execution evidence when available. A draft can be shared for discussion, but it must not masquerade as a completed experiment or an approved publication.
 
+## Cite the work
+
+Use the root `CITATION.cff` for the collection. Give each independently published study its own `citation.bib` and public landing page. Use the publication date and contributor roles from the study's `metadata.json`. Credit Tyrell Nexus Corporation as publisher. Attach an ORCID only to the person it identifies, and keep the citation key if the work later receives a DOI.
+
+For an appendix or experiment within a report, cite the report and link directly to the component. Add a separate citation only when that component has its own publication record and credit. A draft, commit, or model run is not a publication.
+
 ## Run local checks
 
 Prerequisites are Node.js 22 or newer, npm, Python 3, and lychee with `--include-fragments=anchor-only` support. The initial setup was checked with Node.js 26.13.1 and lychee 0.24.2.

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: >-
+  Cite the collection as a website. For an individual study or experiment, use the
+  citation.bib in the published study's directory and link to the specific evidence.
+title: Tyrell Nexus Research
+authors:
+  - name: Tyrell Nexus Corporation
+    website: https://github.com/Tyrell-Nexus-Corporation
+url: https://github.com/Tyrell-Nexus-Corporation/research
+license-url: https://github.com/Tyrell-Nexus-Corporation/research/blob/publication/LICENSE.md
+preferred-citation:
+  type: website
+  title: Tyrell Nexus Research
+  authors:
+    - name: Tyrell Nexus Corporation
+  url: https://github.com/Tyrell-Nexus-Corporation/research

@@ -14,6 +14,8 @@ We checked the eleven papers behind Google Cloud’s recommendations and tested 
 
 The article combines a source review, numerical reanalysis, and small original experiments. It is not a systematic review, a production-agent benchmark, or a peer-reviewed paper. Publication and review facts are recorded separately in its metadata.
 
+[Download the report citation (BibTeX)](studies/google-cloud-orchestration-patterns/citation.bib) or [cite a particular experiment](studies/google-cloud-orchestration-patterns/CITING.md). Tyrell Nexus Corporation published the report; [Will Bohn](https://orcid.org/0009-0006-8731-496X) is its responsible editor.
+
 ## Inspect the evidence
 
 The repository includes the original synthetic tasks, local model observations, the privacy-reduced hosted observations, saved judgments, analysis code, and figure recipes. [Evidence access](studies/google-cloud-orchestration-patterns/evidence-access.md) explains omissions and what can be reproduced without contacting a model service.

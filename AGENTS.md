@@ -19,7 +19,7 @@ npm ci --ignore-scripts
 npm run check
 ```
 
-These commands check formatting, JSON syntax, and local links. They do not validate research claims or review status. The security workflow runs pinned Semgrep Community Edition with five Python rules, checking new PR findings and the full default branch weekly. It does not run the research replays, document checks, or privacy scan. No website build is configured.
+These commands check formatting, JSON syntax, and local links. They do not validate research claims or review status. The security workflow runs pinned Opengrep with five Python rules, checking new PR findings and the full default branch weekly. It does not run the research replays, document checks, or privacy scan. No website build is configured.
 
 For data figures, run `python3 -B -m scripts.render_figures --check` at the root. Omit `--check` to redraw them from saved results with the study-local `figures/plot.py` files; this does not rerun the experiments. The [article template](templates/study/README.md#what-the-evidence-shows) covers captions, alt text, and when to use a diagram instead.
 

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Replaced the Semgrep CI scan with Opengrep 2.1.0, pinned by release and checksum. The five local rules, pull-request baseline and failure behaviour are unchanged.
 - Added a citation for the research collection and a BibTeX file for the Google Cloud orchestration report, with the responsible editor's ORCID and links for citing individual experiments.
 
 ## 2026-12-01

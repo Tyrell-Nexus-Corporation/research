@@ -35,7 +35,7 @@ The checks validate Markdown formatting, metadata JSON syntax, and local documen
 
 The npm override pins the linter's transitive KaTeX dependency to 0.18.2 for [GHSA-238p-pmpm-9mq7](https://github.com/advisories/GHSA-238p-pmpm-9mq7). Inline and block math rendering were smoke-tested with this override. Remove it only when the resolved upstream dependency is patched, then rerun the checks.
 
-JSON syntax checks do not validate field meanings. Local link checks do not contact external websites. These checks cannot establish factual accuracy, research validity, rights clearance, consent, or human review. Remote security CI runs pinned Semgrep Community Edition with five Python rules. It checks new PR findings and performs full default-branch and weekly scans, not research replay, document validation, or a complete privacy audit.
+JSON syntax checks do not validate field meanings. Local link checks do not contact external websites. These checks cannot establish factual accuracy, research validity, rights clearance, consent, or human review. Remote security CI runs pinned Opengrep with five Python rules. It checks new PR findings and performs full default-branch and weekly scans, not research replay, document validation, or a complete privacy audit.
 
 ## Validate the measurement
 
